@@ -1,0 +1,2141 @@
+⏳ Node 0 starts H=0 R=0
+⏳ Node 1 starts H=0 R=0
+⏳ Node 2 starts H=0 R=0
+⏳ Node 3 starts H=0 R=0
+⏳ Node 4 starts H=0 R=0
+⏳ Node 5 starts H=0 R=0
+⏳ Node 6 starts H=0 R=0
+⏳ Node 7 starts H=0 R=0
+⏳ Node 8 starts H=0 R=0
+⏳ Node 9 starts H=0 R=0
+⏳ Node 10 starts H=0 R=0
+⏳ Node 11 starts H=0 R=0
+⏳ Node 12 starts H=0 R=0
+⏳ Node 13 starts H=0 R=0
+⏳ Node 14 starts H=0 R=0
+⏳ Node 15 starts H=0 R=0
+⏳ Node 16 starts H=0 R=0
+⏳ Node 17 starts H=0 R=0
+⏳ Node 18 starts H=0 R=0
+⏳ Node 19 starts H=0 R=0
+⏳ Node 20 starts H=0 R=0
+⏳ Node 21 starts H=0 R=0
+⏳ Node 22 starts H=0 R=0
+⏳ Node 23 starts H=0 R=0
+⏳ Node 24 starts H=0 R=0
+📍 Node 0 in propose, round: 0
+⏰ Node 0 sent Proposal to all nodes in round: 0 (Height: 0) at 0.2s
+⏳ Node 1 waiting for more propose.
+🔍 Node 1 checking propose: 1 out of 25
+✅ Node 1 received enough propose. Moving to next phase.
+⏰ Node 1 in precommit 0.2s
+📤 Node 1 sent PreCommit to all nodes in round: 0
+⏳ Node 1 waiting for more votes (1/17).
+⏳ Node 2 waiting for more propose.
+🔍 Node 2 checking propose: 1 out of 25
+✅ Node 2 received enough propose. Moving to next phase.
+⏰ Node 2 in precommit 0.2s
+📤 Node 2 sent PreCommit to all nodes in round: 0
+⏳ Node 2 waiting for more votes (1/17).
+⏳ Node 3 waiting for more propose.
+🔍 Node 3 checking propose: 1 out of 25
+✅ Node 3 received enough propose. Moving to next phase.
+⏰ Node 3 in precommit 0.2s
+📤 Node 3 sent PreCommit to all nodes in round: 0
+⏳ Node 3 waiting for more votes (1/17).
+⏳ Node 4 waiting for more propose.
+🔍 Node 4 checking propose: 1 out of 25
+✅ Node 4 received enough propose. Moving to next phase.
+⏰ Node 4 in precommit 0.2s
+📤 Node 4 sent PreCommit to all nodes in round: 0
+⏳ Node 4 waiting for more votes (1/17).
+🔍 Node 0 checking votes: 1/17
+⏳ Node 0 waiting for more votes (1/17).
+🔍 Node 0 checking votes: 2/17
+⏳ Node 0 waiting for more votes (2/17).
+🔍 Node 0 checking votes: 3/17
+⏳ Node 0 waiting for more votes (3/17).
+🔍 Node 0 checking votes: 4/17
+⏳ Node 0 waiting for more votes (4/17).
+⏳ Node 5 waiting for more propose.
+🔍 Node 5 checking propose: 1 out of 25
+✅ Node 5 received enough propose. Moving to next phase.
+⏰ Node 5 in precommit 0.2s
+📤 Node 5 sent PreCommit to all nodes in round: 0
+⏳ Node 5 waiting for more votes (1/17).
+⏳ Node 10 waiting for more propose.
+🔍 Node 10 checking propose: 1 out of 25
+✅ Node 10 received enough propose. Moving to next phase.
+⏰ Node 10 in precommit 0.2s
+📤 Node 10 sent PreCommit to all nodes in round: 0
+⏳ Node 10 waiting for more votes (1/17).
+⏳ Node 15 waiting for more propose.
+🔍 Node 15 checking propose: 1 out of 25
+✅ Node 15 received enough propose. Moving to next phase.
+⏰ Node 15 in precommit 0.2s
+📤 Node 15 sent PreCommit to all nodes in round: 0
+⏳ Node 15 waiting for more votes (1/17).
+⏳ Node 20 waiting for more propose.
+🔍 Node 20 checking propose: 1 out of 25
+✅ Node 20 received enough propose. Moving to next phase.
+⏰ Node 20 in precommit 0.2s
+📤 Node 20 sent PreCommit to all nodes in round: 0
+⏳ Node 20 waiting for more votes (1/17).
+🔍 Node 2 checking votes: 2/17
+⏳ Node 2 waiting for more votes (2/17).
+🔍 Node 1 checking votes: 2/17
+⏳ Node 1 waiting for more votes (2/17).
+🔍 Node 3 checking votes: 2/17
+⏳ Node 3 waiting for more votes (2/17).
+🔍 Node 2 checking votes: 3/17
+⏳ Node 2 waiting for more votes (3/17).
+🔍 Node 1 checking votes: 3/17
+⏳ Node 1 waiting for more votes (3/17).
+🔍 Node 4 checking votes: 2/17
+⏳ Node 4 waiting for more votes (2/17).
+🔍 Node 3 checking votes: 3/17
+⏳ Node 3 waiting for more votes (3/17).
+🔍 Node 2 checking votes: 4/17
+⏳ Node 2 waiting for more votes (4/17).
+🔍 Node 1 checking votes: 4/17
+⏳ Node 1 waiting for more votes (4/17).
+🔍 Node 4 checking votes: 3/17
+⏳ Node 4 waiting for more votes (3/17).
+🔍 Node 3 checking votes: 4/17
+⏳ Node 3 waiting for more votes (4/17).
+🔍 Node 4 checking votes: 4/17
+⏳ Node 4 waiting for more votes (4/17).
+🔍 Node 6 checking votes: 1/17
+⏳ Node 6 waiting for more votes (1/17).
+🔍 Node 7 checking votes: 1/17
+⏳ Node 7 waiting for more votes (1/17).
+🔍 Node 8 checking votes: 1/17
+⏳ Node 8 waiting for more votes (1/17).
+🔍 Node 9 checking votes: 1/17
+⏳ Node 9 waiting for more votes (1/17).
+🔍 Node 11 checking votes: 1/17
+⏳ Node 11 waiting for more votes (1/17).
+🔍 Node 12 checking votes: 1/17
+⏳ Node 12 waiting for more votes (1/17).
+🔍 Node 13 checking votes: 1/17
+⏳ Node 13 waiting for more votes (1/17).
+🔍 Node 14 checking votes: 1/17
+⏳ Node 14 waiting for more votes (1/17).
+🔍 Node 16 checking votes: 1/17
+⏳ Node 16 waiting for more votes (1/17).
+🔍 Node 17 checking votes: 1/17
+⏳ Node 17 waiting for more votes (1/17).
+🔍 Node 18 checking votes: 1/17
+⏳ Node 18 waiting for more votes (1/17).
+🔍 Node 19 checking votes: 1/17
+⏳ Node 19 waiting for more votes (1/17).
+🔍 Node 21 checking votes: 1/17
+⏳ Node 21 waiting for more votes (1/17).
+🔍 Node 22 checking votes: 1/17
+⏳ Node 22 waiting for more votes (1/17).
+🔍 Node 23 checking votes: 1/17
+⏳ Node 23 waiting for more votes (1/17).
+🔍 Node 24 checking votes: 1/17
+⏳ Node 24 waiting for more votes (1/17).
+⏳ Node 6 waiting for more propose.
+🔍 Node 6 checking propose: 1 out of 25
+✅ Node 6 received enough propose. Moving to next phase.
+⏰ Node 6 in precommit 0.2s
+📤 Node 6 sent PreCommit to all nodes in round: 0
+⏳ Node 6 waiting for more votes (2/17).
+⏳ Node 11 waiting for more propose.
+🔍 Node 11 checking propose: 1 out of 25
+✅ Node 11 received enough propose. Moving to next phase.
+⏰ Node 11 in precommit 0.2s
+📤 Node 11 sent PreCommit to all nodes in round: 0
+⏳ Node 11 waiting for more votes (2/17).
+⏳ Node 16 waiting for more propose.
+🔍 Node 16 checking propose: 1 out of 25
+✅ Node 16 received enough propose. Moving to next phase.
+⏰ Node 16 in precommit 0.2s
+📤 Node 16 sent PreCommit to all nodes in round: 0
+⏳ Node 16 waiting for more votes (2/17).
+⏳ Node 21 waiting for more propose.
+🔍 Node 21 checking propose: 1 out of 25
+✅ Node 21 received enough propose. Moving to next phase.
+⏰ Node 21 in precommit 0.2s
+📤 Node 21 sent PreCommit to all nodes in round: 0
+⏳ Node 21 waiting for more votes (2/17).
+⏳ Node 7 waiting for more propose.
+🔍 Node 7 checking propose: 1 out of 25
+✅ Node 7 received enough propose. Moving to next phase.
+⏰ Node 7 in precommit 0.2s
+📤 Node 7 sent PreCommit to all nodes in round: 0
+⏳ Node 7 waiting for more votes (2/17).
+⏳ Node 12 waiting for more propose.
+🔍 Node 12 checking propose: 1 out of 25
+✅ Node 12 received enough propose. Moving to next phase.
+⏰ Node 12 in precommit 0.2s
+📤 Node 12 sent PreCommit to all nodes in round: 0
+⏳ Node 12 waiting for more votes (2/17).
+⏳ Node 17 waiting for more propose.
+🔍 Node 17 checking propose: 1 out of 25
+✅ Node 17 received enough propose. Moving to next phase.
+⏰ Node 17 in precommit 0.2s
+📤 Node 17 sent PreCommit to all nodes in round: 0
+⏳ Node 17 waiting for more votes (2/17).
+⏳ Node 22 waiting for more propose.
+🔍 Node 22 checking propose: 1 out of 25
+✅ Node 22 received enough propose. Moving to next phase.
+⏰ Node 22 in precommit 0.2s
+📤 Node 22 sent PreCommit to all nodes in round: 0
+⏳ Node 22 waiting for more votes (2/17).
+⏳ Node 8 waiting for more propose.
+🔍 Node 8 checking propose: 1 out of 25
+✅ Node 8 received enough propose. Moving to next phase.
+⏰ Node 8 in precommit 0.2s
+📤 Node 8 sent PreCommit to all nodes in round: 0
+⏳ Node 8 waiting for more votes (2/17).
+⏳ Node 13 waiting for more propose.
+🔍 Node 13 checking propose: 1 out of 25
+✅ Node 13 received enough propose. Moving to next phase.
+⏰ Node 13 in precommit 0.2s
+📤 Node 13 sent PreCommit to all nodes in round: 0
+⏳ Node 13 waiting for more votes (2/17).
+⏳ Node 18 waiting for more propose.
+🔍 Node 18 checking propose: 1 out of 25
+✅ Node 18 received enough propose. Moving to next phase.
+⏰ Node 18 in precommit 0.2s
+📤 Node 18 sent PreCommit to all nodes in round: 0
+⏳ Node 18 waiting for more votes (2/17).
+⏳ Node 23 waiting for more propose.
+🔍 Node 23 checking propose: 1 out of 25
+✅ Node 23 received enough propose. Moving to next phase.
+⏰ Node 23 in precommit 0.2s
+📤 Node 23 sent PreCommit to all nodes in round: 0
+⏳ Node 23 waiting for more votes (2/17).
+⏳ Node 9 waiting for more propose.
+🔍 Node 9 checking propose: 1 out of 25
+✅ Node 9 received enough propose. Moving to next phase.
+⏰ Node 9 in precommit 0.2s
+📤 Node 9 sent PreCommit to all nodes in round: 0
+⏳ Node 9 waiting for more votes (2/17).
+⏳ Node 14 waiting for more propose.
+🔍 Node 14 checking propose: 1 out of 25
+✅ Node 14 received enough propose. Moving to next phase.
+⏰ Node 14 in precommit 0.2s
+📤 Node 14 sent PreCommit to all nodes in round: 0
+⏳ Node 14 waiting for more votes (2/17).
+⏳ Node 19 waiting for more propose.
+🔍 Node 19 checking propose: 1 out of 25
+✅ Node 19 received enough propose. Moving to next phase.
+⏰ Node 19 in precommit 0.2s
+📤 Node 19 sent PreCommit to all nodes in round: 0
+⏳ Node 19 waiting for more votes (2/17).
+⏳ Node 24 waiting for more propose.
+🔍 Node 24 checking propose: 1 out of 25
+✅ Node 24 received enough propose. Moving to next phase.
+⏰ Node 24 in precommit 0.2s
+📤 Node 24 sent PreCommit to all nodes in round: 0
+⏳ Node 24 waiting for more votes (2/17).
+🔍 Node 5 checking votes: 2/17
+⏳ Node 5 waiting for more votes (2/17).
+🔍 Node 5 checking votes: 3/17
+⏳ Node 5 waiting for more votes (3/17).
+🔍 Node 5 checking votes: 4/17
+⏳ Node 5 waiting for more votes (4/17).
+🔍 Node 5 checking votes: 5/17
+⏳ Node 5 waiting for more votes (5/17).
+🔍 Node 5 checking votes: 6/17
+⏳ Node 5 waiting for more votes (6/17).
+🔍 Node 5 checking votes: 7/17
+⏳ Node 5 waiting for more votes (7/17).
+🔍 Node 10 checking votes: 2/17
+⏳ Node 10 waiting for more votes (2/17).
+🔍 Node 10 checking votes: 3/17
+⏳ Node 10 waiting for more votes (3/17).
+🔍 Node 10 checking votes: 4/17
+⏳ Node 10 waiting for more votes (4/17).
+🔍 Node 10 checking votes: 5/17
+⏳ Node 10 waiting for more votes (5/17).
+🔍 Node 5 checking votes: 8/17
+⏳ Node 5 waiting for more votes (8/17).
+🔍 Node 5 checking votes: 9/17
+⏳ Node 5 waiting for more votes (9/17).
+🔍 Node 10 checking votes: 6/17
+⏳ Node 10 waiting for more votes (6/17).
+🔍 Node 10 checking votes: 7/17
+⏳ Node 10 waiting for more votes (7/17).
+🔍 Node 15 checking votes: 2/17
+⏳ Node 15 waiting for more votes (2/17).
+🔍 Node 15 checking votes: 3/17
+⏳ Node 15 waiting for more votes (3/17).
+🔍 Node 15 checking votes: 4/17
+⏳ Node 15 waiting for more votes (4/17).
+🔍 Node 15 checking votes: 5/17
+⏳ Node 15 waiting for more votes (5/17).
+🔍 Node 10 checking votes: 8/17
+⏳ Node 10 waiting for more votes (8/17).
+🔍 Node 10 checking votes: 9/17
+⏳ Node 10 waiting for more votes (9/17).
+🔍 Node 15 checking votes: 6/17
+⏳ Node 15 waiting for more votes (6/17).
+🔍 Node 15 checking votes: 7/17
+⏳ Node 15 waiting for more votes (7/17).
+🔍 Node 20 checking votes: 2/17
+⏳ Node 20 waiting for more votes (2/17).
+🔍 Node 20 checking votes: 3/17
+⏳ Node 20 waiting for more votes (3/17).
+🔍 Node 20 checking votes: 4/17
+⏳ Node 20 waiting for more votes (4/17).
+🔍 Node 20 checking votes: 5/17
+⏳ Node 20 waiting for more votes (5/17).
+🔍 Node 15 checking votes: 8/17
+⏳ Node 15 waiting for more votes (8/17).
+🔍 Node 0 checking votes: 5/17
+⏳ Node 0 waiting for more votes (5/17).
+🔍 Node 10 checking votes: 10/17
+⏳ Node 10 waiting for more votes (10/17).
+🔍 Node 15 checking votes: 9/17
+⏳ Node 15 waiting for more votes (9/17).
+🔍 Node 20 checking votes: 6/17
+⏳ Node 20 waiting for more votes (6/17).
+🔍 Node 0 checking votes: 6/17
+⏳ Node 0 waiting for more votes (6/17).
+🔍 Node 5 checking votes: 10/17
+⏳ Node 5 waiting for more votes (10/17).
+🔍 Node 15 checking votes: 10/17
+⏳ Node 15 waiting for more votes (10/17).
+🔍 Node 20 checking votes: 7/17
+⏳ Node 20 waiting for more votes (7/17).
+🔍 Node 0 checking votes: 7/17
+⏳ Node 0 waiting for more votes (7/17).
+🔍 Node 5 checking votes: 11/17
+⏳ Node 5 waiting for more votes (11/17).
+🔍 Node 10 checking votes: 11/17
+⏳ Node 10 waiting for more votes (11/17).
+🔍 Node 20 checking votes: 8/17
+⏳ Node 20 waiting for more votes (8/17).
+🔍 Node 0 checking votes: 8/17
+⏳ Node 0 waiting for more votes (8/17).
+🔍 Node 5 checking votes: 12/17
+⏳ Node 5 waiting for more votes (12/17).
+🔍 Node 10 checking votes: 12/17
+⏳ Node 10 waiting for more votes (12/17).
+🔍 Node 15 checking votes: 11/17
+⏳ Node 15 waiting for more votes (11/17).
+🔍 Node 15 checking votes: 12/17
+⏳ Node 15 waiting for more votes (12/17).
+🔍 Node 20 checking votes: 9/17
+⏳ Node 20 waiting for more votes (9/17).
+🔍 Node 20 checking votes: 10/17
+⏳ Node 20 waiting for more votes (10/17).
+🔍 Node 20 checking votes: 11/17
+⏳ Node 20 waiting for more votes (11/17).
+🔍 Node 20 checking votes: 12/17
+⏳ Node 20 waiting for more votes (12/17).
+🔍 Node 6 checking votes: 3/17
+⏳ Node 6 waiting for more votes (3/17).
+🔍 Node 7 checking votes: 3/17
+⏳ Node 7 waiting for more votes (3/17).
+🔍 Node 6 checking votes: 4/17
+⏳ Node 6 waiting for more votes (4/17).
+🔍 Node 8 checking votes: 3/17
+⏳ Node 8 waiting for more votes (3/17).
+🔍 Node 7 checking votes: 4/17
+⏳ Node 7 waiting for more votes (4/17).
+🔍 Node 6 checking votes: 5/17
+⏳ Node 6 waiting for more votes (5/17).
+🔍 Node 9 checking votes: 3/17
+⏳ Node 9 waiting for more votes (3/17).
+🔍 Node 8 checking votes: 4/17
+⏳ Node 8 waiting for more votes (4/17).
+🔍 Node 7 checking votes: 5/17
+⏳ Node 7 waiting for more votes (5/17).
+🔍 Node 6 checking votes: 6/17
+⏳ Node 6 waiting for more votes (6/17).
+🔍 Node 9 checking votes: 4/17
+⏳ Node 9 waiting for more votes (4/17).
+🔍 Node 8 checking votes: 5/17
+⏳ Node 8 waiting for more votes (5/17).
+🔍 Node 7 checking votes: 6/17
+⏳ Node 7 waiting for more votes (6/17).
+🔍 Node 6 checking votes: 7/17
+⏳ Node 6 waiting for more votes (7/17).
+🔍 Node 11 checking votes: 3/17
+⏳ Node 11 waiting for more votes (3/17).
+🔍 Node 9 checking votes: 5/17
+⏳ Node 9 waiting for more votes (5/17).
+🔍 Node 8 checking votes: 6/17
+⏳ Node 8 waiting for more votes (6/17).
+🔍 Node 7 checking votes: 7/17
+⏳ Node 7 waiting for more votes (7/17).
+🔍 Node 6 checking votes: 8/17
+⏳ Node 6 waiting for more votes (8/17).
+🔍 Node 12 checking votes: 3/17
+⏳ Node 12 waiting for more votes (3/17).
+🔍 Node 11 checking votes: 4/17
+⏳ Node 11 waiting for more votes (4/17).
+🔍 Node 9 checking votes: 6/17
+⏳ Node 9 waiting for more votes (6/17).
+🔍 Node 8 checking votes: 7/17
+⏳ Node 8 waiting for more votes (7/17).
+🔍 Node 7 checking votes: 8/17
+⏳ Node 7 waiting for more votes (8/17).
+🔍 Node 6 checking votes: 9/17
+⏳ Node 6 waiting for more votes (9/17).
+🔍 Node 13 checking votes: 3/17
+⏳ Node 13 waiting for more votes (3/17).
+🔍 Node 12 checking votes: 4/17
+⏳ Node 12 waiting for more votes (4/17).
+🔍 Node 11 checking votes: 5/17
+⏳ Node 11 waiting for more votes (5/17).
+🔍 Node 9 checking votes: 7/17
+⏳ Node 9 waiting for more votes (7/17).
+🔍 Node 8 checking votes: 8/17
+⏳ Node 8 waiting for more votes (8/17).
+🔍 Node 7 checking votes: 9/17
+⏳ Node 7 waiting for more votes (9/17).
+🔍 Node 14 checking votes: 3/17
+⏳ Node 14 waiting for more votes (3/17).
+🔍 Node 13 checking votes: 4/17
+⏳ Node 13 waiting for more votes (4/17).
+🔍 Node 12 checking votes: 5/17
+⏳ Node 12 waiting for more votes (5/17).
+🔍 Node 11 checking votes: 6/17
+⏳ Node 11 waiting for more votes (6/17).
+🔍 Node 9 checking votes: 8/17
+⏳ Node 9 waiting for more votes (8/17).
+🔍 Node 8 checking votes: 9/17
+⏳ Node 8 waiting for more votes (9/17).
+🔍 Node 14 checking votes: 4/17
+⏳ Node 14 waiting for more votes (4/17).
+🔍 Node 13 checking votes: 5/17
+⏳ Node 13 waiting for more votes (5/17).
+🔍 Node 12 checking votes: 6/17
+⏳ Node 12 waiting for more votes (6/17).
+🔍 Node 9 checking votes: 9/17
+⏳ Node 9 waiting for more votes (9/17).
+🔍 Node 11 checking votes: 7/17
+⏳ Node 11 waiting for more votes (7/17).
+🔍 Node 16 checking votes: 3/17
+⏳ Node 16 waiting for more votes (3/17).
+🔍 Node 14 checking votes: 5/17
+⏳ Node 14 waiting for more votes (5/17).
+🔍 Node 13 checking votes: 6/17
+⏳ Node 13 waiting for more votes (6/17).
+🔍 Node 12 checking votes: 7/17
+⏳ Node 12 waiting for more votes (7/17).
+🔍 Node 11 checking votes: 8/17
+⏳ Node 11 waiting for more votes (8/17).
+🔍 Node 17 checking votes: 3/17
+⏳ Node 17 waiting for more votes (3/17).
+🔍 Node 16 checking votes: 4/17
+⏳ Node 16 waiting for more votes (4/17).
+🔍 Node 14 checking votes: 6/17
+⏳ Node 14 waiting for more votes (6/17).
+🔍 Node 13 checking votes: 7/17
+⏳ Node 13 waiting for more votes (7/17).
+🔍 Node 12 checking votes: 8/17
+⏳ Node 12 waiting for more votes (8/17).
+🔍 Node 11 checking votes: 9/17
+⏳ Node 11 waiting for more votes (9/17).
+🔍 Node 18 checking votes: 3/17
+⏳ Node 18 waiting for more votes (3/17).
+🔍 Node 17 checking votes: 4/17
+⏳ Node 17 waiting for more votes (4/17).
+🔍 Node 16 checking votes: 5/17
+⏳ Node 16 waiting for more votes (5/17).
+🔍 Node 14 checking votes: 7/17
+⏳ Node 14 waiting for more votes (7/17).
+🔍 Node 13 checking votes: 8/17
+⏳ Node 13 waiting for more votes (8/17).
+🔍 Node 12 checking votes: 9/17
+⏳ Node 12 waiting for more votes (9/17).
+🔍 Node 19 checking votes: 3/17
+⏳ Node 19 waiting for more votes (3/17).
+🔍 Node 18 checking votes: 4/17
+⏳ Node 18 waiting for more votes (4/17).
+🔍 Node 17 checking votes: 5/17
+⏳ Node 17 waiting for more votes (5/17).
+🔍 Node 16 checking votes: 6/17
+⏳ Node 16 waiting for more votes (6/17).
+🔍 Node 14 checking votes: 8/17
+⏳ Node 14 waiting for more votes (8/17).
+🔍 Node 13 checking votes: 9/17
+⏳ Node 13 waiting for more votes (9/17).
+🔍 Node 19 checking votes: 4/17
+⏳ Node 19 waiting for more votes (4/17).
+🔍 Node 18 checking votes: 5/17
+⏳ Node 18 waiting for more votes (5/17).
+🔍 Node 17 checking votes: 6/17
+⏳ Node 17 waiting for more votes (6/17).
+🔍 Node 14 checking votes: 9/17
+⏳ Node 14 waiting for more votes (9/17).
+🔍 Node 16 checking votes: 7/17
+⏳ Node 16 waiting for more votes (7/17).
+🔍 Node 21 checking votes: 3/17
+⏳ Node 21 waiting for more votes (3/17).
+🔍 Node 19 checking votes: 5/17
+⏳ Node 19 waiting for more votes (5/17).
+🔍 Node 18 checking votes: 6/17
+⏳ Node 18 waiting for more votes (6/17).
+🔍 Node 17 checking votes: 7/17
+⏳ Node 17 waiting for more votes (7/17).
+🔍 Node 1 checking votes: 5/17
+⏳ Node 1 waiting for more votes (5/17).
+🔍 Node 11 checking votes: 10/17
+⏳ Node 11 waiting for more votes (10/17).
+🔍 Node 6 checking votes: 10/17
+⏳ Node 6 waiting for more votes (10/17).
+🔍 Node 2 checking votes: 5/17
+⏳ Node 2 waiting for more votes (5/17).
+🔍 Node 12 checking votes: 10/17
+⏳ Node 12 waiting for more votes (10/17).
+🔍 Node 22 checking votes: 3/17
+⏳ Node 22 waiting for more votes (3/17).
+🔍 Node 7 checking votes: 10/17
+⏳ Node 7 waiting for more votes (10/17).
+🔍 Node 3 checking votes: 5/17
+⏳ Node 3 waiting for more votes (5/17).
+🔍 Node 13 checking votes: 10/17
+⏳ Node 13 waiting for more votes (10/17).
+🔍 Node 23 checking votes: 3/17
+⏳ Node 23 waiting for more votes (3/17).
+🔍 Node 8 checking votes: 10/17
+⏳ Node 8 waiting for more votes (10/17).
+🔍 Node 4 checking votes: 5/17
+⏳ Node 4 waiting for more votes (5/17).
+🔍 Node 14 checking votes: 10/17
+⏳ Node 14 waiting for more votes (10/17).
+🔍 Node 24 checking votes: 3/17
+⏳ Node 24 waiting for more votes (3/17).
+🔍 Node 9 checking votes: 10/17
+⏳ Node 9 waiting for more votes (10/17).
+🔍 Node 16 checking votes: 8/17
+⏳ Node 16 waiting for more votes (8/17).
+🔍 Node 21 checking votes: 4/17
+⏳ Node 21 waiting for more votes (4/17).
+🔍 Node 19 checking votes: 6/17
+⏳ Node 19 waiting for more votes (6/17).
+🔍 Node 18 checking votes: 7/17
+⏳ Node 18 waiting for more votes (7/17).
+🔍 Node 17 checking votes: 8/17
+⏳ Node 17 waiting for more votes (8/17).
+🔍 Node 1 checking votes: 6/17
+⏳ Node 1 waiting for more votes (6/17).
+🔍 Node 11 checking votes: 11/17
+⏳ Node 11 waiting for more votes (11/17).
+🔍 Node 6 checking votes: 11/17
+⏳ Node 6 waiting for more votes (11/17).
+🔍 Node 2 checking votes: 6/17
+⏳ Node 2 waiting for more votes (6/17).
+🔍 Node 12 checking votes: 11/17
+⏳ Node 12 waiting for more votes (11/17).
+🔍 Node 22 checking votes: 4/17
+⏳ Node 22 waiting for more votes (4/17).
+🔍 Node 7 checking votes: 11/17
+⏳ Node 7 waiting for more votes (11/17).
+🔍 Node 3 checking votes: 6/17
+⏳ Node 3 waiting for more votes (6/17).
+🔍 Node 13 checking votes: 11/17
+⏳ Node 13 waiting for more votes (11/17).
+🔍 Node 23 checking votes: 4/17
+⏳ Node 23 waiting for more votes (4/17).
+🔍 Node 8 checking votes: 11/17
+⏳ Node 8 waiting for more votes (11/17).
+🔍 Node 4 checking votes: 6/17
+⏳ Node 4 waiting for more votes (6/17).
+🔍 Node 14 checking votes: 11/17
+⏳ Node 14 waiting for more votes (11/17).
+🔍 Node 24 checking votes: 4/17
+⏳ Node 24 waiting for more votes (4/17).
+🔍 Node 9 checking votes: 11/17
+⏳ Node 9 waiting for more votes (11/17).
+🔍 Node 16 checking votes: 9/17
+⏳ Node 16 waiting for more votes (9/17).
+🔍 Node 21 checking votes: 5/17
+⏳ Node 21 waiting for more votes (5/17).
+🔍 Node 19 checking votes: 7/17
+⏳ Node 19 waiting for more votes (7/17).
+🔍 Node 18 checking votes: 8/17
+⏳ Node 18 waiting for more votes (8/17).
+🔍 Node 17 checking votes: 9/17
+⏳ Node 17 waiting for more votes (9/17).
+🔍 Node 1 checking votes: 7/17
+⏳ Node 1 waiting for more votes (7/17).
+🔍 Node 11 checking votes: 12/17
+⏳ Node 11 waiting for more votes (12/17).
+🔍 Node 6 checking votes: 12/17
+⏳ Node 6 waiting for more votes (12/17).
+🔍 Node 2 checking votes: 7/17
+⏳ Node 2 waiting for more votes (7/17).
+🔍 Node 12 checking votes: 12/17
+⏳ Node 12 waiting for more votes (12/17).
+🔍 Node 22 checking votes: 5/17
+⏳ Node 22 waiting for more votes (5/17).
+🔍 Node 7 checking votes: 12/17
+⏳ Node 7 waiting for more votes (12/17).
+🔍 Node 3 checking votes: 7/17
+⏳ Node 3 waiting for more votes (7/17).
+🔍 Node 13 checking votes: 12/17
+⏳ Node 13 waiting for more votes (12/17).
+🔍 Node 23 checking votes: 5/17
+⏳ Node 23 waiting for more votes (5/17).
+🔍 Node 8 checking votes: 12/17
+⏳ Node 8 waiting for more votes (12/17).
+🔍 Node 4 checking votes: 7/17
+⏳ Node 4 waiting for more votes (7/17).
+🔍 Node 14 checking votes: 12/17
+⏳ Node 14 waiting for more votes (12/17).
+🔍 Node 24 checking votes: 5/17
+⏳ Node 24 waiting for more votes (5/17).
+🔍 Node 9 checking votes: 12/17
+⏳ Node 9 waiting for more votes (12/17).
+🔍 Node 16 checking votes: 10/17
+⏳ Node 16 waiting for more votes (10/17).
+🔍 Node 21 checking votes: 6/17
+⏳ Node 21 waiting for more votes (6/17).
+🔍 Node 19 checking votes: 8/17
+⏳ Node 19 waiting for more votes (8/17).
+🔍 Node 18 checking votes: 9/17
+⏳ Node 18 waiting for more votes (9/17).
+🔍 Node 17 checking votes: 10/17
+⏳ Node 17 waiting for more votes (10/17).
+🔍 Node 1 checking votes: 8/17
+⏳ Node 1 waiting for more votes (8/17).
+🔍 Node 22 checking votes: 6/17
+⏳ Node 22 waiting for more votes (6/17).
+🔍 Node 2 checking votes: 8/17
+⏳ Node 2 waiting for more votes (8/17).
+🔍 Node 23 checking votes: 6/17
+⏳ Node 23 waiting for more votes (6/17).
+🔍 Node 3 checking votes: 8/17
+⏳ Node 3 waiting for more votes (8/17).
+🔍 Node 24 checking votes: 6/17
+⏳ Node 24 waiting for more votes (6/17).
+🔍 Node 4 checking votes: 8/17
+⏳ Node 4 waiting for more votes (8/17).
+🔍 Node 16 checking votes: 11/17
+⏳ Node 16 waiting for more votes (11/17).
+🔍 Node 21 checking votes: 7/17
+⏳ Node 21 waiting for more votes (7/17).
+🔍 Node 19 checking votes: 9/17
+⏳ Node 19 waiting for more votes (9/17).
+🔍 Node 18 checking votes: 10/17
+⏳ Node 18 waiting for more votes (10/17).
+🔍 Node 17 checking votes: 11/17
+⏳ Node 17 waiting for more votes (11/17).
+🔍 Node 22 checking votes: 7/17
+⏳ Node 22 waiting for more votes (7/17).
+🔍 Node 23 checking votes: 7/17
+⏳ Node 23 waiting for more votes (7/17).
+🔍 Node 24 checking votes: 7/17
+⏳ Node 24 waiting for more votes (7/17).
+🔍 Node 16 checking votes: 12/17
+⏳ Node 16 waiting for more votes (12/17).
+🔍 Node 21 checking votes: 8/17
+⏳ Node 21 waiting for more votes (8/17).
+🔍 Node 19 checking votes: 10/17
+⏳ Node 19 waiting for more votes (10/17).
+🔍 Node 18 checking votes: 11/17
+⏳ Node 18 waiting for more votes (11/17).
+🔍 Node 17 checking votes: 12/17
+⏳ Node 17 waiting for more votes (12/17).
+🔍 Node 22 checking votes: 8/17
+⏳ Node 22 waiting for more votes (8/17).
+🔍 Node 23 checking votes: 8/17
+⏳ Node 23 waiting for more votes (8/17).
+🔍 Node 24 checking votes: 8/17
+⏳ Node 24 waiting for more votes (8/17).
+🔍 Node 21 checking votes: 9/17
+⏳ Node 21 waiting for more votes (9/17).
+🔍 Node 19 checking votes: 11/17
+⏳ Node 19 waiting for more votes (11/17).
+🔍 Node 18 checking votes: 12/17
+⏳ Node 18 waiting for more votes (12/17).
+🔍 Node 22 checking votes: 9/17
+⏳ Node 22 waiting for more votes (9/17).
+🔍 Node 23 checking votes: 9/17
+⏳ Node 23 waiting for more votes (9/17).
+🔍 Node 24 checking votes: 9/17
+⏳ Node 24 waiting for more votes (9/17).
+🔍 Node 21 checking votes: 10/17
+⏳ Node 21 waiting for more votes (10/17).
+🔍 Node 19 checking votes: 12/17
+⏳ Node 19 waiting for more votes (12/17).
+🔍 Node 22 checking votes: 10/17
+⏳ Node 22 waiting for more votes (10/17).
+🔍 Node 23 checking votes: 10/17
+⏳ Node 23 waiting for more votes (10/17).
+🔍 Node 24 checking votes: 10/17
+⏳ Node 24 waiting for more votes (10/17).
+🔍 Node 21 checking votes: 11/17
+⏳ Node 21 waiting for more votes (11/17).
+🔍 Node 22 checking votes: 11/17
+⏳ Node 22 waiting for more votes (11/17).
+🔍 Node 23 checking votes: 11/17
+⏳ Node 23 waiting for more votes (11/17).
+🔍 Node 24 checking votes: 11/17
+⏳ Node 24 waiting for more votes (11/17).
+🔍 Node 21 checking votes: 12/17
+⏳ Node 21 waiting for more votes (12/17).
+🔍 Node 22 checking votes: 12/17
+⏳ Node 22 waiting for more votes (12/17).
+🔍 Node 23 checking votes: 12/17
+⏳ Node 23 waiting for more votes (12/17).
+🔍 Node 24 checking votes: 12/17
+⏳ Node 24 waiting for more votes (12/17).
+🔍 Node 0 checking votes: 9/17
+⏳ Node 0 waiting for more votes (9/17).
+🔍 Node 0 checking votes: 10/17
+⏳ Node 0 waiting for more votes (10/17).
+🔍 Node 0 checking votes: 11/17
+⏳ Node 0 waiting for more votes (11/17).
+🔍 Node 0 checking votes: 12/17
+⏳ Node 0 waiting for more votes (12/17).
+🔍 Node 0 checking votes: 13/17
+⏳ Node 0 waiting for more votes (13/17).
+🔍 Node 0 checking votes: 14/17
+⏳ Node 0 waiting for more votes (14/17).
+🔍 Node 0 checking votes: 15/17
+⏳ Node 0 waiting for more votes (15/17).
+🔍 Node 0 checking votes: 16/17
+⏳ Node 0 waiting for more votes (16/17).
+🔍 Node 0 checking votes: 17/17
+✅ Node 0 reached Quorum (17/17). Moving to PreCommit/Commit phase.
+⏰ Node 0 in precommit 0.214543s
+📤 Node 0 sent PreCommit to all nodes in round: 0
+🔍 Node 0 checking votes: 18/17
+🔍 Node 0 checking votes: 19/17
+🔍 Node 0 checking votes: 20/17
+🔍 Node 0 checking votes: 21/17
+🔍 Node 0 checking votes: 22/17
+🔍 Node 0 checking votes: 23/17
+🔍 Node 0 checking votes: 24/17
+🔍 Node 5 checking votes: 13/17
+⏳ Node 5 waiting for more votes (13/17).
+🔍 Node 5 checking votes: 14/17
+⏳ Node 5 waiting for more votes (14/17).
+🔍 Node 5 checking votes: 15/17
+⏳ Node 5 waiting for more votes (15/17).
+🔍 Node 5 checking votes: 16/17
+⏳ Node 5 waiting for more votes (16/17).
+🔍 Node 5 checking votes: 17/17
+✅ Node 5 reached Quorum (17/17). Moving to PreCommit/Commit phase.
+⏰ Node 5 in precommit 0.214671s
+📤 Node 5 sent PreCommit to all nodes in round: 0
+🔍 Node 5 checking votes: 18/17
+🔍 Node 5 checking votes: 19/17
+🔍 Node 5 checking votes: 20/17
+🔍 Node 5 checking votes: 21/17
+🔍 Node 5 checking votes: 22/17
+🔍 Node 5 checking votes: 23/17
+🔍 Node 5 checking votes: 24/17
+🔍 Node 10 checking votes: 13/17
+⏳ Node 10 waiting for more votes (13/17).
+🔍 Node 10 checking votes: 14/17
+⏳ Node 10 waiting for more votes (14/17).
+🔍 Node 10 checking votes: 15/17
+⏳ Node 10 waiting for more votes (15/17).
+🔍 Node 10 checking votes: 16/17
+⏳ Node 10 waiting for more votes (16/17).
+🔍 Node 10 checking votes: 17/17
+✅ Node 10 reached Quorum (17/17). Moving to PreCommit/Commit phase.
+⏰ Node 10 in precommit 0.214831s
+📤 Node 10 sent PreCommit to all nodes in round: 0
+🔍 Node 10 checking votes: 18/17
+🔍 Node 10 checking votes: 19/17
+🔍 Node 10 checking votes: 20/17
+🔍 Node 10 checking votes: 21/17
+🔍 Node 10 checking votes: 22/17
+🔍 Node 10 checking votes: 23/17
+🔍 Node 10 checking votes: 24/17
+🔍 Node 15 checking votes: 13/17
+⏳ Node 15 waiting for more votes (13/17).
+🔍 Node 15 checking votes: 14/17
+⏳ Node 15 waiting for more votes (14/17).
+🔍 Node 15 checking votes: 15/17
+⏳ Node 15 waiting for more votes (15/17).
+🔍 Node 15 checking votes: 16/17
+⏳ Node 15 waiting for more votes (16/17).
+🔍 Node 15 checking votes: 17/17
+✅ Node 15 reached Quorum (17/17). Moving to PreCommit/Commit phase.
+⏰ Node 15 in precommit 0.214966s
+📤 Node 15 sent PreCommit to all nodes in round: 0
+🔍 Node 15 checking votes: 18/17
+🔍 Node 15 checking votes: 19/17
+🔍 Node 15 checking votes: 20/17
+🔍 Node 15 checking votes: 21/17
+🔍 Node 15 checking votes: 22/17
+🔍 Node 15 checking votes: 23/17
+🔍 Node 15 checking votes: 24/17
+🔍 Node 20 checking votes: 13/17
+⏳ Node 20 waiting for more votes (13/17).
+🔍 Node 20 checking votes: 14/17
+⏳ Node 20 waiting for more votes (14/17).
+🔍 Node 20 checking votes: 15/17
+⏳ Node 20 waiting for more votes (15/17).
+🔍 Node 20 checking votes: 16/17
+⏳ Node 20 waiting for more votes (16/17).
+🔍 Node 20 checking votes: 17/17
+✅ Node 20 reached Quorum (17/17). Moving to PreCommit/Commit phase.
+⏰ Node 20 in precommit 0.21513s
+📤 Node 20 sent PreCommit to all nodes in round: 0
+🔍 Node 20 checking votes: 18/17
+🔍 Node 20 checking votes: 19/17
+🔍 Node 20 checking votes: 20/17
+🔍 Node 20 checking votes: 21/17
+🔍 Node 20 checking votes: 22/17
+🔍 Node 20 checking votes: 23/17
+🔍 Node 20 checking votes: 24/17
+🔍 Node 1 checking votes: 9/17
+⏳ Node 1 waiting for more votes (9/17).
+🔍 Node 2 checking votes: 9/17
+⏳ Node 2 waiting for more votes (9/17).
+🔍 Node 1 checking votes: 10/17
+⏳ Node 1 waiting for more votes (10/17).
+🔍 Node 2 checking votes: 10/17
+⏳ Node 2 waiting for more votes (10/17).
+🔍 Node 1 checking votes: 11/17
+⏳ Node 1 waiting for more votes (11/17).
+🔍 Node 3 checking votes: 9/17
+⏳ Node 3 waiting for more votes (9/17).
+🔍 Node 4 checking votes: 9/17
+⏳ Node 4 waiting for more votes (9/17).
+🔍 Node 2 checking votes: 11/17
+⏳ Node 2 waiting for more votes (11/17).
+🔍 Node 1 checking votes: 12/17
+⏳ Node 1 waiting for more votes (12/17).
+🔍 Node 3 checking votes: 10/17
+⏳ Node 3 waiting for more votes (10/17).
+🔍 Node 4 checking votes: 10/17
+⏳ Node 4 waiting for more votes (10/17).
+🔍 Node 2 checking votes: 12/17
+⏳ Node 2 waiting for more votes (12/17).
+🔍 Node 1 checking votes: 13/17
+⏳ Node 1 waiting for more votes (13/17).
+🔍 Node 3 checking votes: 11/17
+⏳ Node 3 waiting for more votes (11/17).
+🔍 Node 4 checking votes: 11/17
+⏳ Node 4 waiting for more votes (11/17).
+🔍 Node 1 checking votes: 14/17
+⏳ Node 1 waiting for more votes (14/17).
+🔍 Node 6 checking votes: 13/17
+⏳ Node 6 waiting for more votes (13/17).
+🔍 Node 3 checking votes: 12/17
+⏳ Node 3 waiting for more votes (12/17).
+🔍 Node 4 checking votes: 12/17
+⏳ Node 4 waiting for more votes (12/17).
+🔍 Node 1 checking votes: 15/17
+⏳ Node 1 waiting for more votes (15/17).
+🔍 Node 6 checking votes: 14/17
+⏳ Node 6 waiting for more votes (14/17).
+🔍 Node 2 checking votes: 13/17
+⏳ Node 2 waiting for more votes (13/17).
+🔍 Node 3 checking votes: 13/17
+⏳ Node 3 waiting for more votes (13/17).
+🔍 Node 4 checking votes: 13/17
+⏳ Node 4 waiting for more votes (13/17).
+🔍 Node 1 checking votes: 16/17
+⏳ Node 1 waiting for more votes (16/17).
+🔍 Node 6 checking votes: 15/17
+⏳ Node 6 waiting for more votes (15/17).
+🔍 Node 2 checking votes: 14/17
+⏳ Node 2 waiting for more votes (14/17).
+🔍 Node 3 checking votes: 14/17
+⏳ Node 3 waiting for more votes (14/17).
+🔍 Node 4 checking votes: 14/17
+⏳ Node 4 waiting for more votes (14/17).
+🔍 Node 2 checking votes: 15/17
+⏳ Node 2 waiting for more votes (15/17).
+🔍 Node 11 checking votes: 13/17
+⏳ Node 11 waiting for more votes (13/17).
+🔍 Node 3 checking votes: 15/17
+⏳ Node 3 waiting for more votes (15/17).
+🔍 Node 4 checking votes: 15/17
+⏳ Node 4 waiting for more votes (15/17).
+🔍 Node 2 checking votes: 16/17
+⏳ Node 2 waiting for more votes (16/17).
+🔍 Node 1 checking votes: 17/17
+✅ Node 1 reached Quorum (17/17). Moving to PreCommit/Commit phase.
+⏰ Node 1 in precommit 0.216851s
+📤 Node 1 sent PreCommit to all nodes in round: 0
+🔍 Node 12 checking votes: 13/17
+⏳ Node 12 waiting for more votes (13/17).
+🔍 Node 11 checking votes: 14/17
+⏳ Node 11 waiting for more votes (14/17).
+🔍 Node 3 checking votes: 16/17
+⏳ Node 3 waiting for more votes (16/17).
+🔍 Node 4 checking votes: 16/17
+⏳ Node 4 waiting for more votes (16/17).
+🔍 Node 2 checking votes: 17/17
+✅ Node 2 reached Quorum (17/17). Moving to PreCommit/Commit phase.
+⏰ Node 2 in precommit 0.216883s
+📤 Node 2 sent PreCommit to all nodes in round: 0
+🔍 Node 1 checking votes: 18/17
+🔍 Node 3 checking votes: 17/17
+✅ Node 3 reached Quorum (17/17). Moving to PreCommit/Commit phase.
+⏰ Node 3 in precommit 0.216891s
+📤 Node 3 sent PreCommit to all nodes in round: 0
+🔍 Node 4 checking votes: 17/17
+✅ Node 4 reached Quorum (17/17). Moving to PreCommit/Commit phase.
+⏰ Node 4 in precommit 0.216891s
+📤 Node 4 sent PreCommit to all nodes in round: 0
+🔍 Node 2 checking votes: 18/17
+🔍 Node 1 checking votes: 19/17
+🔍 Node 3 checking votes: 18/17
+🔍 Node 4 checking votes: 18/17
+🔍 Node 2 checking votes: 19/17
+🔍 Node 1 checking votes: 20/17
+🔍 Node 3 checking votes: 19/17
+🔍 Node 4 checking votes: 19/17
+🔍 Node 2 checking votes: 20/17
+🔍 Node 1 checking votes: 21/17
+🔍 Node 16 checking votes: 13/17
+⏳ Node 16 waiting for more votes (13/17).
+🔍 Node 3 checking votes: 20/17
+🔍 Node 4 checking votes: 20/17
+🔍 Node 2 checking votes: 21/17
+🔍 Node 1 checking votes: 22/17
+🔍 Node 16 checking votes: 14/17
+⏳ Node 16 waiting for more votes (14/17).
+🔍 Node 3 checking votes: 21/17
+🔍 Node 4 checking votes: 21/17
+🔍 Node 2 checking votes: 22/17
+🔍 Node 1 checking votes: 23/17
+🔍 Node 3 checking votes: 22/17
+🔍 Node 4 checking votes: 22/17
+🔍 Node 7 checking votes: 13/17
+⏳ Node 7 waiting for more votes (13/17).
+🔍 Node 8 checking votes: 13/17
+⏳ Node 8 waiting for more votes (13/17).
+🔍 Node 9 checking votes: 13/17
+⏳ Node 9 waiting for more votes (13/17).
+🔍 Node 2 checking votes: 23/17
+🔍 Node 1 checking votes: 24/17
+🔍 Node 3 checking votes: 23/17
+🔍 Node 4 checking votes: 23/17
+🔍 Node 7 checking votes: 14/17
+⏳ Node 7 waiting for more votes (14/17).
+🔍 Node 8 checking votes: 14/17
+⏳ Node 8 waiting for more votes (14/17).
+🔍 Node 9 checking votes: 14/17
+⏳ Node 9 waiting for more votes (14/17).
+🔍 Node 2 checking votes: 24/17
+🔍 Node 3 checking votes: 24/17
+🔍 Node 4 checking votes: 24/17
+🔍 Node 7 checking votes: 15/17
+⏳ Node 7 waiting for more votes (15/17).
+🔍 Node 8 checking votes: 15/17
+⏳ Node 8 waiting for more votes (15/17).
+🔍 Node 9 checking votes: 15/17
+⏳ Node 9 waiting for more votes (15/17).
+🔍 Node 21 checking votes: 13/17
+⏳ Node 21 waiting for more votes (13/17).
+🔍 Node 6 checking votes: 16/17
+⏳ Node 6 waiting for more votes (16/17).
+🔍 Node 7 checking votes: 16/17
+⏳ Node 7 waiting for more votes (16/17).
+🔍 Node 8 checking votes: 16/17
+⏳ Node 8 waiting for more votes (16/17).
+🔍 Node 9 checking votes: 16/17
+⏳ Node 9 waiting for more votes (16/17).
+🔍 Node 21 checking votes: 14/17
+⏳ Node 21 waiting for more votes (14/17).
+🔍 Node 6 checking votes: 17/17
+✅ Node 6 reached Quorum (17/17). Moving to PreCommit/Commit phase.
+⏰ Node 6 in precommit 0.217194s
+📤 Node 6 sent PreCommit to all nodes in round: 0
+🔍 Node 7 checking votes: 17/17
+✅ Node 7 reached Quorum (17/17). Moving to PreCommit/Commit phase.
+⏰ Node 7 in precommit 0.217198s
+📤 Node 7 sent PreCommit to all nodes in round: 0
+🔍 Node 8 checking votes: 17/17
+✅ Node 8 reached Quorum (17/17). Moving to PreCommit/Commit phase.
+⏰ Node 8 in precommit 0.217198s
+📤 Node 8 sent PreCommit to all nodes in round: 0
+🔍 Node 9 checking votes: 17/17
+✅ Node 9 reached Quorum (17/17). Moving to PreCommit/Commit phase.
+⏰ Node 9 in precommit 0.217198s
+📤 Node 9 sent PreCommit to all nodes in round: 0
+🔍 Node 21 checking votes: 15/17
+⏳ Node 21 waiting for more votes (15/17).
+🔍 Node 13 checking votes: 13/17
+⏳ Node 13 waiting for more votes (13/17).
+🔍 Node 14 checking votes: 13/17
+⏳ Node 14 waiting for more votes (13/17).
+🔍 Node 6 checking votes: 18/17
+🔍 Node 7 checking votes: 18/17
+🔍 Node 8 checking votes: 18/17
+🔍 Node 9 checking votes: 18/17
+🔍 Node 12 checking votes: 14/17
+⏳ Node 12 waiting for more votes (14/17).
+🔍 Node 11 checking votes: 15/17
+⏳ Node 11 waiting for more votes (15/17).
+🔍 Node 13 checking votes: 14/17
+⏳ Node 13 waiting for more votes (14/17).
+🔍 Node 14 checking votes: 14/17
+⏳ Node 14 waiting for more votes (14/17).
+🔍 Node 6 checking votes: 19/17
+🔍 Node 7 checking votes: 19/17
+🔍 Node 8 checking votes: 19/17
+🔍 Node 9 checking votes: 19/17
+🔍 Node 12 checking votes: 15/17
+⏳ Node 12 waiting for more votes (15/17).
+🔍 Node 11 checking votes: 16/17
+⏳ Node 11 waiting for more votes (16/17).
+🔍 Node 13 checking votes: 15/17
+⏳ Node 13 waiting for more votes (15/17).
+🔍 Node 14 checking votes: 15/17
+⏳ Node 14 waiting for more votes (15/17).
+🔍 Node 6 checking votes: 20/17
+🔍 Node 7 checking votes: 20/17
+🔍 Node 8 checking votes: 20/17
+🔍 Node 9 checking votes: 20/17
+🔍 Node 12 checking votes: 16/17
+⏳ Node 12 waiting for more votes (16/17).
+🔍 Node 11 checking votes: 17/17
+✅ Node 11 reached Quorum (17/17). Moving to PreCommit/Commit phase.
+⏰ Node 11 in precommit 0.217318s
+📤 Node 11 sent PreCommit to all nodes in round: 0
+🔍 Node 13 checking votes: 16/17
+⏳ Node 13 waiting for more votes (16/17).
+🔍 Node 14 checking votes: 16/17
+⏳ Node 14 waiting for more votes (16/17).
+🔍 Node 6 checking votes: 21/17
+🔍 Node 7 checking votes: 21/17
+🔍 Node 8 checking votes: 21/17
+🔍 Node 9 checking votes: 21/17
+🔍 Node 12 checking votes: 17/17
+✅ Node 12 reached Quorum (17/17). Moving to PreCommit/Commit phase.
+⏰ Node 12 in precommit 0.217346s
+📤 Node 12 sent PreCommit to all nodes in round: 0
+🔍 Node 11 checking votes: 18/17
+🔍 Node 13 checking votes: 17/17
+✅ Node 13 reached Quorum (17/17). Moving to PreCommit/Commit phase.
+⏰ Node 13 in precommit 0.217355s
+📤 Node 13 sent PreCommit to all nodes in round: 0
+🔍 Node 14 checking votes: 17/17
+✅ Node 14 reached Quorum (17/17). Moving to PreCommit/Commit phase.
+⏰ Node 14 in precommit 0.217355s
+📤 Node 14 sent PreCommit to all nodes in round: 0
+🔍 Node 6 checking votes: 22/17
+🔍 Node 17 checking votes: 13/17
+⏳ Node 17 waiting for more votes (13/17).
+🔍 Node 18 checking votes: 13/17
+⏳ Node 18 waiting for more votes (13/17).
+🔍 Node 19 checking votes: 13/17
+⏳ Node 19 waiting for more votes (13/17).
+🔍 Node 7 checking votes: 22/17
+🔍 Node 8 checking votes: 22/17
+🔍 Node 9 checking votes: 22/17
+🔍 Node 12 checking votes: 18/17
+🔍 Node 11 checking votes: 19/17
+🔍 Node 13 checking votes: 18/17
+🔍 Node 14 checking votes: 18/17
+🔍 Node 6 checking votes: 23/17
+🔍 Node 17 checking votes: 14/17
+⏳ Node 17 waiting for more votes (14/17).
+🔍 Node 18 checking votes: 14/17
+⏳ Node 18 waiting for more votes (14/17).
+🔍 Node 19 checking votes: 14/17
+⏳ Node 19 waiting for more votes (14/17).
+🔍 Node 7 checking votes: 23/17
+🔍 Node 8 checking votes: 23/17
+🔍 Node 9 checking votes: 23/17
+🔍 Node 16 checking votes: 15/17
+⏳ Node 16 waiting for more votes (15/17).
+🔍 Node 12 checking votes: 19/17
+🔍 Node 11 checking votes: 20/17
+🔍 Node 13 checking votes: 19/17
+🔍 Node 14 checking votes: 19/17
+🔍 Node 6 checking votes: 24/17
+🔍 Node 17 checking votes: 15/17
+⏳ Node 17 waiting for more votes (15/17).
+🔍 Node 18 checking votes: 15/17
+⏳ Node 18 waiting for more votes (15/17).
+🔍 Node 19 checking votes: 15/17
+⏳ Node 19 waiting for more votes (15/17).
+🔍 Node 7 checking votes: 24/17
+🔍 Node 8 checking votes: 24/17
+🔍 Node 9 checking votes: 24/17
+🔍 Node 16 checking votes: 16/17
+⏳ Node 16 waiting for more votes (16/17).
+🔍 Node 12 checking votes: 20/17
+🔍 Node 11 checking votes: 21/17
+🔍 Node 13 checking votes: 20/17
+🔍 Node 14 checking votes: 20/17
+🔍 Node 17 checking votes: 16/17
+⏳ Node 17 waiting for more votes (16/17).
+🔍 Node 18 checking votes: 16/17
+⏳ Node 18 waiting for more votes (16/17).
+🔍 Node 19 checking votes: 16/17
+⏳ Node 19 waiting for more votes (16/17).
+🔍 Node 16 checking votes: 17/17
+✅ Node 16 reached Quorum (17/17). Moving to PreCommit/Commit phase.
+⏰ Node 16 in precommit 0.217475s
+📤 Node 16 sent PreCommit to all nodes in round: 0
+🔍 Node 12 checking votes: 21/17
+🔍 Node 11 checking votes: 22/17
+🔍 Node 13 checking votes: 21/17
+🔍 Node 14 checking votes: 21/17
+🔍 Node 17 checking votes: 17/17
+✅ Node 17 reached Quorum (17/17). Moving to PreCommit/Commit phase.
+⏰ Node 17 in precommit 0.217491s
+📤 Node 17 sent PreCommit to all nodes in round: 0
+🔍 Node 18 checking votes: 17/17
+✅ Node 18 reached Quorum (17/17). Moving to PreCommit/Commit phase.
+⏰ Node 18 in precommit 0.217491s
+📤 Node 18 sent PreCommit to all nodes in round: 0
+🔍 Node 19 checking votes: 17/17
+✅ Node 19 reached Quorum (17/17). Moving to PreCommit/Commit phase.
+⏰ Node 19 in precommit 0.217491s
+📤 Node 19 sent PreCommit to all nodes in round: 0
+🔍 Node 16 checking votes: 18/17
+🔍 Node 12 checking votes: 22/17
+🔍 Node 11 checking votes: 23/17
+🔍 Node 13 checking votes: 22/17
+🔍 Node 14 checking votes: 22/17
+🔍 Node 17 checking votes: 18/17
+🔍 Node 18 checking votes: 18/17
+🔍 Node 19 checking votes: 18/17
+🔍 Node 22 checking votes: 13/17
+⏳ Node 22 waiting for more votes (13/17).
+🔍 Node 23 checking votes: 13/17
+⏳ Node 23 waiting for more votes (13/17).
+🔍 Node 24 checking votes: 13/17
+⏳ Node 24 waiting for more votes (13/17).
+🔍 Node 16 checking votes: 19/17
+🔍 Node 12 checking votes: 23/17
+🔍 Node 11 checking votes: 24/17
+🔍 Node 13 checking votes: 23/17
+🔍 Node 14 checking votes: 23/17
+🔍 Node 17 checking votes: 19/17
+🔍 Node 18 checking votes: 19/17
+🔍 Node 19 checking votes: 19/17
+🔍 Node 22 checking votes: 14/17
+⏳ Node 22 waiting for more votes (14/17).
+🔍 Node 23 checking votes: 14/17
+⏳ Node 23 waiting for more votes (14/17).
+🔍 Node 24 checking votes: 14/17
+⏳ Node 24 waiting for more votes (14/17).
+🔍 Node 16 checking votes: 20/17
+🔍 Node 12 checking votes: 24/17
+🔍 Node 13 checking votes: 24/17
+🔍 Node 14 checking votes: 24/17
+🔍 Node 17 checking votes: 20/17
+🔍 Node 18 checking votes: 20/17
+🔍 Node 19 checking votes: 20/17
+🔍 Node 22 checking votes: 15/17
+⏳ Node 22 waiting for more votes (15/17).
+🔍 Node 23 checking votes: 15/17
+⏳ Node 23 waiting for more votes (15/17).
+🔍 Node 24 checking votes: 15/17
+⏳ Node 24 waiting for more votes (15/17).
+🔍 Node 21 checking votes: 16/17
+⏳ Node 21 waiting for more votes (16/17).
+🔍 Node 16 checking votes: 21/17
+🔍 Node 17 checking votes: 21/17
+🔍 Node 18 checking votes: 21/17
+🔍 Node 19 checking votes: 21/17
+🔍 Node 22 checking votes: 16/17
+⏳ Node 22 waiting for more votes (16/17).
+🔍 Node 23 checking votes: 16/17
+⏳ Node 23 waiting for more votes (16/17).
+🔍 Node 24 checking votes: 16/17
+⏳ Node 24 waiting for more votes (16/17).
+🔍 Node 21 checking votes: 17/17
+✅ Node 21 reached Quorum (17/17). Moving to PreCommit/Commit phase.
+⏰ Node 21 in precommit 0.217635s
+📤 Node 21 sent PreCommit to all nodes in round: 0
+🔍 Node 16 checking votes: 22/17
+🔍 Node 17 checking votes: 22/17
+🔍 Node 18 checking votes: 22/17
+🔍 Node 19 checking votes: 22/17
+🔍 Node 22 checking votes: 17/17
+✅ Node 22 reached Quorum (17/17). Moving to PreCommit/Commit phase.
+⏰ Node 22 in precommit 0.217655s
+📤 Node 22 sent PreCommit to all nodes in round: 0
+🔍 Node 23 checking votes: 17/17
+✅ Node 23 reached Quorum (17/17). Moving to PreCommit/Commit phase.
+⏰ Node 23 in precommit 0.217655s
+📤 Node 23 sent PreCommit to all nodes in round: 0
+🔍 Node 24 checking votes: 17/17
+✅ Node 24 reached Quorum (17/17). Moving to PreCommit/Commit phase.
+⏰ Node 24 in precommit 0.217655s
+📤 Node 24 sent PreCommit to all nodes in round: 0
+🔍 Node 21 checking votes: 18/17
+🔍 Node 16 checking votes: 23/17
+🔍 Node 17 checking votes: 23/17
+🔍 Node 18 checking votes: 23/17
+🔍 Node 19 checking votes: 23/17
+🔍 Node 22 checking votes: 18/17
+🔍 Node 23 checking votes: 18/17
+🔍 Node 24 checking votes: 18/17
+🔍 Node 21 checking votes: 19/17
+🔍 Node 16 checking votes: 24/17
+🔍 Node 17 checking votes: 24/17
+🔍 Node 18 checking votes: 24/17
+🔍 Node 19 checking votes: 24/17
+🔍 Node 22 checking votes: 19/17
+🔍 Node 23 checking votes: 19/17
+🔍 Node 24 checking votes: 19/17
+🔍 Node 21 checking votes: 20/17
+🔍 Node 22 checking votes: 20/17
+🔍 Node 23 checking votes: 20/17
+🔍 Node 24 checking votes: 20/17
+🔍 Node 21 checking votes: 21/17
+🔍 Node 22 checking votes: 21/17
+🔍 Node 23 checking votes: 21/17
+🔍 Node 24 checking votes: 21/17
+🔍 Node 21 checking votes: 22/17
+🔍 Node 22 checking votes: 22/17
+🔍 Node 23 checking votes: 22/17
+🔍 Node 24 checking votes: 22/17
+🔍 Node 21 checking votes: 23/17
+🔍 Node 22 checking votes: 23/17
+🔍 Node 23 checking votes: 23/17
+🔍 Node 24 checking votes: 23/17
+🔍 Node 21 checking votes: 24/17
+🔍 Node 22 checking votes: 24/17
+🔍 Node 23 checking votes: 24/17
+🔍 Node 24 checking votes: 24/17
+📍 Node 7 COMMITTED Block 0 at Height 0 in 0.227034s
+📍 Node 8 COMMITTED Block 0 at Height 0 in 0.227034s
+📍 Node 9 COMMITTED Block 0 at Height 0 in 0.227034s
+📍 Node 6 COMMITTED Block 0 at Height 0 in 0.227129s
+📍 Node 13 COMMITTED Block 0 at Height 0 in 0.227193s
+📍 Node 14 COMMITTED Block 0 at Height 0 in 0.227193s
+📍 Node 12 COMMITTED Block 0 at Height 0 in 0.227216s
+📍 Node 11 COMMITTED Block 0 at Height 0 in 0.227221s
+📍 Node 17 COMMITTED Block 0 at Height 0 in 0.227329s
+📍 Node 18 COMMITTED Block 0 at Height 0 in 0.227329s
+📍 Node 19 COMMITTED Block 0 at Height 0 in 0.227329s
+📍 Node 16 COMMITTED Block 0 at Height 0 in 0.227377s
+📍 Node 22 COMMITTED Block 0 at Height 0 in 0.227493s
+📍 Node 23 COMMITTED Block 0 at Height 0 in 0.227493s
+📍 Node 24 COMMITTED Block 0 at Height 0 in 0.227493s
+📍 Node 21 COMMITTED Block 0 at Height 0 in 0.22757s
+📍 Node 0 COMMITTED Block 0 at Height 0 in 0.229213s
+📍 Node 0 COMMITTED Block 0 at Height 1 in 0.229245s
+📍 Node 0 COMMITTED Block 0 at Height 2 in 0.229254s
+📍 Node 0 COMMITTED Block 0 at Height 3 in 0.229254s
+📍 Node 0 COMMITTED Block 0 at Height 4 in 0.229707s
+📍 Node 10 COMMITTED Block 0 at Height 0 in 0.229707s
+📍 Node 15 COMMITTED Block 0 at Height 0 in 0.229707s
+📍 Node 20 COMMITTED Block 0 at Height 0 in 0.229707s
+📍 Node 0 COMMITTED Block 0 at Height 5 in 0.229867s
+📍 Node 5 COMMITTED Block 0 at Height 0 in 0.229867s
+📍 Node 15 COMMITTED Block 0 at Height 1 in 0.229867s
+📍 Node 20 COMMITTED Block 0 at Height 1 in 0.229867s
+📍 Node 0 COMMITTED Block 0 at Height 6 in 0.230003s
+📍 Node 5 COMMITTED Block 0 at Height 1 in 0.230003s
+📍 Node 10 COMMITTED Block 0 at Height 1 in 0.230003s
+📍 Node 20 COMMITTED Block 0 at Height 2 in 0.230003s
+📍 Node 0 COMMITTED Block 0 at Height 7 in 0.230167s
+⛔ Node 0 consensus process ended.
+📍 Node 5 COMMITTED Block 0 at Height 2 in 0.230167s
+📍 Node 10 COMMITTED Block 0 at Height 2 in 0.230167s
+📍 Node 15 COMMITTED Block 0 at Height 2 in 0.230167s
+📍 Node 5 COMMITTED Block 0 at Height 3 in 0.231369s
+📍 Node 5 COMMITTED Block 0 at Height 4 in 0.231372s
+📍 Node 5 COMMITTED Block 0 at Height 5 in 0.231372s
+📍 Node 5 COMMITTED Block 0 at Height 6 in 0.231372s
+📍 Node 2 COMMITTED Block 0 at Height 0 in 0.231938s
+📍 Node 1 COMMITTED Block 0 at Height 0 in 0.23197s
+📍 Node 11 COMMITTED Block 0 at Height 1 in 0.232106s
+📍 Node 16 COMMITTED Block 0 at Height 1 in 0.232106s
+📍 Node 21 COMMITTED Block 0 at Height 1 in 0.232106s
+📍 Node 12 COMMITTED Block 0 at Height 1 in 0.232142s
+📍 Node 17 COMMITTED Block 0 at Height 1 in 0.232142s
+📍 Node 22 COMMITTED Block 0 at Height 1 in 0.232142s
+📍 Node 3 COMMITTED Block 0 at Height 0 in 0.232179s
+📍 Node 13 COMMITTED Block 0 at Height 1 in 0.232179s
+📍 Node 18 COMMITTED Block 0 at Height 1 in 0.232179s
+📍 Node 23 COMMITTED Block 0 at Height 1 in 0.232179s
+📍 Node 4 COMMITTED Block 0 at Height 0 in 0.232215s
+📍 Node 14 COMMITTED Block 0 at Height 1 in 0.232215s
+📍 Node 19 COMMITTED Block 0 at Height 1 in 0.232215s
+📍 Node 24 COMMITTED Block 0 at Height 1 in 0.232215s
+📍 Node 6 COMMITTED Block 0 at Height 1 in 0.232265s
+📍 Node 2 COMMITTED Block 0 at Height 1 in 0.2323s
+📍 Node 7 COMMITTED Block 0 at Height 1 in 0.232302s
+📍 Node 1 COMMITTED Block 0 at Height 1 in 0.232332s
+📍 Node 8 COMMITTED Block 0 at Height 1 in 0.232338s
+📍 Node 9 COMMITTED Block 0 at Height 1 in 0.232374s
+📍 Node 11 COMMITTED Block 0 at Height 2 in 0.232468s
+📍 Node 16 COMMITTED Block 0 at Height 2 in 0.232468s
+📍 Node 21 COMMITTED Block 0 at Height 2 in 0.232468s
+📍 Node 12 COMMITTED Block 0 at Height 2 in 0.232505s
+📍 Node 17 COMMITTED Block 0 at Height 2 in 0.232505s
+📍 Node 22 COMMITTED Block 0 at Height 2 in 0.232505s
+📍 Node 3 COMMITTED Block 0 at Height 1 in 0.232541s
+📍 Node 13 COMMITTED Block 0 at Height 2 in 0.232541s
+📍 Node 18 COMMITTED Block 0 at Height 2 in 0.232541s
+📍 Node 23 COMMITTED Block 0 at Height 2 in 0.232541s
+📍 Node 4 COMMITTED Block 0 at Height 1 in 0.232577s
+📍 Node 14 COMMITTED Block 0 at Height 2 in 0.232577s
+📍 Node 19 COMMITTED Block 0 at Height 2 in 0.232577s
+📍 Node 24 COMMITTED Block 0 at Height 2 in 0.232577s
+📍 Node 6 COMMITTED Block 0 at Height 2 in 0.232628s
+📍 Node 2 COMMITTED Block 0 at Height 2 in 0.232663s
+📍 Node 7 COMMITTED Block 0 at Height 2 in 0.232664s
+📍 Node 1 COMMITTED Block 0 at Height 2 in 0.232695s
+📍 Node 8 COMMITTED Block 0 at Height 2 in 0.2327s
+📍 Node 9 COMMITTED Block 0 at Height 2 in 0.232737s
+📍 Node 11 COMMITTED Block 0 at Height 3 in 0.232831s
+📍 Node 16 COMMITTED Block 0 at Height 3 in 0.232831s
+📍 Node 21 COMMITTED Block 0 at Height 3 in 0.232831s
+📍 Node 12 COMMITTED Block 0 at Height 3 in 0.232867s
+📍 Node 17 COMMITTED Block 0 at Height 3 in 0.232867s
+📍 Node 22 COMMITTED Block 0 at Height 3 in 0.232867s
+📍 Node 3 COMMITTED Block 0 at Height 2 in 0.232903s
+📍 Node 13 COMMITTED Block 0 at Height 3 in 0.232903s
+📍 Node 18 COMMITTED Block 0 at Height 3 in 0.232903s
+📍 Node 23 COMMITTED Block 0 at Height 3 in 0.232903s
+📍 Node 4 COMMITTED Block 0 at Height 2 in 0.23294s
+📍 Node 14 COMMITTED Block 0 at Height 3 in 0.23294s
+📍 Node 19 COMMITTED Block 0 at Height 3 in 0.23294s
+📍 Node 24 COMMITTED Block 0 at Height 3 in 0.23294s
+📍 Node 6 COMMITTED Block 0 at Height 3 in 0.23299s
+📍 Node 2 COMMITTED Block 0 at Height 3 in 0.233025s
+📍 Node 7 COMMITTED Block 0 at Height 3 in 0.233026s
+📍 Node 1 COMMITTED Block 0 at Height 3 in 0.233057s
+📍 Node 8 COMMITTED Block 0 at Height 3 in 0.233063s
+📍 Node 9 COMMITTED Block 0 at Height 3 in 0.233099s
+📍 Node 3 COMMITTED Block 0 at Height 3 in 0.233266s
+📍 Node 4 COMMITTED Block 0 at Height 3 in 0.233302s
+📍 Node 10 COMMITTED Block 0 at Height 3 in 0.233305s
+📍 Node 10 COMMITTED Block 0 at Height 4 in 0.233332s
+📍 Node 10 COMMITTED Block 0 at Height 5 in 0.233341s
+📍 Node 10 COMMITTED Block 0 at Height 6 in 0.233341s
+📍 Node 2 COMMITTED Block 0 at Height 4 in 0.233388s
+📍 Node 1 COMMITTED Block 0 at Height 4 in 0.23342s
+📍 Node 3 COMMITTED Block 0 at Height 4 in 0.233628s
+📍 Node 4 COMMITTED Block 0 at Height 4 in 0.233664s
+📍 Node 2 COMMITTED Block 0 at Height 5 in 0.23375s
+📍 Node 1 COMMITTED Block 0 at Height 5 in 0.233782s
+📍 Node 3 COMMITTED Block 0 at Height 5 in 0.233991s
+📍 Node 4 COMMITTED Block 0 at Height 5 in 0.234027s
+📍 Node 7 COMMITTED Block 0 at Height 4 in 0.234093s
+📍 Node 6 COMMITTED Block 0 at Height 4 in 0.234097s
+📍 Node 2 COMMITTED Block 0 at Height 6 in 0.234112s
+📍 Node 1 COMMITTED Block 0 at Height 6 in 0.234144s
+📍 Node 3 COMMITTED Block 0 at Height 6 in 0.234353s
+📍 Node 4 COMMITTED Block 0 at Height 6 in 0.234389s
+📍 Node 8 COMMITTED Block 0 at Height 4 in 0.234456s
+📍 Node 7 COMMITTED Block 0 at Height 5 in 0.234459s
+📍 Node 6 COMMITTED Block 0 at Height 5 in 0.234459s
+📍 Node 0 COMMITTED Block 0 at Height 8 in 0.234593s
+⛔ Node 0 consensus process ended.
+📍 Node 0 COMMITTED Block 0 at Height 9 in 0.234629s
+⛔ Node 0 consensus process ended.
+📍 Node 0 COMMITTED Block 0 at Height 10 in 0.234665s
+⛔ Node 0 consensus process ended.
+📍 Node 0 COMMITTED Block 0 at Height 11 in 0.234702s
+⛔ Node 0 consensus process ended.
+📍 Node 0 COMMITTED Block 0 at Height 12 in 0.234717s
+⛔ Node 0 consensus process ended.
+📍 Node 0 COMMITTED Block 0 at Height 13 in 0.234753s
+⛔ Node 0 consensus process ended.
+📍 Node 0 COMMITTED Block 0 at Height 14 in 0.234789s
+⛔ Node 0 consensus process ended.
+📍 Node 9 COMMITTED Block 0 at Height 4 in 0.234818s
+📍 Node 8 COMMITTED Block 0 at Height 5 in 0.234818s
+📍 Node 7 COMMITTED Block 0 at Height 6 in 0.234822s
+📍 Node 6 COMMITTED Block 0 at Height 6 in 0.234822s
+📍 Node 0 COMMITTED Block 0 at Height 15 in 0.234826s
+⛔ Node 0 consensus process ended.
+📍 Node 0 COMMITTED Block 0 at Height 16 in 0.234874s
+⛔ Node 0 consensus process ended.
+📍 Node 0 COMMITTED Block 0 at Height 17 in 0.23491s
+⛔ Node 0 consensus process ended.
+📍 Node 0 COMMITTED Block 0 at Height 18 in 0.234946s
+⛔ Node 0 consensus process ended.
+📍 Node 0 COMMITTED Block 0 at Height 19 in 0.234982s
+⛔ Node 0 consensus process ended.
+📍 Node 0 COMMITTED Block 0 at Height 20 in 0.235034s
+⛔ Node 0 consensus process ended.
+📍 Node 0 COMMITTED Block 0 at Height 21 in 0.23507s
+⛔ Node 0 consensus process ended.
+📍 Node 0 COMMITTED Block 0 at Height 22 in 0.235106s
+⛔ Node 0 consensus process ended.
+📍 Node 0 COMMITTED Block 0 at Height 23 in 0.235142s
+⛔ Node 0 consensus process ended.
+📍 Node 9 COMMITTED Block 0 at Height 5 in 0.235181s
+📍 Node 8 COMMITTED Block 0 at Height 6 in 0.235181s
+📍 Node 15 COMMITTED Block 0 at Height 3 in 0.235273s
+📍 Node 15 COMMITTED Block 0 at Height 4 in 0.23529s
+📍 Node 15 COMMITTED Block 0 at Height 5 in 0.23529s
+📍 Node 15 COMMITTED Block 0 at Height 6 in 0.23529s
+📍 Node 9 COMMITTED Block 0 at Height 6 in 0.235543s
+📍 Node 5 COMMITTED Block 0 at Height 7 in 0.235699s
+⛔ Node 5 consensus process ended.
+📍 Node 5 COMMITTED Block 0 at Height 8 in 0.235735s
+⛔ Node 5 consensus process ended.
+📍 Node 5 COMMITTED Block 0 at Height 9 in 0.235772s
+⛔ Node 5 consensus process ended.
+📍 Node 5 COMMITTED Block 0 at Height 10 in 0.235808s
+⛔ Node 5 consensus process ended.
+📍 Node 12 COMMITTED Block 0 at Height 4 in 0.23603s
+📍 Node 11 COMMITTED Block 0 at Height 4 in 0.236057s
+📍 Node 13 COMMITTED Block 0 at Height 4 in 0.236392s
+📍 Node 11 COMMITTED Block 0 at Height 5 in 0.23642s
+📍 Node 12 COMMITTED Block 0 at Height 5 in 0.236428s
+📍 Node 5 COMMITTED Block 0 at Height 11 in 0.236529s
+⛔ Node 5 consensus process ended.
+📍 Node 5 COMMITTED Block 0 at Height 12 in 0.236565s
+⛔ Node 5 consensus process ended.
+📍 Node 5 COMMITTED Block 0 at Height 13 in 0.236601s
+⛔ Node 5 consensus process ended.
+📍 Node 5 COMMITTED Block 0 at Height 14 in 0.236638s
+⛔ Node 5 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 5 COMMITTED Block 0 at Height 15 in 0.236686s
+⛔ Node 5 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 5 COMMITTED Block 0 at Height 16 in 0.236722s
+⛔ Node 5 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 14 COMMITTED Block 0 at Height 4 in 0.236754s
+📍 Node 13 COMMITTED Block 0 at Height 5 in 0.236754s
+📍 Node 5 COMMITTED Block 0 at Height 17 in 0.236758s
+⛔ Node 5 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 11 COMMITTED Block 0 at Height 6 in 0.236782s
+📍 Node 12 COMMITTED Block 0 at Height 6 in 0.236791s
+📍 Node 5 COMMITTED Block 0 at Height 18 in 0.236794s
+⛔ Node 5 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 5 COMMITTED Block 0 at Height 19 in 0.236846s
+⛔ Node 5 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 5 COMMITTED Block 0 at Height 20 in 0.236882s
+⛔ Node 5 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 5 COMMITTED Block 0 at Height 21 in 0.236918s
+⛔ Node 5 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 5 COMMITTED Block 0 at Height 22 in 0.236954s
+⛔ Node 5 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 14 COMMITTED Block 0 at Height 5 in 0.237117s
+📍 Node 13 COMMITTED Block 0 at Height 6 in 0.237117s
+📍 Node 20 COMMITTED Block 0 at Height 3 in 0.237245s
+📍 Node 20 COMMITTED Block 0 at Height 4 in 0.237266s
+📍 Node 20 COMMITTED Block 0 at Height 5 in 0.237266s
+📍 Node 20 COMMITTED Block 0 at Height 6 in 0.237266s
+📍 Node 1 COMMITTED Block 0 at Height 7 in 0.237318s
+⛔ Node 1 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 10 COMMITTED Block 0 at Height 7 in 0.237511s
+⛔ Node 10 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 10 COMMITTED Block 0 at Height 8 in 0.237547s
+⛔ Node 10 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 10 COMMITTED Block 0 at Height 9 in 0.237584s
+⛔ Node 10 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 10 COMMITTED Block 0 at Height 10 in 0.23762s
+⛔ Node 10 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 2 COMMITTED Block 0 at Height 7 in 0.23768s
+⛔ Node 2 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 1 COMMITTED Block 0 at Height 8 in 0.23768s
+⛔ Node 1 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 10 COMMITTED Block 0 at Height 11 in 0.237854s
+⛔ Node 10 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 10 COMMITTED Block 0 at Height 12 in 0.237891s
+⛔ Node 10 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 10 COMMITTED Block 0 at Height 13 in 0.237927s
+⛔ Node 10 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 10 COMMITTED Block 0 at Height 14 in 0.237963s
+⛔ Node 10 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 3 COMMITTED Block 0 at Height 7 in 0.238042s
+⛔ Node 3 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 2 COMMITTED Block 0 at Height 8 in 0.238042s
+⛔ Node 2 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 1 COMMITTED Block 0 at Height 9 in 0.238042s
+⛔ Node 1 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 4 COMMITTED Block 0 at Height 7 in 0.238405s
+⛔ Node 4 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 3 COMMITTED Block 0 at Height 8 in 0.238405s
+⛔ Node 3 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 2 COMMITTED Block 0 at Height 9 in 0.238405s
+⛔ Node 2 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 1 COMMITTED Block 0 at Height 10 in 0.238405s
+⛔ Node 1 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 10 COMMITTED Block 0 at Height 15 in 0.238498s
+⛔ Node 10 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 10 COMMITTED Block 0 at Height 16 in 0.238534s
+⛔ Node 10 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 10 COMMITTED Block 0 at Height 17 in 0.23857s
+⛔ Node 10 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 10 COMMITTED Block 0 at Height 18 in 0.238606s
+⛔ Node 10 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 10 COMMITTED Block 0 at Height 19 in 0.238658s
+⛔ Node 10 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 10 COMMITTED Block 0 at Height 20 in 0.238694s
+⛔ Node 10 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 10 COMMITTED Block 0 at Height 21 in 0.23873s
+⛔ Node 10 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 10 COMMITTED Block 0 at Height 22 in 0.238766s
+⛔ Node 10 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 4 COMMITTED Block 0 at Height 8 in 0.238767s
+⛔ Node 4 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 3 COMMITTED Block 0 at Height 9 in 0.238767s
+⛔ Node 3 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 2 COMMITTED Block 0 at Height 10 in 0.238767s
+⛔ Node 2 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 1 COMMITTED Block 0 at Height 11 in 0.238767s
+⛔ Node 1 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 4 COMMITTED Block 0 at Height 9 in 0.23913s
+⛔ Node 4 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 3 COMMITTED Block 0 at Height 10 in 0.23913s
+⛔ Node 3 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 2 COMMITTED Block 0 at Height 11 in 0.23913s
+⛔ Node 2 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 1 COMMITTED Block 0 at Height 12 in 0.23913s
+⛔ Node 1 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 15 COMMITTED Block 0 at Height 7 in 0.239323s
+⛔ Node 15 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 15 COMMITTED Block 0 at Height 8 in 0.239359s
+⛔ Node 15 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 15 COMMITTED Block 0 at Height 9 in 0.239396s
+⛔ Node 15 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 15 COMMITTED Block 0 at Height 10 in 0.239432s
+⛔ Node 15 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 4 COMMITTED Block 0 at Height 10 in 0.239492s
+⛔ Node 4 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 3 COMMITTED Block 0 at Height 11 in 0.239492s
+⛔ Node 3 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 2 COMMITTED Block 0 at Height 12 in 0.239492s
+⛔ Node 2 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 1 COMMITTED Block 0 at Height 13 in 0.239492s
+⛔ Node 1 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 15 COMMITTED Block 0 at Height 11 in 0.239666s
+⛔ Node 15 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 15 COMMITTED Block 0 at Height 12 in 0.239703s
+⛔ Node 15 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 4 COMMITTED Block 0 at Height 11 in 0.239854s
+⛔ Node 4 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 3 COMMITTED Block 0 at Height 12 in 0.239854s
+⛔ Node 3 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 2 COMMITTED Block 0 at Height 13 in 0.239854s
+⛔ Node 2 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 1 COMMITTED Block 0 at Height 14 in 0.239854s
+⛔ Node 1 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 4 COMMITTED Block 0 at Height 12 in 0.240217s
+⛔ Node 4 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 3 COMMITTED Block 0 at Height 13 in 0.240217s
+⛔ Node 3 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 2 COMMITTED Block 0 at Height 14 in 0.240217s
+⛔ Node 2 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 1 COMMITTED Block 0 at Height 15 in 0.240217s
+⛔ Node 1 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 4 COMMITTED Block 0 at Height 13 in 0.240579s
+⛔ Node 4 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 3 COMMITTED Block 0 at Height 14 in 0.240579s
+⛔ Node 3 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 2 COMMITTED Block 0 at Height 15 in 0.240579s
+⛔ Node 2 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 1 COMMITTED Block 0 at Height 16 in 0.240579s
+⛔ Node 1 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 4 COMMITTED Block 0 at Height 14 in 0.240942s
+⛔ Node 4 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 3 COMMITTED Block 0 at Height 15 in 0.240942s
+⛔ Node 3 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 2 COMMITTED Block 0 at Height 16 in 0.240942s
+⛔ Node 2 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 1 COMMITTED Block 0 at Height 17 in 0.240942s
+⛔ Node 1 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 4 COMMITTED Block 0 at Height 15 in 0.241304s
+⛔ Node 4 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 3 COMMITTED Block 0 at Height 16 in 0.241304s
+⛔ Node 3 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 2 COMMITTED Block 0 at Height 17 in 0.241304s
+⛔ Node 2 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 1 COMMITTED Block 0 at Height 18 in 0.241304s
+⛔ Node 1 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 4 COMMITTED Block 0 at Height 16 in 0.241666s
+⛔ Node 4 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 3 COMMITTED Block 0 at Height 17 in 0.241666s
+⛔ Node 3 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 2 COMMITTED Block 0 at Height 18 in 0.241666s
+⛔ Node 2 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 1 COMMITTED Block 0 at Height 19 in 0.241666s
+⛔ Node 1 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 4 COMMITTED Block 0 at Height 17 in 0.242029s
+⛔ Node 4 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+📍 Node 3 COMMITTED Block 0 at Height 18 in 0.242029s
+⛔ Node 3 consensus process ended.
+✅ All nodes finished. Stopping simulation.
+⏳ Node 7 starts H=7 R=7
+⏳ Node 8 starts H=7 R=7
+⏳ Node 9 starts H=7 R=7
+⏳ Node 6 starts H=7 R=7
+⏳ Node 13 starts H=7 R=7
+⏳ Node 14 starts H=6 R=6
+⏳ Node 12 starts H=7 R=7
+⏳ Node 11 starts H=7 R=7
+⏳ Node 17 starts H=4 R=4
+⏳ Node 18 starts H=4 R=4
+⏳ Node 19 starts H=4 R=4
+⏳ Node 16 starts H=4 R=4
+⏳ Node 22 starts H=4 R=4
+⏳ Node 23 starts H=4 R=4
+⏳ Node 24 starts H=4 R=4
+⏳ Node 21 starts H=4 R=4
+⏳ Node 20 starts H=7 R=7
+⏳ Node 20 starts H=7 R=7
+⏳ Node 20 starts H=7 R=7
+⏳ Node 11 starts H=7 R=7
+⏳ Node 16 starts H=4 R=4
+⏳ Node 21 starts H=4 R=4
+⏳ Node 12 starts H=7 R=7
+⏳ Node 17 starts H=4 R=4
+⏳ Node 22 starts H=4 R=4
+⏳ Node 13 starts H=7 R=7
+⏳ Node 18 starts H=4 R=4
+⏳ Node 23 starts H=4 R=4
+⏳ Node 14 starts H=6 R=6
+⏳ Node 19 starts H=4 R=4
+⏳ Node 24 starts H=4 R=4
+⏳ Node 6 starts H=7 R=7
+⏳ Node 7 starts H=7 R=7
+⏳ Node 8 starts H=7 R=7
+⏳ Node 9 starts H=7 R=7
+⏳ Node 11 starts H=7 R=7
+⏳ Node 16 starts H=4 R=4
+⏳ Node 21 starts H=4 R=4
+⏳ Node 12 starts H=7 R=7
+⏳ Node 17 starts H=4 R=4
+⏳ Node 22 starts H=4 R=4
+⏳ Node 13 starts H=7 R=7
+⏳ Node 18 starts H=4 R=4
+⏳ Node 23 starts H=4 R=4
+⏳ Node 14 starts H=6 R=6
+⏳ Node 19 starts H=4 R=4
+⏳ Node 24 starts H=4 R=4
+⏳ Node 6 starts H=7 R=7
+⏳ Node 7 starts H=7 R=7
+⏳ Node 8 starts H=7 R=7
+⏳ Node 9 starts H=7 R=7
+⏳ Node 11 starts H=7 R=7
+⏳ Node 16 starts H=4 R=4
+⏳ Node 21 starts H=4 R=4
+⏳ Node 12 starts H=7 R=7
+⏳ Node 17 starts H=4 R=4
+⏳ Node 22 starts H=4 R=4
+⏳ Node 13 starts H=7 R=7
+⏳ Node 18 starts H=4 R=4
+⏳ Node 23 starts H=4 R=4
+⏳ Node 14 starts H=6 R=6
+⏳ Node 19 starts H=4 R=4
+⏳ Node 24 starts H=4 R=4
+⏳ Node 6 starts H=7 R=7
+⏳ Node 7 starts H=7 R=7
+⏳ Node 8 starts H=7 R=7
+⏳ Node 9 starts H=7 R=7
+⏳ Node 7 starts H=7 R=7
+⏳ Node 6 starts H=7 R=7
+⏳ Node 8 starts H=7 R=7
+⏳ Node 7 starts H=7 R=7
+⏳ Node 6 starts H=7 R=7
+⏳ Node 9 starts H=7 R=7
+⏳ Node 8 starts H=7 R=7
+⏳ Node 7 starts H=7 R=7
+⏳ Node 6 starts H=7 R=7
+⏳ Node 9 starts H=7 R=7
+⏳ Node 8 starts H=7 R=7
+⏳ Node 9 starts H=7 R=7
+⏳ Node 12 starts H=7 R=7
+⏳ Node 11 starts H=7 R=7
+⏳ Node 13 starts H=7 R=7
+⏳ Node 11 starts H=7 R=7
+⏳ Node 12 starts H=7 R=7
+⏳ Node 14 starts H=6 R=6
+⏳ Node 13 starts H=7 R=7
+⏳ Node 11 starts H=7 R=7
+⏳ Node 12 starts H=7 R=7
+⏳ Node 14 starts H=6 R=6
+⏳ Node 13 starts H=7 R=7
+⏳ Node 20 starts H=7 R=7
+⏳ Node 20 starts H=7 R=7
+⏳ Node 20 starts H=7 R=7
+⏳ Node 20 starts H=7 R=7
+📍 Node 7 in propose, round: 7
+⏰ Node 7 sent Proposal to all nodes in round: 7 (Height: 7) at 0.192212s
+📍 Node 14 in propose, round: 6
+⏰ Node 14 sent Proposal to all nodes in round: 6 (Height: 6) at 0.190076s
+📍 Node 24 in propose, round: 4
+⏰ Node 24 sent Proposal to all nodes in round: 4 (Height: 4) at 0.194553s
+📍 Node 14 in propose, round: 6
+⏰ Node 14 sent Proposal to all nodes in round: 6 (Height: 6) at 0.195098s
+📍 Node 24 in propose, round: 4
+⏰ Node 24 sent Proposal to all nodes in round: 4 (Height: 4) at 0.199275s
+📍 Node 7 in propose, round: 7
+⏰ Node 7 sent Proposal to all nodes in round: 7 (Height: 7) at 0.19748s
+📍 Node 14 in propose, round: 6
+⏰ Node 14 sent Proposal to all nodes in round: 6 (Height: 6) at 0.19546s
+📍 Node 24 in propose, round: 4
+⏰ Node 24 sent Proposal to all nodes in round: 4 (Height: 4) at 0.199638s
+📍 Node 7 in propose, round: 7
+⏰ Node 7 sent Proposal to all nodes in round: 7 (Height: 7) at 0.197842s
+📍 Node 14 in propose, round: 6
+⏰ Node 14 sent Proposal to all nodes in round: 6 (Height: 6) at 0.195823s
+📍 Node 24 in propose, round: 4
+⏰ Node 24 sent Proposal to all nodes in round: 4 (Height: 4) at 0.2s
+📍 Node 7 in propose, round: 7
+⏰ Node 7 sent Proposal to all nodes in round: 7 (Height: 7) at 0.198205s
+📍 Node 7 in propose, round: 7
+⏰ Node 7 sent Proposal to all nodes in round: 7 (Height: 7) at 0.199272s
+⏳ Node 6 waiting for more propose.
+🔍 Node 6 checking propose: 1 out of 25
+✅ Node 6 received enough propose. Moving to next phase.
+⏰ Node 6 in precommit 0.2s
+📤 Node 6 sent PreCommit to all nodes in round: 7
+⏳ Node 6 waiting for more votes (1/17).
+📍 Node 7 in propose, round: 7
+⏰ Node 7 sent Proposal to all nodes in round: 7 (Height: 7) at 0.199638s
+⏳ Node 8 waiting for more propose.
+🔍 Node 8 checking propose: 1 out of 25
+✅ Node 8 received enough propose. Moving to next phase.
+⏰ Node 8 in precommit 0.2s
+📤 Node 8 sent PreCommit to all nodes in round: 7
+⏳ Node 8 waiting for more votes (1/17).
+📍 Node 7 in propose, round: 7
+⏰ Node 7 sent Proposal to all nodes in round: 7 (Height: 7) at 0.2s
+⏳ Node 9 waiting for more propose.
+🔍 Node 9 checking propose: 1 out of 25
+✅ Node 9 received enough propose. Moving to next phase.
+⏰ Node 9 in precommit 0.2s
+📤 Node 9 sent PreCommit to all nodes in round: 7
+⏳ Node 9 waiting for more votes (1/17).
+📍 Node 14 in propose, round: 6
+⏰ Node 14 sent Proposal to all nodes in round: 6 (Height: 6) at 0.199638s
+📍 Node 14 in propose, round: 6
+⏰ Node 14 sent Proposal to all nodes in round: 6 (Height: 6) at 0.2s
+🔍 Node 7 checking votes: 1/17
+⏳ Node 7 waiting for more votes (1/17).
+🔍 Node 8 checking votes: 2/17
+⏳ Node 8 waiting for more votes (2/17).
+🔍 Node 9 checking votes: 2/17
+⏳ Node 9 waiting for more votes (2/17).
+🔍 Node 6 checking votes: 2/17
+⏳ Node 6 waiting for more votes (2/17).
+🔍 Node 7 checking votes: 2/17
+⏳ Node 7 waiting for more votes (2/17).
+🔍 Node 9 checking votes: 3/17
+⏳ Node 9 waiting for more votes (3/17).
+🔍 Node 7 checking votes: 3/17
+⏳ Node 7 waiting for more votes (3/17).
+🔍 Node 8 checking votes: 3/17
+⏳ Node 8 waiting for more votes (3/17).
+🔍 Node 6 checking votes: 3/17
+⏳ Node 6 waiting for more votes (3/17).
+⏳ Node 21 waiting for more propose.
+🔍 Node 21 checking propose: 1 out of 25
+✅ Node 21 received enough propose. Moving to next phase.
+⏰ Node 21 in precommit 0.2s
+📤 Node 21 sent PreCommit to all nodes in round: 4
+⏳ Node 21 waiting for more votes (1/17).
+⏳ Node 22 waiting for more propose.
+🔍 Node 22 checking propose: 1 out of 25
+✅ Node 22 received enough propose. Moving to next phase.
+⏰ Node 22 in precommit 0.2s
+📤 Node 22 sent PreCommit to all nodes in round: 4
+⏳ Node 22 waiting for more votes (1/17).
+⏳ Node 11 waiting for more propose.
+🔍 Node 11 checking propose: 1 out of 25
+✅ Node 11 received enough propose. Moving to next phase.
+⏰ Node 11 in precommit 0.2s
+📤 Node 11 sent PreCommit to all nodes in round: 7
+⏳ Node 11 waiting for more votes (1/17).
+⏳ Node 23 waiting for more propose.
+🔍 Node 23 checking propose: 1 out of 25
+✅ Node 23 received enough propose. Moving to next phase.
+⏰ Node 23 in precommit 0.2s
+📤 Node 23 sent PreCommit to all nodes in round: 4
+⏳ Node 23 waiting for more votes (1/17).
+⏳ Node 12 waiting for more propose.
+🔍 Node 12 checking propose: 1 out of 25
+✅ Node 12 received enough propose. Moving to next phase.
+⏰ Node 12 in precommit 0.2s
+📤 Node 12 sent PreCommit to all nodes in round: 7
+⏳ Node 12 waiting for more votes (1/17).
+⏳ Node 13 waiting for more propose.
+🔍 Node 13 checking propose: 1 out of 25
+✅ Node 13 received enough propose. Moving to next phase.
+⏰ Node 13 in precommit 0.2s
+📤 Node 13 sent PreCommit to all nodes in round: 7
+⏳ Node 13 waiting for more votes (1/17).
+⏳ Node 20 waiting for more propose.
+🔍 Node 20 checking propose: 1 out of 25
+✅ Node 20 received enough propose. Moving to next phase.
+⏰ Node 20 in precommit 0.2s
+📤 Node 20 sent PreCommit to all nodes in round: 7
+⏳ Node 20 waiting for more votes (1/17).
+🔍 Node 20 checking votes: 2/17
+⏳ Node 20 waiting for more votes (2/17).
+🔍 Node 20 checking votes: 3/17
+⏳ Node 20 waiting for more votes (3/17).
+🔍 Node 20 checking votes: 4/17
+⏳ Node 20 waiting for more votes (4/17).
+⏳ Node 16 waiting for more propose.
+🔍 Node 16 checking propose: 1 out of 25
+✅ Node 16 received enough propose. Moving to next phase.
+⏰ Node 16 in precommit 0.2s
+📤 Node 16 sent PreCommit to all nodes in round: 4
+⏳ Node 16 waiting for more votes (1/17).
+🔍 Node 11 checking votes: 2/17
+⏳ Node 11 waiting for more votes (2/17).
+🔍 Node 12 checking votes: 2/17
+⏳ Node 12 waiting for more votes (2/17).
+🔍 Node 13 checking votes: 2/17
+⏳ Node 13 waiting for more votes (2/17).
+⏳ Node 17 waiting for more propose.
+🔍 Node 17 checking propose: 1 out of 25
+✅ Node 17 received enough propose. Moving to next phase.
+⏰ Node 17 in precommit 0.2s
+📤 Node 17 sent PreCommit to all nodes in round: 4
+⏳ Node 17 waiting for more votes (1/17).
+🔍 Node 11 checking votes: 3/17
+⏳ Node 11 waiting for more votes (3/17).
+🔍 Node 12 checking votes: 3/17
+⏳ Node 12 waiting for more votes (3/17).
+🔍 Node 13 checking votes: 3/17
+⏳ Node 13 waiting for more votes (3/17).
+⏳ Node 18 waiting for more propose.
+🔍 Node 18 checking propose: 1 out of 25
+✅ Node 18 received enough propose. Moving to next phase.
+⏰ Node 18 in precommit 0.2s
+📤 Node 18 sent PreCommit to all nodes in round: 4
+⏳ Node 18 waiting for more votes (1/17).
+🔍 Node 11 checking votes: 4/17
+⏳ Node 11 waiting for more votes (4/17).
+🔍 Node 12 checking votes: 4/17
+⏳ Node 12 waiting for more votes (4/17).
+🔍 Node 13 checking votes: 4/17
+⏳ Node 13 waiting for more votes (4/17).
+⏳ Node 19 waiting for more propose.
+🔍 Node 19 checking propose: 1 out of 25
+✅ Node 19 received enough propose. Moving to next phase.
+⏰ Node 19 in precommit 0.2s
+📤 Node 19 sent PreCommit to all nodes in round: 4
+⏳ Node 19 waiting for more votes (1/17).
+🔍 Node 24 checking votes: 1/17
+⏳ Node 24 waiting for more votes (1/17).
+🔍 Node 12 checking votes: 5/17
+⏳ Node 12 waiting for more votes (5/17).
+🔍 Node 13 checking votes: 5/17
+⏳ Node 13 waiting for more votes (5/17).
+🔍 Node 21 checking votes: 2/17
+⏳ Node 21 waiting for more votes (2/17).
+🔍 Node 23 checking votes: 2/17
+⏳ Node 23 waiting for more votes (2/17).
+🔍 Node 22 checking votes: 2/17
+⏳ Node 22 waiting for more votes (2/17).
+🔍 Node 13 checking votes: 6/17
+⏳ Node 13 waiting for more votes (6/17).
+🔍 Node 21 checking votes: 3/17
+⏳ Node 21 waiting for more votes (3/17).
+🔍 Node 11 checking votes: 5/17
+⏳ Node 11 waiting for more votes (5/17).
+🔍 Node 22 checking votes: 3/17
+⏳ Node 22 waiting for more votes (3/17).
+🔍 Node 24 checking votes: 2/17
+⏳ Node 24 waiting for more votes (2/17).
+🔍 Node 23 checking votes: 3/17
+⏳ Node 23 waiting for more votes (3/17).
+🔍 Node 11 checking votes: 6/17
+⏳ Node 11 waiting for more votes (6/17).
+🔍 Node 12 checking votes: 6/17
+⏳ Node 12 waiting for more votes (6/17).
+🔍 Node 24 checking votes: 3/17
+⏳ Node 24 waiting for more votes (3/17).
+🔍 Node 17 checking votes: 2/17
+⏳ Node 17 waiting for more votes (2/17).
+🔍 Node 18 checking votes: 2/17
+⏳ Node 18 waiting for more votes (2/17).
+🔍 Node 19 checking votes: 2/17
+⏳ Node 19 waiting for more votes (2/17).
+🔍 Node 20 checking votes: 5/17
+⏳ Node 20 waiting for more votes (5/17).
+🔍 Node 16 checking votes: 2/17
+⏳ Node 16 waiting for more votes (2/17).
+🔍 Node 18 checking votes: 3/17
+⏳ Node 18 waiting for more votes (3/17).
+🔍 Node 19 checking votes: 3/17
+⏳ Node 19 waiting for more votes (3/17).
+🔍 Node 20 checking votes: 6/17
+⏳ Node 20 waiting for more votes (6/17).
+🔍 Node 16 checking votes: 3/17
+⏳ Node 16 waiting for more votes (3/17).
+🔍 Node 11 checking votes: 7/17
+⏳ Node 11 waiting for more votes (7/17).
+🔍 Node 12 checking votes: 7/17
+⏳ Node 12 waiting for more votes (7/17).
+🔍 Node 8 checking votes: 4/17
+⏳ Node 8 waiting for more votes (4/17).
+🔍 Node 13 checking votes: 7/17
+⏳ Node 13 waiting for more votes (7/17).
+🔍 Node 9 checking votes: 4/17
+⏳ Node 9 waiting for more votes (4/17).
+🔍 Node 17 checking votes: 3/17
+⏳ Node 17 waiting for more votes (3/17).
+🔍 Node 19 checking votes: 4/17
+⏳ Node 19 waiting for more votes (4/17).
+🔍 Node 6 checking votes: 4/17
+⏳ Node 6 waiting for more votes (4/17).
+🔍 Node 20 checking votes: 7/17
+⏳ Node 20 waiting for more votes (7/17).
+🔍 Node 16 checking votes: 4/17
+⏳ Node 16 waiting for more votes (4/17).
+🔍 Node 17 checking votes: 4/17
+⏳ Node 17 waiting for more votes (4/17).
+🔍 Node 18 checking votes: 4/17
+⏳ Node 18 waiting for more votes (4/17).
+🔍 Node 7 checking votes: 4/17
+⏳ Node 7 waiting for more votes (4/17).
+🔍 Node 16 checking votes: 5/17
+⏳ Node 16 waiting for more votes (5/17).
+🔍 Node 17 checking votes: 5/17
+⏳ Node 17 waiting for more votes (5/17).
+🔍 Node 18 checking votes: 5/17
+⏳ Node 18 waiting for more votes (5/17).
+🔍 Node 19 checking votes: 5/17
+⏳ Node 19 waiting for more votes (5/17).
+🔍 Node 6 checking votes: 5/17
+⏳ Node 6 waiting for more votes (5/17).
+🔍 Node 7 checking votes: 5/17
+⏳ Node 7 waiting for more votes (5/17).
+🔍 Node 8 checking votes: 5/17
+⏳ Node 8 waiting for more votes (5/17).
+🔍 Node 16 checking votes: 6/17
+⏳ Node 16 waiting for more votes (6/17).
+🔍 Node 17 checking votes: 6/17
+⏳ Node 17 waiting for more votes (6/17).
+🔍 Node 9 checking votes: 5/17
+⏳ Node 9 waiting for more votes (5/17).
+🔍 Node 18 checking votes: 6/17
+⏳ Node 18 waiting for more votes (6/17).
+🔍 Node 19 checking votes: 6/17
+⏳ Node 19 waiting for more votes (6/17).
+🔍 Node 6 checking votes: 6/17
+⏳ Node 6 waiting for more votes (6/17).
+🔍 Node 7 checking votes: 6/17
+⏳ Node 7 waiting for more votes (6/17).
+🔍 Node 8 checking votes: 6/17
+⏳ Node 8 waiting for more votes (6/17).
+🔍 Node 9 checking votes: 6/17
+⏳ Node 9 waiting for more votes (6/17).
+🔍 Node 16 checking votes: 7/17
+⏳ Node 16 waiting for more votes (7/17).
+🔍 Node 17 checking votes: 7/17
+⏳ Node 17 waiting for more votes (7/17).
+🔍 Node 18 checking votes: 7/17
+⏳ Node 18 waiting for more votes (7/17).
+🔍 Node 19 checking votes: 7/17
+⏳ Node 19 waiting for more votes (7/17).
+🔍 Node 6 checking votes: 7/17
+⏳ Node 6 waiting for more votes (7/17).
+🔍 Node 7 checking votes: 7/17
+⏳ Node 7 waiting for more votes (7/17).
+🔍 Node 8 checking votes: 7/17
+⏳ Node 8 waiting for more votes (7/17).
+🔍 Node 9 checking votes: 7/17
+⏳ Node 9 waiting for more votes (7/17).
+🔍 Node 21 checking votes: 4/17
+⏳ Node 21 waiting for more votes (4/17).
+🔍 Node 22 checking votes: 4/17
+⏳ Node 22 waiting for more votes (4/17).
+🔍 Node 23 checking votes: 4/17
+⏳ Node 23 waiting for more votes (4/17).
+🔍 Node 24 checking votes: 4/17
+⏳ Node 24 waiting for more votes (4/17).
+🔍 Node 22 checking votes: 5/17
+⏳ Node 22 waiting for more votes (5/17).
+🔍 Node 23 checking votes: 5/17
+⏳ Node 23 waiting for more votes (5/17).
+🔍 Node 24 checking votes: 5/17
+⏳ Node 24 waiting for more votes (5/17).
+🔍 Node 21 checking votes: 5/17
+⏳ Node 21 waiting for more votes (5/17).
+🔍 Node 23 checking votes: 6/17
+⏳ Node 23 waiting for more votes (6/17).
+🔍 Node 24 checking votes: 6/17
+⏳ Node 24 waiting for more votes (6/17).
+🔍 Node 22 checking votes: 6/17
+⏳ Node 22 waiting for more votes (6/17).
+🔍 Node 21 checking votes: 6/17
+⏳ Node 21 waiting for more votes (6/17).
+🔍 Node 21 checking votes: 7/17
+⏳ Node 21 waiting for more votes (7/17).
+🔍 Node 24 checking votes: 7/17
+⏳ Node 24 waiting for more votes (7/17).
+🔍 Node 23 checking votes: 7/17
+⏳ Node 23 waiting for more votes (7/17).
+🔍 Node 22 checking votes: 7/17
+⏳ Node 22 waiting for more votes (7/17).
+⏳ Node 7 waiting for more propose.
+🔍 Node 7 checking propose: 1 out of 25
+✅ Node 7 received enough propose. Moving to next phase.
+⏰ Node 7 in precommit 0.2s
+📤 Node 7 sent PreCommit to all nodes in round: 7
+⏳ Node 7 waiting for more votes (8/17).
+⏳ Node 14 waiting for more propose.
+🔍 Node 14 checking propose: 1 out of 25
+✅ Node 14 received enough propose. Moving to next phase.
+⏰ Node 14 in precommit 0.2s
+📤 Node 14 sent PreCommit to all nodes in round: 6
+⏳ Node 14 waiting for more votes (1/17).
+⏳ Node 24 waiting for more propose.
+🔍 Node 24 checking propose: 1 out of 25
+✅ Node 24 received enough propose. Moving to next phase.
+⏰ Node 24 in precommit 0.2s
+📤 Node 24 sent PreCommit to all nodes in round: 4
+⏳ Node 24 waiting for more votes (8/17).
+🔍 Node 6 checking votes: 8/17
+⏳ Node 6 waiting for more votes (8/17).
+🔍 Node 8 checking votes: 8/17
+⏳ Node 8 waiting for more votes (8/17).
+🔍 Node 9 checking votes: 8/17
+⏳ Node 9 waiting for more votes (8/17).
+🔍 Node 21 checking votes: 8/17
+⏳ Node 21 waiting for more votes (8/17).
+🔍 Node 22 checking votes: 8/17
+⏳ Node 22 waiting for more votes (8/17).
+🔍 Node 23 checking votes: 8/17
+⏳ Node 23 waiting for more votes (8/17).
+🔍 Node 20 checking votes: 8/17
+⏳ Node 20 waiting for more votes (8/17).
+🔍 Node 11 checking votes: 8/17
+⏳ Node 11 waiting for more votes (8/17).
+🔍 Node 12 checking votes: 8/17
+⏳ Node 12 waiting for more votes (8/17).
+🔍 Node 13 checking votes: 8/17
+⏳ Node 13 waiting for more votes (8/17).
+🔍 Node 16 checking votes: 8/17
+⏳ Node 16 waiting for more votes (8/17).
+🔍 Node 17 checking votes: 8/17
+⏳ Node 17 waiting for more votes (8/17).
+🔍 Node 18 checking votes: 8/17
+⏳ Node 18 waiting for more votes (8/17).
+🔍 Node 19 checking votes: 8/17
+⏳ Node 19 waiting for more votes (8/17).
+======================== CPU USAGE ============================
+User CPU time:   0.259118 sec
+System CPU time: 0.085083 sec
+======================== MEMORY USAGE =========================
+Max RSS:         56480 KB
+======================== THROUGHPUT ============================
+Total Transactions: 20
+Simulation Time: 5.59445 sec
+Throughput: 28.5998 transactions per second
+transactionTimings0,1.31.34203
+timing.confirmTime1.34203timing.appendTime1.3
+transactionTimings1,1.31.34203
+timing.confirmTime1.34203timing.appendTime1.3
+transactionTimings2,1.31.34203
+timing.confirmTime1.34203timing.appendTime1.3
+transactionTimings3,1.31.34203
+timing.confirmTime1.34203timing.appendTime1.3
+transactionTimings4,1.31.34203
+timing.confirmTime1.34203timing.appendTime1.3
+transactionTimings5,1.31.34203
+timing.confirmTime1.34203timing.appendTime1.3
+transactionTimings6,1.31.34203
+timing.confirmTime1.34203timing.appendTime1.3
+transactionTimings7,1.31.34203
+timing.confirmTime1.34203timing.appendTime1.3
+transactionTimings8,1.31.34203
+timing.confirmTime1.34203timing.appendTime1.3
+transactionTimings9,1.31.34203
+timing.confirmTime1.34203timing.appendTime1.3
+transactionTimings10,1.31.34203
+timing.confirmTime1.34203timing.appendTime1.3
+transactionTimings11,1.31.34203
+timing.confirmTime1.34203timing.appendTime1.3
+transactionTimings12,1.31.34203
+timing.confirmTime1.34203timing.appendTime1.3
+transactionTimings13,1.31.34203
+timing.confirmTime1.34203timing.appendTime1.3
+transactionTimings14,1.31.34203
+timing.confirmTime1.34203timing.appendTime1.3
+transactionTimings15,1.31.34203
+timing.confirmTime1.34203timing.appendTime1.3
+transactionTimings16,1.31.34203
+timing.confirmTime1.34203timing.appendTime1.3
+transactionTimings17,1.31.34203
+timing.confirmTime1.34203timing.appendTime1.3
+transactionTimings18,1.31.34203
+timing.confirmTime1.34203timing.appendTime1.3
+transactionTimings19,1.31.34203
+timing.confirmTime1.34203timing.appendTime1.3
+======================== TRANSACTION CONFIRMATION LATENCY ============================
+Confirmed Transactions: 20
+Average Latency: 0.0420288 sec
+Total time for all blocks (from Node 0): 5.59445 sec
+✅ Metrics saved to metrics.csv

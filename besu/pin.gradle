@@ -1,0 +1,12 @@
+// One library (bcpkix 1.80) asks for any version 1.80.x of two others. Newer versions than 1.80 are not in the
+// list of verified files of this Besu version, so Gradle stops. This file keeps the verified versions.
+// Use:  ./gradlew -I /path/to/favre-consensus/besu/pin.gradle ...
+allprojects {
+  configurations.all {
+    resolutionStrategy {
+      force 'org.bouncycastle:bcpkix-jdk18on:1.80',
+            'org.bouncycastle:bcprov-jdk18on:1.80',
+            'org.bouncycastle:bcutil-jdk18on:1.80'
+    }
+  }
+}

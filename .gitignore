@@ -1,0 +1,41 @@
+# results of own runs
+ns3/own_results/
+analysis/out/
+
+# Python
+__pycache__/
+*.pyc
+
+# NS-3 and C++ build files
+build/
+cmake-cache/
+*.o
+*_network.xml
+
+# Besu build files and network data (keys must never be pushed)
+.gradle/
+logs/
+networkFiles/
+Node-*/
+**/data/key
+**/data/key.pub
+BlsKey
+BlsKey.pub
+*.key
+*.pem
+.env
+
+# LaTeX
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+
+# editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*

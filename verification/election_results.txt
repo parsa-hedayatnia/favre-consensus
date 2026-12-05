@@ -1,0 +1,22 @@
+== 1. exponential score, 25 stakes of the data set, 200000 rounds each
+   lambda=inf  empty rounds 0.0000 (theory 0.0000)  candidates per round 25.00 (theory 25.00, at most lambda)  chi-square against the stake shares 19.3 (24 degrees of freedom, 95% limit 36.4)
+   lambda=3.0  empty rounds 0.0495 (theory 0.0498)  candidates per round 2.78 (theory 2.78, at most lambda)  chi-square against the stake shares 16.6 (24 degrees of freedom, 95% limit 36.4)
+== 2. linear score u/w
+   lambda=inf  empty -0.0000 (exp(-lambda)=0.0000)  largest share 0.0793 wins 0.0815  moved probability (total variation) 0.0086  ratio to the share between 0.950 and 1.029
+   lambda=3.0  empty 0.0379 (exp(-lambda)=0.0498)  largest share 0.0793 wins 0.0812  moved probability (total variation) 0.0074  ratio to the share between 0.956 and 1.024
+      bounds of the proposition: between 0.762 and 1.312
+   ten equal stakes, lambda=inf  every validator wins 0.1000 of the non-empty rounds, empty -0.0000
+   ten equal stakes, lambda=3.0  every validator wins 0.1000 of the non-empty rounds, empty 0.0282
+   two validators, closed form 1 - a/(2b) for the larger one
+   stakes 1:1  share 0.5000 | linear exact 0.5000 | closed form 0.5000 | excess a(b-a)/(2b(a+b)) = 0.0000
+   stakes 1:2  share 0.6667 | linear exact 0.7500 | closed form 0.7500 | excess a(b-a)/(2b(a+b)) = 0.0833
+   stakes 1:4  share 0.8000 | linear exact 0.8750 | closed form 0.8750 | excess a(b-a)/(2b(a+b)) = 0.0750
+   stakes 1:10  share 0.9091 | linear exact 0.9500 | closed form 0.9500 | excess a(b-a)/(2b(a+b)) = 0.0409
+== 3. splitting stake 4 (against one validator with stake 4) into k equal identities
+   k=1  linear: 0.5000   exponential: 0.5000 (exact)
+   k=2  linear: 0.4167   exponential: 0.5000 (exact)
+   k=4  linear: 0.3898   exponential: 0.5000 (exact)
+   k=8  linear: 0.3784   exponential: 0.5000 (exact)
+== 4. failed rounds per stable height, at most 1/g - 1
+   lambda=inf  0.053  0.111  0.176  0.250  0.333  0.429  0.500
+   lambda=3.0  0.108  0.169  0.238  0.315  0.403  0.503  0.579

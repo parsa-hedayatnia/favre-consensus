@@ -1,0 +1,1 @@
+unequal voting power: 200000 trials (100011 fast, 99989 slow, 76393 with P larger than F), selection always returned the decided block

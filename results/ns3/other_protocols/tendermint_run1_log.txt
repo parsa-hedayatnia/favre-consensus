@@ -1,0 +1,2600 @@
+======================== CPU USAGE ============================
+User CPU time: 0.047667 sec
+System CPU time: 0.047667 sec
+======================== MEMORY USAGE ============================
+Memory usage: 48320 KB
+📍 node id : 0 ----  in phase:  newRound ---- round : 0
+💍 node id : 0 ---- Selecting proposers: 1
+📍 node id : 1 ----  in phase:  newRound ---- round : 0
+💍 node id : 1 ---- Selecting proposers: 1
+📍 node id : 2 ----  in phase:  newRound ---- round : 0
+💍 node id : 2 ---- Selecting proposers: 1
+📍 node id : 3 ----  in phase:  newRound ---- round : 0
+💍 node id : 3 ---- Selecting proposers: 1
+📍 node id : 4 ----  in phase:  newRound ---- round : 0
+💍 node id : 4 ---- Selecting proposers: 1
+📍 node id : 5 ----  in phase:  newRound ---- round : 0
+💍 node id : 5 ---- Selecting proposers: 1
+📍 node id : 6 ----  in phase:  newRound ---- round : 0
+💍 node id : 6 ---- Selecting proposers: 1
+📍 node id : 7 ----  in phase:  newRound ---- round : 0
+💍 node id : 7 ---- Selecting proposers: 1
+📍 node id : 8 ----  in phase:  newRound ---- round : 0
+💍 node id : 8 ---- Selecting proposers: 1
+📍 node id : 9 ----  in phase:  newRound ---- round : 0
+💍 node id : 9 ---- Selecting proposers: 1
+📍 node id : 10 ----  in phase:  newRound ---- round : 0
+💍 node id : 10 ---- Selecting proposers: 1
+📍 node id : 11 ----  in phase:  newRound ---- round : 0
+💍 node id : 11 ---- Selecting proposers: 1
+📍 node id : 12 ----  in phase:  newRound ---- round : 0
+💍 node id : 12 ---- Selecting proposers: 1
+📍 node id : 13 ----  in phase:  newRound ---- round : 0
+💍 node id : 13 ---- Selecting proposers: 1
+📍 node id : 14 ----  in phase:  newRound ---- round : 0
+💍 node id : 14 ---- Selecting proposers: 1
+📍 node id : 15 ----  in phase:  newRound ---- round : 0
+💍 node id : 15 ---- Selecting proposers: 1
+📍 node id : 16 ----  in phase:  newRound ---- round : 0
+💍 node id : 16 ---- Selecting proposers: 1
+📍 node id : 17 ----  in phase:  newRound ---- round : 0
+💍 node id : 17 ---- Selecting proposers: 1
+📍 node id : 18 ----  in phase:  newRound ---- round : 0
+💍 node id : 18 ---- Selecting proposers: 1
+📍 node id : 19 ----  in phase:  newRound ---- round : 0
+💍 node id : 19 ---- Selecting proposers: 1
+📍 node id : 20 ----  in phase:  newRound ---- round : 0
+💍 node id : 20 ---- Selecting proposers: 1
+📍 node id : 21 ----  in phase:  newRound ---- round : 0
+💍 node id : 21 ---- Selecting proposers: 1
+📍 node id : 22 ----  in phase:  newRound ---- round : 0
+💍 node id : 22 ---- Selecting proposers: 1
+📍 node id : 23 ----  in phase:  newRound ---- round : 0
+💍 node id : 23 ---- Selecting proposers: 1
+📍 node id : 24 ----  in phase:  newRound ---- round : 0
+💍 node id : 24 ---- Selecting proposers: 1
+📍 node id : 1 ----  in phase:  propose ---- round : 0
+📥 node id : 0 ----  Receive Proposal from Node: 1
+📥 node id : 2 ----  Receive Proposal from Node: 1
+📥 node id : 3 ----  Receive Proposal from Node: 1
+📥 node id : 4 ----  Receive Proposal from Node: 1
+📥 node id : 5 ----  Receive Proposal from Node: 1
+📥 node id : 10 ----  Receive Proposal from Node: 1
+📥 node id : 6 ----  Receive Proposal from Node: 1
+📥 node id : 15 ----  Receive Proposal from Node: 1
+📥 node id : 7 ----  Receive Proposal from Node: 1
+📥 node id : 8 ----  Receive Proposal from Node: 1
+📥 node id : 9 ----  Receive Proposal from Node: 1
+📥 node id : 11 ----  Receive Proposal from Node: 1
+📥 node id : 20 ----  Receive Proposal from Node: 1
+📥 node id : 12 ----  Receive Proposal from Node: 1
+📥 node id : 13 ----  Receive Proposal from Node: 1
+📥 node id : 14 ----  Receive Proposal from Node: 1
+📥 node id : 16 ----  Receive Proposal from Node: 1
+📥 node id : 17 ----  Receive Proposal from Node: 1
+📥 node id : 18 ----  Receive Proposal from Node: 1
+📥 node id : 19 ----  Receive Proposal from Node: 1
+📥 node id : 21 ----  Receive Proposal from Node: 1
+📥 node id : 22 ----  Receive Proposal from Node: 1
+📥 node id : 23 ----  Receive Proposal from Node: 1
+📥 node id : 24 ----  Receive Proposal from Node: 1
+📍 node id : 0 ----  in phase:  preVote ---- round : 0
+📤 Node 0 Send PreVote message to Validator sent.
+📍 node id : 2 ----  in phase:  preVote ---- round : 0
+📤 Node 2 Send PreVote message to Validator sent.
+📍 node id : 3 ----  in phase:  preVote ---- round : 0
+📤 Node 3 Send PreVote message to Validator sent.
+📍 node id : 4 ----  in phase:  preVote ---- round : 0
+📤 Node 4 Send PreVote message to Validator sent.
+📍 node id : 5 ----  in phase:  preVote ---- round : 0
+📤 Node 5 Send PreVote message to Validator sent.
+📍 node id : 6 ----  in phase:  preVote ---- round : 0
+📤 Node 6 Send PreVote message to Validator sent.
+📍 node id : 7 ----  in phase:  preVote ---- round : 0
+📤 Node 7 Send PreVote message to Validator sent.
+📍 node id : 8 ----  in phase:  preVote ---- round : 0
+📤 Node 8 Send PreVote message to Validator sent.
+📍 node id : 9 ----  in phase:  preVote ---- round : 0
+📤 Node 9 Send PreVote message to Validator sent.
+📍 node id : 10 ----  in phase:  preVote ---- round : 0
+📤 Node 10 Send PreVote message to Validator sent.
+📍 node id : 11 ----  in phase:  preVote ---- round : 0
+📤 Node 11 Send PreVote message to Validator sent.
+📍 node id : 12 ----  in phase:  preVote ---- round : 0
+📤 Node 12 Send PreVote message to Validator sent.
+📍 node id : 13 ----  in phase:  preVote ---- round : 0
+📤 Node 13 Send PreVote message to Validator sent.
+📍 node id : 14 ----  in phase:  preVote ---- round : 0
+📤 Node 14 Send PreVote message to Validator sent.
+📍 node id : 15 ----  in phase:  preVote ---- round : 0
+📤 Node 15 Send PreVote message to Validator sent.
+📍 node id : 16 ----  in phase:  preVote ---- round : 0
+📤 Node 16 Send PreVote message to Validator sent.
+📍 node id : 17 ----  in phase:  preVote ---- round : 0
+📤 Node 17 Send PreVote message to Validator sent.
+📍 node id : 18 ----  in phase:  preVote ---- round : 0
+📤 Node 18 Send PreVote message to Validator sent.
+📍 node id : 19 ----  in phase:  preVote ---- round : 0
+📤 Node 19 Send PreVote message to Validator sent.
+📍 node id : 20 ----  in phase:  preVote ---- round : 0
+📤 Node 20 Send PreVote message to Validator sent.
+📍 node id : 21 ----  in phase:  preVote ---- round : 0
+📤 Node 21 Send PreVote message to Validator sent.
+📍 node id : 22 ----  in phase:  preVote ---- round : 0
+📤 Node 22 Send PreVote message to Validator sent.
+📍 node id : 23 ----  in phase:  preVote ---- round : 0
+📤 Node 23 Send PreVote message to Validator sent.
+📍 node id : 24 ----  in phase:  preVote ---- round : 0
+📤 Node 24 Send PreVote message to Validator sent.
+📍node id : 0 ----  in phase :  preCommit ---- round : 0
+🔍 Node 0 Check the number of PreVotes: 23 from 24
+📤 Node 0 Sent the PreCommit message to all nodes in the network.
+📍node id : 2 ----  in phase :  preCommit ---- round : 0
+🔍 Node 2 Check the number of PreVotes: 23 from 24
+📤 Node 2 Sent the PreCommit message to all nodes in the network.
+📍node id : 3 ----  in phase :  preCommit ---- round : 0
+🔍 Node 3 Check the number of PreVotes: 23 from 24
+📤 Node 3 Sent the PreCommit message to all nodes in the network.
+📍node id : 4 ----  in phase :  preCommit ---- round : 0
+🔍 Node 4 Check the number of PreVotes: 23 from 24
+📤 Node 4 Sent the PreCommit message to all nodes in the network.
+📍node id : 5 ----  in phase :  preCommit ---- round : 0
+🔍 Node 5 Check the number of PreVotes: 23 from 24
+📤 Node 5 Sent the PreCommit message to all nodes in the network.
+📍node id : 6 ----  in phase :  preCommit ---- round : 0
+🔍 Node 6 Check the number of PreVotes: 23 from 24
+📤 Node 6 Sent the PreCommit message to all nodes in the network.
+📍node id : 7 ----  in phase :  preCommit ---- round : 0
+🔍 Node 7 Check the number of PreVotes: 23 from 24
+📤 Node 7 Sent the PreCommit message to all nodes in the network.
+📍node id : 8 ----  in phase :  preCommit ---- round : 0
+🔍 Node 8 Check the number of PreVotes: 23 from 24
+📤 Node 8 Sent the PreCommit message to all nodes in the network.
+📍node id : 9 ----  in phase :  preCommit ---- round : 0
+🔍 Node 9 Check the number of PreVotes: 23 from 24
+📤 Node 9 Sent the PreCommit message to all nodes in the network.
+📍node id : 10 ----  in phase :  preCommit ---- round : 0
+🔍 Node 10 Check the number of PreVotes: 23 from 24
+📤 Node 10 Sent the PreCommit message to all nodes in the network.
+📍node id : 11 ----  in phase :  preCommit ---- round : 0
+🔍 Node 11 Check the number of PreVotes: 23 from 24
+📤 Node 11 Sent the PreCommit message to all nodes in the network.
+📍node id : 12 ----  in phase :  preCommit ---- round : 0
+🔍 Node 12 Check the number of PreVotes: 23 from 24
+📤 Node 12 Sent the PreCommit message to all nodes in the network.
+📍node id : 13 ----  in phase :  preCommit ---- round : 0
+🔍 Node 13 Check the number of PreVotes: 23 from 24
+📤 Node 13 Sent the PreCommit message to all nodes in the network.
+📍node id : 14 ----  in phase :  preCommit ---- round : 0
+🔍 Node 14 Check the number of PreVotes: 23 from 24
+📤 Node 14 Sent the PreCommit message to all nodes in the network.
+📍node id : 15 ----  in phase :  preCommit ---- round : 0
+🔍 Node 15 Check the number of PreVotes: 23 from 24
+📤 Node 15 Sent the PreCommit message to all nodes in the network.
+📍node id : 16 ----  in phase :  preCommit ---- round : 0
+🔍 Node 16 Check the number of PreVotes: 23 from 24
+📤 Node 16 Sent the PreCommit message to all nodes in the network.
+📍node id : 17 ----  in phase :  preCommit ---- round : 0
+🔍 Node 17 Check the number of PreVotes: 23 from 24
+📤 Node 17 Sent the PreCommit message to all nodes in the network.
+📍node id : 18 ----  in phase :  preCommit ---- round : 0
+🔍 Node 18 Check the number of PreVotes: 23 from 24
+📤 Node 18 Sent the PreCommit message to all nodes in the network.
+📍node id : 19 ----  in phase :  preCommit ---- round : 0
+🔍 Node 19 Check the number of PreVotes: 23 from 24
+📤 Node 19 Sent the PreCommit message to all nodes in the network.
+📍node id : 20 ----  in phase :  preCommit ---- round : 0
+🔍 Node 20 Check the number of PreVotes: 23 from 24
+📤 Node 20 Sent the PreCommit message to all nodes in the network.
+📍node id : 21 ----  in phase :  preCommit ---- round : 0
+🔍 Node 21 Check the number of PreVotes: 23 from 24
+📤 Node 21 Sent the PreCommit message to all nodes in the network.
+📍node id : 22 ----  in phase :  preCommit ---- round : 0
+🔍 Node 22 Check the number of PreVotes: 23 from 24
+📤 Node 22 Sent the PreCommit message to all nodes in the network.
+📍node id : 23 ----  in phase :  preCommit ---- round : 0
+🔍 Node 23 Check the number of PreVotes: 23 from 24
+📤 Node 23 Sent the PreCommit message to all nodes in the network.
+📍node id : 24 ----  in phase :  preCommit ---- round : 0
+🔍 Node 24 Check the number of PreVotes: 23 from 24
+📤 Node 24 Sent the PreCommit message to all nodes in the network.
+📍 node id : 1 ----  in phase:  commit ---- round : 0
+🔍 Node 1 Check the number of PreCommits: 24 from 24
+📤 Node 1 Sent theCommit message to all nodes in the network.
+📍 node id : 0 ----  in phase:  commit ---- round : 0
+🔍 Node 0 Check the number of PreCommits: 23 from 24
+📤 Node 0 Sent theCommit message to all nodes in the network.
+📍 node id : 2 ----  in phase:  commit ---- round : 0
+🔍 Node 2 Check the number of PreCommits: 23 from 24
+📤 Node 2 Sent theCommit message to all nodes in the network.
+📍 node id : 3 ----  in phase:  commit ---- round : 0
+🔍 Node 3 Check the number of PreCommits: 23 from 24
+📤 Node 3 Sent theCommit message to all nodes in the network.
+📍 node id : 4 ----  in phase:  commit ---- round : 0
+🔍 Node 4 Check the number of PreCommits: 23 from 24
+📤 Node 4 Sent theCommit message to all nodes in the network.
+📍 node id : 5 ----  in phase:  commit ---- round : 0
+🔍 Node 5 Check the number of PreCommits: 23 from 24
+📤 Node 5 Sent theCommit message to all nodes in the network.
+📍 node id : 6 ----  in phase:  commit ---- round : 0
+🔍 Node 6 Check the number of PreCommits: 23 from 24
+📤 Node 6 Sent theCommit message to all nodes in the network.
+📍 node id : 7 ----  in phase:  commit ---- round : 0
+🔍 Node 7 Check the number of PreCommits: 23 from 24
+📤 Node 7 Sent theCommit message to all nodes in the network.
+📍 node id : 8 ----  in phase:  commit ---- round : 0
+🔍 Node 8 Check the number of PreCommits: 23 from 24
+📤 Node 8 Sent theCommit message to all nodes in the network.
+📍 node id : 9 ----  in phase:  commit ---- round : 0
+🔍 Node 9 Check the number of PreCommits: 23 from 24
+📤 Node 9 Sent theCommit message to all nodes in the network.
+📍 node id : 10 ----  in phase:  commit ---- round : 0
+🔍 Node 10 Check the number of PreCommits: 23 from 24
+📤 Node 10 Sent theCommit message to all nodes in the network.
+📍 node id : 11 ----  in phase:  commit ---- round : 0
+🔍 Node 11 Check the number of PreCommits: 23 from 24
+📤 Node 11 Sent theCommit message to all nodes in the network.
+📍 node id : 12 ----  in phase:  commit ---- round : 0
+🔍 Node 12 Check the number of PreCommits: 23 from 24
+📤 Node 12 Sent theCommit message to all nodes in the network.
+📍 node id : 13 ----  in phase:  commit ---- round : 0
+🔍 Node 13 Check the number of PreCommits: 23 from 24
+📤 Node 13 Sent theCommit message to all nodes in the network.
+📍 node id : 14 ----  in phase:  commit ---- round : 0
+🔍 Node 14 Check the number of PreCommits: 23 from 24
+📤 Node 14 Sent theCommit message to all nodes in the network.
+📍 node id : 15 ----  in phase:  commit ---- round : 0
+🔍 Node 15 Check the number of PreCommits: 23 from 24
+📤 Node 15 Sent theCommit message to all nodes in the network.
+📍 node id : 16 ----  in phase:  commit ---- round : 0
+🔍 Node 16 Check the number of PreCommits: 23 from 24
+📤 Node 16 Sent theCommit message to all nodes in the network.
+📍 node id : 17 ----  in phase:  commit ---- round : 0
+🔍 Node 17 Check the number of PreCommits: 23 from 24
+📤 Node 17 Sent theCommit message to all nodes in the network.
+📍 node id : 18 ----  in phase:  commit ---- round : 0
+🔍 Node 18 Check the number of PreCommits: 23 from 24
+📤 Node 18 Sent theCommit message to all nodes in the network.
+📍 node id : 19 ----  in phase:  commit ---- round : 0
+🔍 Node 19 Check the number of PreCommits: 23 from 24
+📤 Node 19 Sent theCommit message to all nodes in the network.
+📍 node id : 20 ----  in phase:  commit ---- round : 0
+🔍 Node 20 Check the number of PreCommits: 23 from 24
+📤 Node 20 Sent theCommit message to all nodes in the network.
+📍 node id : 21 ----  in phase:  commit ---- round : 0
+🔍 Node 21 Check the number of PreCommits: 23 from 24
+📤 Node 21 Sent theCommit message to all nodes in the network.
+📍 node id : 22 ----  in phase:  commit ---- round : 0
+🔍 Node 22 Check the number of PreCommits: 23 from 24
+📤 Node 22 Sent theCommit message to all nodes in the network.
+📍 node id : 23 ----  in phase:  commit ---- round : 0
+🔍 Node 23 Check the number of PreCommits: 23 from 24
+📤 Node 23 Sent theCommit message to all nodes in the network.
+📍 node id : 24 ----  in phase:  commit ---- round : 0
+🔍 Node 24 Check the number of PreCommits: 23 from 24
+📤 Node 24 Sent theCommit message to all nodes in the network.
+✅ Node 1 block  0added to the chain.
+✅ Node 0 block  0added to the chain.
+✅ Node 2 block  0added to the chain.
+✅ Node 3 block  0added to the chain.
+✅ Node 4 block  0added to the chain.
+✅ Node 5 block  0added to the chain.
+✅ Node 6 block  0added to the chain.
+✅ Node 7 block  0added to the chain.
+✅ Node 8 block  0added to the chain.
+✅ Node 9 block  0added to the chain.
+✅ Node 10 block  0added to the chain.
+✅ Node 11 block  0added to the chain.
+✅ Node 12 block  0added to the chain.
+✅ Node 13 block  0added to the chain.
+✅ Node 14 block  0added to the chain.
+✅ Node 15 block  0added to the chain.
+✅ Node 16 block  0added to the chain.
+✅ Node 17 block  0added to the chain.
+✅ Node 18 block  0added to the chain.
+✅ Node 19 block  0added to the chain.
+✅ Node 20 block  0added to the chain.
+✅ Node 21 block  0added to the chain.
+✅ Node 22 block  0added to the chain.
+✅ Node 23 block  0added to the chain.
+✅ Node 24 block  0added to the chain.
+⏳ node id : 1 ---- round : 0 consensus duration : 0.6
+📍 node id : 1 ----  in phase:  newRound ---- round : 1
+💍 node id : 1 ---- Selecting proposers: 3
+⏳ node id : 0 ---- round : 0 consensus duration : 0.6
+📍 node id : 0 ----  in phase:  newRound ---- round : 1
+💍 node id : 0 ---- Selecting proposers: 3
+⏳ node id : 2 ---- round : 0 consensus duration : 0.6
+📍 node id : 2 ----  in phase:  newRound ---- round : 1
+💍 node id : 2 ---- Selecting proposers: 3
+⏳ node id : 3 ---- round : 0 consensus duration : 0.6
+📍 node id : 3 ----  in phase:  newRound ---- round : 1
+💍 node id : 3 ---- Selecting proposers: 3
+⏳ node id : 4 ---- round : 0 consensus duration : 0.6
+📍 node id : 4 ----  in phase:  newRound ---- round : 1
+💍 node id : 4 ---- Selecting proposers: 3
+⏳ node id : 5 ---- round : 0 consensus duration : 0.6
+📍 node id : 5 ----  in phase:  newRound ---- round : 1
+💍 node id : 5 ---- Selecting proposers: 3
+⏳ node id : 6 ---- round : 0 consensus duration : 0.6
+📍 node id : 6 ----  in phase:  newRound ---- round : 1
+💍 node id : 6 ---- Selecting proposers: 3
+⏳ node id : 7 ---- round : 0 consensus duration : 0.6
+📍 node id : 7 ----  in phase:  newRound ---- round : 1
+💍 node id : 7 ---- Selecting proposers: 3
+⏳ node id : 8 ---- round : 0 consensus duration : 0.6
+📍 node id : 8 ----  in phase:  newRound ---- round : 1
+💍 node id : 8 ---- Selecting proposers: 3
+⏳ node id : 9 ---- round : 0 consensus duration : 0.6
+📍 node id : 9 ----  in phase:  newRound ---- round : 1
+💍 node id : 9 ---- Selecting proposers: 3
+⏳ node id : 10 ---- round : 0 consensus duration : 0.6
+📍 node id : 10 ----  in phase:  newRound ---- round : 1
+💍 node id : 10 ---- Selecting proposers: 3
+⏳ node id : 11 ---- round : 0 consensus duration : 0.6
+📍 node id : 11 ----  in phase:  newRound ---- round : 1
+💍 node id : 11 ---- Selecting proposers: 3
+⏳ node id : 12 ---- round : 0 consensus duration : 0.6
+📍 node id : 12 ----  in phase:  newRound ---- round : 1
+💍 node id : 12 ---- Selecting proposers: 3
+⏳ node id : 13 ---- round : 0 consensus duration : 0.6
+📍 node id : 13 ----  in phase:  newRound ---- round : 1
+💍 node id : 13 ---- Selecting proposers: 3
+⏳ node id : 14 ---- round : 0 consensus duration : 0.6
+📍 node id : 14 ----  in phase:  newRound ---- round : 1
+💍 node id : 14 ---- Selecting proposers: 3
+⏳ node id : 15 ---- round : 0 consensus duration : 0.6
+📍 node id : 15 ----  in phase:  newRound ---- round : 1
+💍 node id : 15 ---- Selecting proposers: 3
+⏳ node id : 16 ---- round : 0 consensus duration : 0.6
+📍 node id : 16 ----  in phase:  newRound ---- round : 1
+💍 node id : 16 ---- Selecting proposers: 3
+⏳ node id : 17 ---- round : 0 consensus duration : 0.6
+📍 node id : 17 ----  in phase:  newRound ---- round : 1
+💍 node id : 17 ---- Selecting proposers: 3
+⏳ node id : 18 ---- round : 0 consensus duration : 0.6
+📍 node id : 18 ----  in phase:  newRound ---- round : 1
+💍 node id : 18 ---- Selecting proposers: 3
+⏳ node id : 19 ---- round : 0 consensus duration : 0.6
+📍 node id : 19 ----  in phase:  newRound ---- round : 1
+💍 node id : 19 ---- Selecting proposers: 3
+⏳ node id : 20 ---- round : 0 consensus duration : 0.6
+📍 node id : 20 ----  in phase:  newRound ---- round : 1
+💍 node id : 20 ---- Selecting proposers: 3
+⏳ node id : 21 ---- round : 0 consensus duration : 0.6
+📍 node id : 21 ----  in phase:  newRound ---- round : 1
+💍 node id : 21 ---- Selecting proposers: 3
+⏳ node id : 22 ---- round : 0 consensus duration : 0.6
+📍 node id : 22 ----  in phase:  newRound ---- round : 1
+💍 node id : 22 ---- Selecting proposers: 3
+⏳ node id : 23 ---- round : 0 consensus duration : 0.6
+📍 node id : 23 ----  in phase:  newRound ---- round : 1
+💍 node id : 23 ---- Selecting proposers: 3
+⏳ node id : 24 ---- round : 0 consensus duration : 0.6
+📍 node id : 24 ----  in phase:  newRound ---- round : 1
+💍 node id : 24 ---- Selecting proposers: 3
+📍 node id : 3 ----  in phase:  propose ---- round : 1
+📥 node id : 0 ----  Receive Proposal from Node: 3
+📥 node id : 1 ----  Receive Proposal from Node: 3
+📥 node id : 2 ----  Receive Proposal from Node: 3
+📥 node id : 4 ----  Receive Proposal from Node: 3
+📥 node id : 5 ----  Receive Proposal from Node: 3
+📥 node id : 10 ----  Receive Proposal from Node: 3
+📥 node id : 6 ----  Receive Proposal from Node: 3
+📥 node id : 7 ----  Receive Proposal from Node: 3
+📥 node id : 15 ----  Receive Proposal from Node: 3
+📥 node id : 8 ----  Receive Proposal from Node: 3
+📥 node id : 9 ----  Receive Proposal from Node: 3
+📥 node id : 11 ----  Receive Proposal from Node: 3
+📥 node id : 12 ----  Receive Proposal from Node: 3
+📥 node id : 20 ----  Receive Proposal from Node: 3
+📥 node id : 13 ----  Receive Proposal from Node: 3
+📥 node id : 14 ----  Receive Proposal from Node: 3
+📥 node id : 16 ----  Receive Proposal from Node: 3
+📥 node id : 17 ----  Receive Proposal from Node: 3
+📥 node id : 18 ----  Receive Proposal from Node: 3
+📥 node id : 19 ----  Receive Proposal from Node: 3
+📥 node id : 21 ----  Receive Proposal from Node: 3
+📥 node id : 22 ----  Receive Proposal from Node: 3
+📥 node id : 23 ----  Receive Proposal from Node: 3
+📥 node id : 24 ----  Receive Proposal from Node: 3
+📍 node id : 1 ----  in phase:  preVote ---- round : 1
+📤 Node 1 Send PreVote message to Validator sent.
+📍 node id : 0 ----  in phase:  preVote ---- round : 1
+📤 Node 0 Send PreVote message to Validator sent.
+📍 node id : 2 ----  in phase:  preVote ---- round : 1
+📤 Node 2 Send PreVote message to Validator sent.
+📍 node id : 4 ----  in phase:  preVote ---- round : 1
+📤 Node 4 Send PreVote message to Validator sent.
+📍 node id : 5 ----  in phase:  preVote ---- round : 1
+📤 Node 5 Send PreVote message to Validator sent.
+📍 node id : 6 ----  in phase:  preVote ---- round : 1
+📤 Node 6 Send PreVote message to Validator sent.
+📍 node id : 7 ----  in phase:  preVote ---- round : 1
+📤 Node 7 Send PreVote message to Validator sent.
+📍 node id : 8 ----  in phase:  preVote ---- round : 1
+📤 Node 8 Send PreVote message to Validator sent.
+📍 node id : 9 ----  in phase:  preVote ---- round : 1
+📤 Node 9 Send PreVote message to Validator sent.
+📍 node id : 10 ----  in phase:  preVote ---- round : 1
+📤 Node 10 Send PreVote message to Validator sent.
+📍 node id : 11 ----  in phase:  preVote ---- round : 1
+📤 Node 11 Send PreVote message to Validator sent.
+📍 node id : 12 ----  in phase:  preVote ---- round : 1
+📤 Node 12 Send PreVote message to Validator sent.
+📍 node id : 13 ----  in phase:  preVote ---- round : 1
+📤 Node 13 Send PreVote message to Validator sent.
+📍 node id : 14 ----  in phase:  preVote ---- round : 1
+📤 Node 14 Send PreVote message to Validator sent.
+📍 node id : 15 ----  in phase:  preVote ---- round : 1
+📤 Node 15 Send PreVote message to Validator sent.
+📍 node id : 16 ----  in phase:  preVote ---- round : 1
+📤 Node 16 Send PreVote message to Validator sent.
+📍 node id : 17 ----  in phase:  preVote ---- round : 1
+📤 Node 17 Send PreVote message to Validator sent.
+📍 node id : 18 ----  in phase:  preVote ---- round : 1
+📤 Node 18 Send PreVote message to Validator sent.
+📍 node id : 19 ----  in phase:  preVote ---- round : 1
+📤 Node 19 Send PreVote message to Validator sent.
+📍 node id : 20 ----  in phase:  preVote ---- round : 1
+📤 Node 20 Send PreVote message to Validator sent.
+📍 node id : 21 ----  in phase:  preVote ---- round : 1
+📤 Node 21 Send PreVote message to Validator sent.
+📍 node id : 22 ----  in phase:  preVote ---- round : 1
+📤 Node 22 Send PreVote message to Validator sent.
+📍 node id : 23 ----  in phase:  preVote ---- round : 1
+📤 Node 23 Send PreVote message to Validator sent.
+📍 node id : 24 ----  in phase:  preVote ---- round : 1
+📤 Node 24 Send PreVote message to Validator sent.
+📍node id : 1 ----  in phase :  preCommit ---- round : 1
+🔍 Node 1 Check the number of PreVotes: 23 from 24
+📤 Node 1 Sent the PreCommit message to all nodes in the network.
+📍node id : 0 ----  in phase :  preCommit ---- round : 1
+🔍 Node 0 Check the number of PreVotes: 23 from 24
+📤 Node 0 Sent the PreCommit message to all nodes in the network.
+📍node id : 2 ----  in phase :  preCommit ---- round : 1
+🔍 Node 2 Check the number of PreVotes: 23 from 24
+📤 Node 2 Sent the PreCommit message to all nodes in the network.
+📍node id : 4 ----  in phase :  preCommit ---- round : 1
+🔍 Node 4 Check the number of PreVotes: 23 from 24
+📤 Node 4 Sent the PreCommit message to all nodes in the network.
+📍node id : 5 ----  in phase :  preCommit ---- round : 1
+🔍 Node 5 Check the number of PreVotes: 23 from 24
+📤 Node 5 Sent the PreCommit message to all nodes in the network.
+📍node id : 6 ----  in phase :  preCommit ---- round : 1
+🔍 Node 6 Check the number of PreVotes: 23 from 24
+📤 Node 6 Sent the PreCommit message to all nodes in the network.
+📍node id : 7 ----  in phase :  preCommit ---- round : 1
+🔍 Node 7 Check the number of PreVotes: 23 from 24
+📤 Node 7 Sent the PreCommit message to all nodes in the network.
+📍node id : 8 ----  in phase :  preCommit ---- round : 1
+🔍 Node 8 Check the number of PreVotes: 23 from 24
+📤 Node 8 Sent the PreCommit message to all nodes in the network.
+📍node id : 9 ----  in phase :  preCommit ---- round : 1
+🔍 Node 9 Check the number of PreVotes: 23 from 24
+📤 Node 9 Sent the PreCommit message to all nodes in the network.
+📍node id : 10 ----  in phase :  preCommit ---- round : 1
+🔍 Node 10 Check the number of PreVotes: 23 from 24
+📤 Node 10 Sent the PreCommit message to all nodes in the network.
+📍node id : 11 ----  in phase :  preCommit ---- round : 1
+🔍 Node 11 Check the number of PreVotes: 23 from 24
+📤 Node 11 Sent the PreCommit message to all nodes in the network.
+📍node id : 12 ----  in phase :  preCommit ---- round : 1
+🔍 Node 12 Check the number of PreVotes: 23 from 24
+📤 Node 12 Sent the PreCommit message to all nodes in the network.
+📍node id : 13 ----  in phase :  preCommit ---- round : 1
+🔍 Node 13 Check the number of PreVotes: 23 from 24
+📤 Node 13 Sent the PreCommit message to all nodes in the network.
+📍node id : 14 ----  in phase :  preCommit ---- round : 1
+🔍 Node 14 Check the number of PreVotes: 23 from 24
+📤 Node 14 Sent the PreCommit message to all nodes in the network.
+📍node id : 15 ----  in phase :  preCommit ---- round : 1
+🔍 Node 15 Check the number of PreVotes: 23 from 24
+📤 Node 15 Sent the PreCommit message to all nodes in the network.
+📍node id : 16 ----  in phase :  preCommit ---- round : 1
+🔍 Node 16 Check the number of PreVotes: 23 from 24
+📤 Node 16 Sent the PreCommit message to all nodes in the network.
+📍node id : 17 ----  in phase :  preCommit ---- round : 1
+🔍 Node 17 Check the number of PreVotes: 23 from 24
+📤 Node 17 Sent the PreCommit message to all nodes in the network.
+📍node id : 18 ----  in phase :  preCommit ---- round : 1
+🔍 Node 18 Check the number of PreVotes: 23 from 24
+📤 Node 18 Sent the PreCommit message to all nodes in the network.
+📍node id : 19 ----  in phase :  preCommit ---- round : 1
+🔍 Node 19 Check the number of PreVotes: 23 from 24
+📤 Node 19 Sent the PreCommit message to all nodes in the network.
+📍node id : 20 ----  in phase :  preCommit ---- round : 1
+🔍 Node 20 Check the number of PreVotes: 23 from 24
+📤 Node 20 Sent the PreCommit message to all nodes in the network.
+📍node id : 21 ----  in phase :  preCommit ---- round : 1
+🔍 Node 21 Check the number of PreVotes: 23 from 24
+📤 Node 21 Sent the PreCommit message to all nodes in the network.
+📍node id : 22 ----  in phase :  preCommit ---- round : 1
+🔍 Node 22 Check the number of PreVotes: 23 from 24
+📤 Node 22 Sent the PreCommit message to all nodes in the network.
+📍node id : 23 ----  in phase :  preCommit ---- round : 1
+🔍 Node 23 Check the number of PreVotes: 23 from 24
+📤 Node 23 Sent the PreCommit message to all nodes in the network.
+📍node id : 24 ----  in phase :  preCommit ---- round : 1
+🔍 Node 24 Check the number of PreVotes: 23 from 24
+📤 Node 24 Sent the PreCommit message to all nodes in the network.
+📍 node id : 3 ----  in phase:  commit ---- round : 1
+🔍 Node 3 Check the number of PreCommits: 24 from 24
+📤 Node 3 Sent theCommit message to all nodes in the network.
+📍 node id : 1 ----  in phase:  commit ---- round : 1
+🔍 Node 1 Check the number of PreCommits: 23 from 24
+📤 Node 1 Sent theCommit message to all nodes in the network.
+📍 node id : 0 ----  in phase:  commit ---- round : 1
+🔍 Node 0 Check the number of PreCommits: 23 from 24
+📤 Node 0 Sent theCommit message to all nodes in the network.
+📍 node id : 2 ----  in phase:  commit ---- round : 1
+🔍 Node 2 Check the number of PreCommits: 23 from 24
+📤 Node 2 Sent theCommit message to all nodes in the network.
+📍 node id : 4 ----  in phase:  commit ---- round : 1
+🔍 Node 4 Check the number of PreCommits: 23 from 24
+📤 Node 4 Sent theCommit message to all nodes in the network.
+📍 node id : 5 ----  in phase:  commit ---- round : 1
+🔍 Node 5 Check the number of PreCommits: 23 from 24
+📤 Node 5 Sent theCommit message to all nodes in the network.
+📍 node id : 6 ----  in phase:  commit ---- round : 1
+🔍 Node 6 Check the number of PreCommits: 23 from 24
+📤 Node 6 Sent theCommit message to all nodes in the network.
+📍 node id : 7 ----  in phase:  commit ---- round : 1
+🔍 Node 7 Check the number of PreCommits: 23 from 24
+📤 Node 7 Sent theCommit message to all nodes in the network.
+📍 node id : 8 ----  in phase:  commit ---- round : 1
+🔍 Node 8 Check the number of PreCommits: 23 from 24
+📤 Node 8 Sent theCommit message to all nodes in the network.
+📍 node id : 9 ----  in phase:  commit ---- round : 1
+🔍 Node 9 Check the number of PreCommits: 23 from 24
+📤 Node 9 Sent theCommit message to all nodes in the network.
+📍 node id : 10 ----  in phase:  commit ---- round : 1
+🔍 Node 10 Check the number of PreCommits: 23 from 24
+📤 Node 10 Sent theCommit message to all nodes in the network.
+📍 node id : 11 ----  in phase:  commit ---- round : 1
+🔍 Node 11 Check the number of PreCommits: 23 from 24
+📤 Node 11 Sent theCommit message to all nodes in the network.
+📍 node id : 12 ----  in phase:  commit ---- round : 1
+🔍 Node 12 Check the number of PreCommits: 23 from 24
+📤 Node 12 Sent theCommit message to all nodes in the network.
+📍 node id : 13 ----  in phase:  commit ---- round : 1
+🔍 Node 13 Check the number of PreCommits: 23 from 24
+📤 Node 13 Sent theCommit message to all nodes in the network.
+📍 node id : 14 ----  in phase:  commit ---- round : 1
+🔍 Node 14 Check the number of PreCommits: 23 from 24
+📤 Node 14 Sent theCommit message to all nodes in the network.
+📍 node id : 15 ----  in phase:  commit ---- round : 1
+🔍 Node 15 Check the number of PreCommits: 23 from 24
+📤 Node 15 Sent theCommit message to all nodes in the network.
+📍 node id : 16 ----  in phase:  commit ---- round : 1
+🔍 Node 16 Check the number of PreCommits: 23 from 24
+📤 Node 16 Sent theCommit message to all nodes in the network.
+📍 node id : 17 ----  in phase:  commit ---- round : 1
+🔍 Node 17 Check the number of PreCommits: 23 from 24
+📤 Node 17 Sent theCommit message to all nodes in the network.
+📍 node id : 18 ----  in phase:  commit ---- round : 1
+🔍 Node 18 Check the number of PreCommits: 23 from 24
+📤 Node 18 Sent theCommit message to all nodes in the network.
+📍 node id : 19 ----  in phase:  commit ---- round : 1
+🔍 Node 19 Check the number of PreCommits: 23 from 24
+📤 Node 19 Sent theCommit message to all nodes in the network.
+📍 node id : 20 ----  in phase:  commit ---- round : 1
+🔍 Node 20 Check the number of PreCommits: 23 from 24
+📤 Node 20 Sent theCommit message to all nodes in the network.
+📍 node id : 21 ----  in phase:  commit ---- round : 1
+🔍 Node 21 Check the number of PreCommits: 23 from 24
+📤 Node 21 Sent theCommit message to all nodes in the network.
+📍 node id : 22 ----  in phase:  commit ---- round : 1
+🔍 Node 22 Check the number of PreCommits: 23 from 24
+📤 Node 22 Sent theCommit message to all nodes in the network.
+📍 node id : 23 ----  in phase:  commit ---- round : 1
+🔍 Node 23 Check the number of PreCommits: 23 from 24
+📤 Node 23 Sent theCommit message to all nodes in the network.
+📍 node id : 24 ----  in phase:  commit ---- round : 1
+🔍 Node 24 Check the number of PreCommits: 23 from 24
+📤 Node 24 Sent theCommit message to all nodes in the network.
+✅ Node 3 block  1added to the chain.
+✅ Node 1 block  1added to the chain.
+✅ Node 0 block  1added to the chain.
+✅ Node 2 block  1added to the chain.
+✅ Node 4 block  1added to the chain.
+✅ Node 5 block  1added to the chain.
+✅ Node 6 block  1added to the chain.
+✅ Node 7 block  1added to the chain.
+✅ Node 8 block  1added to the chain.
+✅ Node 9 block  1added to the chain.
+✅ Node 10 block  1added to the chain.
+✅ Node 11 block  1added to the chain.
+✅ Node 12 block  1added to the chain.
+✅ Node 13 block  1added to the chain.
+✅ Node 14 block  1added to the chain.
+✅ Node 15 block  1added to the chain.
+✅ Node 16 block  1added to the chain.
+✅ Node 17 block  1added to the chain.
+✅ Node 18 block  1added to the chain.
+✅ Node 19 block  1added to the chain.
+✅ Node 20 block  1added to the chain.
+✅ Node 21 block  1added to the chain.
+✅ Node 22 block  1added to the chain.
+✅ Node 23 block  1added to the chain.
+✅ Node 24 block  1added to the chain.
+⏳ node id : 3 ---- round : 1 consensus duration : 0.6
+📍 node id : 3 ----  in phase:  newRound ---- round : 2
+💍 node id : 3 ---- Selecting proposers: 15
+⏳ node id : 1 ---- round : 1 consensus duration : 0.6
+📍 node id : 1 ----  in phase:  newRound ---- round : 2
+💍 node id : 1 ---- Selecting proposers: 15
+⏳ node id : 0 ---- round : 1 consensus duration : 0.6
+📍 node id : 0 ----  in phase:  newRound ---- round : 2
+💍 node id : 0 ---- Selecting proposers: 15
+⏳ node id : 2 ---- round : 1 consensus duration : 0.6
+📍 node id : 2 ----  in phase:  newRound ---- round : 2
+💍 node id : 2 ---- Selecting proposers: 15
+⏳ node id : 4 ---- round : 1 consensus duration : 0.6
+📍 node id : 4 ----  in phase:  newRound ---- round : 2
+💍 node id : 4 ---- Selecting proposers: 15
+⏳ node id : 5 ---- round : 1 consensus duration : 0.6
+📍 node id : 5 ----  in phase:  newRound ---- round : 2
+💍 node id : 5 ---- Selecting proposers: 15
+⏳ node id : 6 ---- round : 1 consensus duration : 0.6
+📍 node id : 6 ----  in phase:  newRound ---- round : 2
+💍 node id : 6 ---- Selecting proposers: 15
+⏳ node id : 7 ---- round : 1 consensus duration : 0.6
+📍 node id : 7 ----  in phase:  newRound ---- round : 2
+💍 node id : 7 ---- Selecting proposers: 15
+⏳ node id : 8 ---- round : 1 consensus duration : 0.6
+📍 node id : 8 ----  in phase:  newRound ---- round : 2
+💍 node id : 8 ---- Selecting proposers: 15
+⏳ node id : 9 ---- round : 1 consensus duration : 0.6
+📍 node id : 9 ----  in phase:  newRound ---- round : 2
+💍 node id : 9 ---- Selecting proposers: 15
+⏳ node id : 10 ---- round : 1 consensus duration : 0.6
+📍 node id : 10 ----  in phase:  newRound ---- round : 2
+💍 node id : 10 ---- Selecting proposers: 15
+⏳ node id : 11 ---- round : 1 consensus duration : 0.6
+📍 node id : 11 ----  in phase:  newRound ---- round : 2
+💍 node id : 11 ---- Selecting proposers: 15
+⏳ node id : 12 ---- round : 1 consensus duration : 0.6
+📍 node id : 12 ----  in phase:  newRound ---- round : 2
+💍 node id : 12 ---- Selecting proposers: 15
+⏳ node id : 13 ---- round : 1 consensus duration : 0.6
+📍 node id : 13 ----  in phase:  newRound ---- round : 2
+💍 node id : 13 ---- Selecting proposers: 15
+⏳ node id : 14 ---- round : 1 consensus duration : 0.6
+📍 node id : 14 ----  in phase:  newRound ---- round : 2
+💍 node id : 14 ---- Selecting proposers: 15
+⏳ node id : 15 ---- round : 1 consensus duration : 0.6
+📍 node id : 15 ----  in phase:  newRound ---- round : 2
+💍 node id : 15 ---- Selecting proposers: 15
+⏳ node id : 16 ---- round : 1 consensus duration : 0.6
+📍 node id : 16 ----  in phase:  newRound ---- round : 2
+💍 node id : 16 ---- Selecting proposers: 15
+⏳ node id : 17 ---- round : 1 consensus duration : 0.6
+📍 node id : 17 ----  in phase:  newRound ---- round : 2
+💍 node id : 17 ---- Selecting proposers: 15
+⏳ node id : 18 ---- round : 1 consensus duration : 0.6
+📍 node id : 18 ----  in phase:  newRound ---- round : 2
+💍 node id : 18 ---- Selecting proposers: 15
+⏳ node id : 19 ---- round : 1 consensus duration : 0.6
+📍 node id : 19 ----  in phase:  newRound ---- round : 2
+💍 node id : 19 ---- Selecting proposers: 15
+⏳ node id : 20 ---- round : 1 consensus duration : 0.6
+📍 node id : 20 ----  in phase:  newRound ---- round : 2
+💍 node id : 20 ---- Selecting proposers: 15
+⏳ node id : 21 ---- round : 1 consensus duration : 0.6
+📍 node id : 21 ----  in phase:  newRound ---- round : 2
+💍 node id : 21 ---- Selecting proposers: 15
+⏳ node id : 22 ---- round : 1 consensus duration : 0.6
+📍 node id : 22 ----  in phase:  newRound ---- round : 2
+💍 node id : 22 ---- Selecting proposers: 15
+⏳ node id : 23 ---- round : 1 consensus duration : 0.6
+📍 node id : 23 ----  in phase:  newRound ---- round : 2
+💍 node id : 23 ---- Selecting proposers: 15
+⏳ node id : 24 ---- round : 1 consensus duration : 0.6
+📍 node id : 24 ----  in phase:  newRound ---- round : 2
+💍 node id : 24 ---- Selecting proposers: 15
+📍 node id : 15 ----  in phase:  propose ---- round : 2
+📥 node id : 16 ----  Receive Proposal from Node: 15
+📥 node id : 17 ----  Receive Proposal from Node: 15
+📥 node id : 18 ----  Receive Proposal from Node: 15
+📥 node id : 19 ----  Receive Proposal from Node: 15
+📥 node id : 0 ----  Receive Proposal from Node: 15
+📥 node id : 5 ----  Receive Proposal from Node: 15
+📥 node id : 10 ----  Receive Proposal from Node: 15
+📥 node id : 20 ----  Receive Proposal from Node: 15
+📥 node id : 1 ----  Receive Proposal from Node: 15
+📥 node id : 6 ----  Receive Proposal from Node: 15
+📥 node id : 11 ----  Receive Proposal from Node: 15
+📥 node id : 21 ----  Receive Proposal from Node: 15
+📥 node id : 2 ----  Receive Proposal from Node: 15
+📥 node id : 7 ----  Receive Proposal from Node: 15
+📥 node id : 12 ----  Receive Proposal from Node: 15
+📥 node id : 22 ----  Receive Proposal from Node: 15
+📥 node id : 3 ----  Receive Proposal from Node: 15
+📥 node id : 8 ----  Receive Proposal from Node: 15
+📥 node id : 13 ----  Receive Proposal from Node: 15
+📥 node id : 23 ----  Receive Proposal from Node: 15
+📥 node id : 4 ----  Receive Proposal from Node: 15
+📥 node id : 9 ----  Receive Proposal from Node: 15
+📥 node id : 14 ----  Receive Proposal from Node: 15
+📥 node id : 24 ----  Receive Proposal from Node: 15
+📍 node id : 3 ----  in phase:  preVote ---- round : 2
+📤 Node 3 Send PreVote message to Validator sent.
+📍 node id : 1 ----  in phase:  preVote ---- round : 2
+📤 Node 1 Send PreVote message to Validator sent.
+📍 node id : 0 ----  in phase:  preVote ---- round : 2
+📤 Node 0 Send PreVote message to Validator sent.
+📍 node id : 2 ----  in phase:  preVote ---- round : 2
+📤 Node 2 Send PreVote message to Validator sent.
+📍 node id : 4 ----  in phase:  preVote ---- round : 2
+📤 Node 4 Send PreVote message to Validator sent.
+📍 node id : 5 ----  in phase:  preVote ---- round : 2
+📤 Node 5 Send PreVote message to Validator sent.
+📍 node id : 6 ----  in phase:  preVote ---- round : 2
+📤 Node 6 Send PreVote message to Validator sent.
+📍 node id : 7 ----  in phase:  preVote ---- round : 2
+📤 Node 7 Send PreVote message to Validator sent.
+📍 node id : 8 ----  in phase:  preVote ---- round : 2
+📤 Node 8 Send PreVote message to Validator sent.
+📍 node id : 9 ----  in phase:  preVote ---- round : 2
+📤 Node 9 Send PreVote message to Validator sent.
+📍 node id : 10 ----  in phase:  preVote ---- round : 2
+📤 Node 10 Send PreVote message to Validator sent.
+📍 node id : 11 ----  in phase:  preVote ---- round : 2
+📤 Node 11 Send PreVote message to Validator sent.
+📍 node id : 12 ----  in phase:  preVote ---- round : 2
+📤 Node 12 Send PreVote message to Validator sent.
+📍 node id : 13 ----  in phase:  preVote ---- round : 2
+📤 Node 13 Send PreVote message to Validator sent.
+📍 node id : 14 ----  in phase:  preVote ---- round : 2
+📤 Node 14 Send PreVote message to Validator sent.
+📍 node id : 16 ----  in phase:  preVote ---- round : 2
+📤 Node 16 Send PreVote message to Validator sent.
+📍 node id : 17 ----  in phase:  preVote ---- round : 2
+📤 Node 17 Send PreVote message to Validator sent.
+📍 node id : 18 ----  in phase:  preVote ---- round : 2
+📤 Node 18 Send PreVote message to Validator sent.
+📍 node id : 19 ----  in phase:  preVote ---- round : 2
+📤 Node 19 Send PreVote message to Validator sent.
+📍 node id : 20 ----  in phase:  preVote ---- round : 2
+📤 Node 20 Send PreVote message to Validator sent.
+📍 node id : 21 ----  in phase:  preVote ---- round : 2
+📤 Node 21 Send PreVote message to Validator sent.
+📍 node id : 22 ----  in phase:  preVote ---- round : 2
+📤 Node 22 Send PreVote message to Validator sent.
+📍 node id : 23 ----  in phase:  preVote ---- round : 2
+📤 Node 23 Send PreVote message to Validator sent.
+📍 node id : 24 ----  in phase:  preVote ---- round : 2
+📤 Node 24 Send PreVote message to Validator sent.
+📍node id : 3 ----  in phase :  preCommit ---- round : 2
+🔍 Node 3 Check the number of PreVotes: 23 from 24
+📤 Node 3 Sent the PreCommit message to all nodes in the network.
+📍node id : 1 ----  in phase :  preCommit ---- round : 2
+🔍 Node 1 Check the number of PreVotes: 23 from 24
+📤 Node 1 Sent the PreCommit message to all nodes in the network.
+📍node id : 0 ----  in phase :  preCommit ---- round : 2
+🔍 Node 0 Check the number of PreVotes: 23 from 24
+📤 Node 0 Sent the PreCommit message to all nodes in the network.
+📍node id : 2 ----  in phase :  preCommit ---- round : 2
+🔍 Node 2 Check the number of PreVotes: 23 from 24
+📤 Node 2 Sent the PreCommit message to all nodes in the network.
+📍node id : 4 ----  in phase :  preCommit ---- round : 2
+🔍 Node 4 Check the number of PreVotes: 23 from 24
+📤 Node 4 Sent the PreCommit message to all nodes in the network.
+📍node id : 5 ----  in phase :  preCommit ---- round : 2
+🔍 Node 5 Check the number of PreVotes: 23 from 24
+📤 Node 5 Sent the PreCommit message to all nodes in the network.
+📍node id : 6 ----  in phase :  preCommit ---- round : 2
+🔍 Node 6 Check the number of PreVotes: 23 from 24
+📤 Node 6 Sent the PreCommit message to all nodes in the network.
+📍node id : 7 ----  in phase :  preCommit ---- round : 2
+🔍 Node 7 Check the number of PreVotes: 23 from 24
+📤 Node 7 Sent the PreCommit message to all nodes in the network.
+📍node id : 8 ----  in phase :  preCommit ---- round : 2
+🔍 Node 8 Check the number of PreVotes: 23 from 24
+📤 Node 8 Sent the PreCommit message to all nodes in the network.
+📍node id : 9 ----  in phase :  preCommit ---- round : 2
+🔍 Node 9 Check the number of PreVotes: 23 from 24
+📤 Node 9 Sent the PreCommit message to all nodes in the network.
+📍node id : 10 ----  in phase :  preCommit ---- round : 2
+🔍 Node 10 Check the number of PreVotes: 23 from 24
+📤 Node 10 Sent the PreCommit message to all nodes in the network.
+📍node id : 11 ----  in phase :  preCommit ---- round : 2
+🔍 Node 11 Check the number of PreVotes: 23 from 24
+📤 Node 11 Sent the PreCommit message to all nodes in the network.
+📍node id : 12 ----  in phase :  preCommit ---- round : 2
+🔍 Node 12 Check the number of PreVotes: 23 from 24
+📤 Node 12 Sent the PreCommit message to all nodes in the network.
+📍node id : 13 ----  in phase :  preCommit ---- round : 2
+🔍 Node 13 Check the number of PreVotes: 23 from 24
+📤 Node 13 Sent the PreCommit message to all nodes in the network.
+📍node id : 14 ----  in phase :  preCommit ---- round : 2
+🔍 Node 14 Check the number of PreVotes: 23 from 24
+📤 Node 14 Sent the PreCommit message to all nodes in the network.
+📍node id : 16 ----  in phase :  preCommit ---- round : 2
+🔍 Node 16 Check the number of PreVotes: 23 from 24
+📤 Node 16 Sent the PreCommit message to all nodes in the network.
+📍node id : 17 ----  in phase :  preCommit ---- round : 2
+🔍 Node 17 Check the number of PreVotes: 23 from 24
+📤 Node 17 Sent the PreCommit message to all nodes in the network.
+📍node id : 18 ----  in phase :  preCommit ---- round : 2
+🔍 Node 18 Check the number of PreVotes: 23 from 24
+📤 Node 18 Sent the PreCommit message to all nodes in the network.
+📍node id : 19 ----  in phase :  preCommit ---- round : 2
+🔍 Node 19 Check the number of PreVotes: 23 from 24
+📤 Node 19 Sent the PreCommit message to all nodes in the network.
+📍node id : 20 ----  in phase :  preCommit ---- round : 2
+🔍 Node 20 Check the number of PreVotes: 23 from 24
+📤 Node 20 Sent the PreCommit message to all nodes in the network.
+📍node id : 21 ----  in phase :  preCommit ---- round : 2
+🔍 Node 21 Check the number of PreVotes: 23 from 24
+📤 Node 21 Sent the PreCommit message to all nodes in the network.
+📍node id : 22 ----  in phase :  preCommit ---- round : 2
+🔍 Node 22 Check the number of PreVotes: 23 from 24
+📤 Node 22 Sent the PreCommit message to all nodes in the network.
+📍node id : 23 ----  in phase :  preCommit ---- round : 2
+🔍 Node 23 Check the number of PreVotes: 23 from 24
+📤 Node 23 Sent the PreCommit message to all nodes in the network.
+📍node id : 24 ----  in phase :  preCommit ---- round : 2
+🔍 Node 24 Check the number of PreVotes: 23 from 24
+📤 Node 24 Sent the PreCommit message to all nodes in the network.
+📍 node id : 15 ----  in phase:  commit ---- round : 2
+🔍 Node 15 Check the number of PreCommits: 24 from 24
+📤 Node 15 Sent theCommit message to all nodes in the network.
+📍 node id : 3 ----  in phase:  commit ---- round : 2
+🔍 Node 3 Check the number of PreCommits: 23 from 24
+📤 Node 3 Sent theCommit message to all nodes in the network.
+📍 node id : 1 ----  in phase:  commit ---- round : 2
+🔍 Node 1 Check the number of PreCommits: 23 from 24
+📤 Node 1 Sent theCommit message to all nodes in the network.
+📍 node id : 0 ----  in phase:  commit ---- round : 2
+🔍 Node 0 Check the number of PreCommits: 23 from 24
+📤 Node 0 Sent theCommit message to all nodes in the network.
+📍 node id : 2 ----  in phase:  commit ---- round : 2
+🔍 Node 2 Check the number of PreCommits: 23 from 24
+📤 Node 2 Sent theCommit message to all nodes in the network.
+📍 node id : 4 ----  in phase:  commit ---- round : 2
+🔍 Node 4 Check the number of PreCommits: 23 from 24
+📤 Node 4 Sent theCommit message to all nodes in the network.
+📍 node id : 5 ----  in phase:  commit ---- round : 2
+🔍 Node 5 Check the number of PreCommits: 23 from 24
+📤 Node 5 Sent theCommit message to all nodes in the network.
+📍 node id : 6 ----  in phase:  commit ---- round : 2
+🔍 Node 6 Check the number of PreCommits: 23 from 24
+📤 Node 6 Sent theCommit message to all nodes in the network.
+📍 node id : 7 ----  in phase:  commit ---- round : 2
+🔍 Node 7 Check the number of PreCommits: 23 from 24
+📤 Node 7 Sent theCommit message to all nodes in the network.
+📍 node id : 8 ----  in phase:  commit ---- round : 2
+🔍 Node 8 Check the number of PreCommits: 23 from 24
+📤 Node 8 Sent theCommit message to all nodes in the network.
+📍 node id : 9 ----  in phase:  commit ---- round : 2
+🔍 Node 9 Check the number of PreCommits: 23 from 24
+📤 Node 9 Sent theCommit message to all nodes in the network.
+📍 node id : 10 ----  in phase:  commit ---- round : 2
+🔍 Node 10 Check the number of PreCommits: 23 from 24
+📤 Node 10 Sent theCommit message to all nodes in the network.
+📍 node id : 11 ----  in phase:  commit ---- round : 2
+🔍 Node 11 Check the number of PreCommits: 23 from 24
+📤 Node 11 Sent theCommit message to all nodes in the network.
+📍 node id : 12 ----  in phase:  commit ---- round : 2
+🔍 Node 12 Check the number of PreCommits: 23 from 24
+📤 Node 12 Sent theCommit message to all nodes in the network.
+📍 node id : 13 ----  in phase:  commit ---- round : 2
+🔍 Node 13 Check the number of PreCommits: 23 from 24
+📤 Node 13 Sent theCommit message to all nodes in the network.
+📍 node id : 14 ----  in phase:  commit ---- round : 2
+🔍 Node 14 Check the number of PreCommits: 23 from 24
+📤 Node 14 Sent theCommit message to all nodes in the network.
+📍 node id : 16 ----  in phase:  commit ---- round : 2
+🔍 Node 16 Check the number of PreCommits: 23 from 24
+📤 Node 16 Sent theCommit message to all nodes in the network.
+📍 node id : 17 ----  in phase:  commit ---- round : 2
+🔍 Node 17 Check the number of PreCommits: 23 from 24
+📤 Node 17 Sent theCommit message to all nodes in the network.
+📍 node id : 18 ----  in phase:  commit ---- round : 2
+🔍 Node 18 Check the number of PreCommits: 23 from 24
+📤 Node 18 Sent theCommit message to all nodes in the network.
+📍 node id : 19 ----  in phase:  commit ---- round : 2
+🔍 Node 19 Check the number of PreCommits: 23 from 24
+📤 Node 19 Sent theCommit message to all nodes in the network.
+📍 node id : 20 ----  in phase:  commit ---- round : 2
+🔍 Node 20 Check the number of PreCommits: 23 from 24
+📤 Node 20 Sent theCommit message to all nodes in the network.
+📍 node id : 21 ----  in phase:  commit ---- round : 2
+🔍 Node 21 Check the number of PreCommits: 23 from 24
+📤 Node 21 Sent theCommit message to all nodes in the network.
+📍 node id : 22 ----  in phase:  commit ---- round : 2
+🔍 Node 22 Check the number of PreCommits: 23 from 24
+📤 Node 22 Sent theCommit message to all nodes in the network.
+📍 node id : 23 ----  in phase:  commit ---- round : 2
+🔍 Node 23 Check the number of PreCommits: 23 from 24
+📤 Node 23 Sent theCommit message to all nodes in the network.
+📍 node id : 24 ----  in phase:  commit ---- round : 2
+🔍 Node 24 Check the number of PreCommits: 23 from 24
+📤 Node 24 Sent theCommit message to all nodes in the network.
+✅ Node 15 block  2added to the chain.
+✅ Node 3 block  2added to the chain.
+✅ Node 1 block  2added to the chain.
+✅ Node 0 block  2added to the chain.
+✅ Node 2 block  2added to the chain.
+✅ Node 4 block  2added to the chain.
+✅ Node 5 block  2added to the chain.
+✅ Node 6 block  2added to the chain.
+✅ Node 7 block  2added to the chain.
+✅ Node 8 block  2added to the chain.
+✅ Node 9 block  2added to the chain.
+✅ Node 10 block  2added to the chain.
+✅ Node 11 block  2added to the chain.
+✅ Node 12 block  2added to the chain.
+✅ Node 13 block  2added to the chain.
+✅ Node 14 block  2added to the chain.
+✅ Node 16 block  2added to the chain.
+✅ Node 17 block  2added to the chain.
+✅ Node 18 block  2added to the chain.
+✅ Node 19 block  2added to the chain.
+✅ Node 20 block  2added to the chain.
+✅ Node 21 block  2added to the chain.
+✅ Node 22 block  2added to the chain.
+✅ Node 23 block  2added to the chain.
+✅ Node 24 block  2added to the chain.
+⏳ node id : 15 ---- round : 2 consensus duration : 0.6
+📍 node id : 15 ----  in phase:  newRound ---- round : 3
+💍 node id : 15 ---- Selecting proposers: 6
+⏳ node id : 3 ---- round : 2 consensus duration : 0.6
+📍 node id : 3 ----  in phase:  newRound ---- round : 3
+💍 node id : 3 ---- Selecting proposers: 6
+⏳ node id : 1 ---- round : 2 consensus duration : 0.6
+📍 node id : 1 ----  in phase:  newRound ---- round : 3
+💍 node id : 1 ---- Selecting proposers: 6
+⏳ node id : 0 ---- round : 2 consensus duration : 0.6
+📍 node id : 0 ----  in phase:  newRound ---- round : 3
+💍 node id : 0 ---- Selecting proposers: 6
+⏳ node id : 2 ---- round : 2 consensus duration : 0.6
+📍 node id : 2 ----  in phase:  newRound ---- round : 3
+💍 node id : 2 ---- Selecting proposers: 6
+⏳ node id : 4 ---- round : 2 consensus duration : 0.6
+📍 node id : 4 ----  in phase:  newRound ---- round : 3
+💍 node id : 4 ---- Selecting proposers: 6
+⏳ node id : 5 ---- round : 2 consensus duration : 0.6
+📍 node id : 5 ----  in phase:  newRound ---- round : 3
+💍 node id : 5 ---- Selecting proposers: 6
+⏳ node id : 6 ---- round : 2 consensus duration : 0.6
+📍 node id : 6 ----  in phase:  newRound ---- round : 3
+💍 node id : 6 ---- Selecting proposers: 6
+⏳ node id : 7 ---- round : 2 consensus duration : 0.6
+📍 node id : 7 ----  in phase:  newRound ---- round : 3
+💍 node id : 7 ---- Selecting proposers: 6
+⏳ node id : 8 ---- round : 2 consensus duration : 0.6
+📍 node id : 8 ----  in phase:  newRound ---- round : 3
+💍 node id : 8 ---- Selecting proposers: 6
+⏳ node id : 9 ---- round : 2 consensus duration : 0.6
+📍 node id : 9 ----  in phase:  newRound ---- round : 3
+💍 node id : 9 ---- Selecting proposers: 6
+⏳ node id : 10 ---- round : 2 consensus duration : 0.6
+📍 node id : 10 ----  in phase:  newRound ---- round : 3
+💍 node id : 10 ---- Selecting proposers: 6
+⏳ node id : 11 ---- round : 2 consensus duration : 0.6
+📍 node id : 11 ----  in phase:  newRound ---- round : 3
+💍 node id : 11 ---- Selecting proposers: 6
+⏳ node id : 12 ---- round : 2 consensus duration : 0.6
+📍 node id : 12 ----  in phase:  newRound ---- round : 3
+💍 node id : 12 ---- Selecting proposers: 6
+⏳ node id : 13 ---- round : 2 consensus duration : 0.6
+📍 node id : 13 ----  in phase:  newRound ---- round : 3
+💍 node id : 13 ---- Selecting proposers: 6
+⏳ node id : 14 ---- round : 2 consensus duration : 0.6
+📍 node id : 14 ----  in phase:  newRound ---- round : 3
+💍 node id : 14 ---- Selecting proposers: 6
+⏳ node id : 16 ---- round : 2 consensus duration : 0.6
+📍 node id : 16 ----  in phase:  newRound ---- round : 3
+💍 node id : 16 ---- Selecting proposers: 6
+⏳ node id : 17 ---- round : 2 consensus duration : 0.6
+📍 node id : 17 ----  in phase:  newRound ---- round : 3
+💍 node id : 17 ---- Selecting proposers: 6
+⏳ node id : 18 ---- round : 2 consensus duration : 0.6
+📍 node id : 18 ----  in phase:  newRound ---- round : 3
+💍 node id : 18 ---- Selecting proposers: 6
+⏳ node id : 19 ---- round : 2 consensus duration : 0.6
+📍 node id : 19 ----  in phase:  newRound ---- round : 3
+💍 node id : 19 ---- Selecting proposers: 6
+⏳ node id : 20 ---- round : 2 consensus duration : 0.6
+📍 node id : 20 ----  in phase:  newRound ---- round : 3
+💍 node id : 20 ---- Selecting proposers: 6
+⏳ node id : 21 ---- round : 2 consensus duration : 0.6
+📍 node id : 21 ----  in phase:  newRound ---- round : 3
+💍 node id : 21 ---- Selecting proposers: 6
+⏳ node id : 22 ---- round : 2 consensus duration : 0.6
+📍 node id : 22 ----  in phase:  newRound ---- round : 3
+💍 node id : 22 ---- Selecting proposers: 6
+⏳ node id : 23 ---- round : 2 consensus duration : 0.6
+📍 node id : 23 ----  in phase:  newRound ---- round : 3
+💍 node id : 23 ---- Selecting proposers: 6
+⏳ node id : 24 ---- round : 2 consensus duration : 0.6
+📍 node id : 24 ----  in phase:  newRound ---- round : 3
+💍 node id : 24 ---- Selecting proposers: 6
+📍 node id : 6 ----  in phase:  propose ---- round : 3
+📥 node id : 5 ----  Receive Proposal from Node: 6
+📥 node id : 7 ----  Receive Proposal from Node: 6
+📥 node id : 8 ----  Receive Proposal from Node: 6
+📥 node id : 9 ----  Receive Proposal from Node: 6
+📥 node id : 0 ----  Receive Proposal from Node: 6
+📥 node id : 10 ----  Receive Proposal from Node: 6
+📥 node id : 1 ----  Receive Proposal from Node: 6
+📥 node id : 2 ----  Receive Proposal from Node: 6
+📥 node id : 3 ----  Receive Proposal from Node: 6
+📥 node id : 4 ----  Receive Proposal from Node: 6
+📥 node id : 15 ----  Receive Proposal from Node: 6
+📥 node id : 11 ----  Receive Proposal from Node: 6
+📥 node id : 20 ----  Receive Proposal from Node: 6
+📥 node id : 12 ----  Receive Proposal from Node: 6
+📥 node id : 13 ----  Receive Proposal from Node: 6
+📥 node id : 14 ----  Receive Proposal from Node: 6
+📥 node id : 16 ----  Receive Proposal from Node: 6
+📥 node id : 17 ----  Receive Proposal from Node: 6
+📥 node id : 18 ----  Receive Proposal from Node: 6
+📥 node id : 19 ----  Receive Proposal from Node: 6
+📥 node id : 21 ----  Receive Proposal from Node: 6
+📥 node id : 22 ----  Receive Proposal from Node: 6
+📥 node id : 23 ----  Receive Proposal from Node: 6
+📥 node id : 24 ----  Receive Proposal from Node: 6
+📍 node id : 15 ----  in phase:  preVote ---- round : 3
+📤 Node 15 Send PreVote message to Validator sent.
+📍 node id : 3 ----  in phase:  preVote ---- round : 3
+📤 Node 3 Send PreVote message to Validator sent.
+📍 node id : 1 ----  in phase:  preVote ---- round : 3
+📤 Node 1 Send PreVote message to Validator sent.
+📍 node id : 0 ----  in phase:  preVote ---- round : 3
+📤 Node 0 Send PreVote message to Validator sent.
+📍 node id : 2 ----  in phase:  preVote ---- round : 3
+📤 Node 2 Send PreVote message to Validator sent.
+📍 node id : 4 ----  in phase:  preVote ---- round : 3
+📤 Node 4 Send PreVote message to Validator sent.
+📍 node id : 5 ----  in phase:  preVote ---- round : 3
+📤 Node 5 Send PreVote message to Validator sent.
+📍 node id : 7 ----  in phase:  preVote ---- round : 3
+📤 Node 7 Send PreVote message to Validator sent.
+📍 node id : 8 ----  in phase:  preVote ---- round : 3
+📤 Node 8 Send PreVote message to Validator sent.
+📍 node id : 9 ----  in phase:  preVote ---- round : 3
+📤 Node 9 Send PreVote message to Validator sent.
+📍 node id : 10 ----  in phase:  preVote ---- round : 3
+📤 Node 10 Send PreVote message to Validator sent.
+📍 node id : 11 ----  in phase:  preVote ---- round : 3
+📤 Node 11 Send PreVote message to Validator sent.
+📍 node id : 12 ----  in phase:  preVote ---- round : 3
+📤 Node 12 Send PreVote message to Validator sent.
+📍 node id : 13 ----  in phase:  preVote ---- round : 3
+📤 Node 13 Send PreVote message to Validator sent.
+📍 node id : 14 ----  in phase:  preVote ---- round : 3
+📤 Node 14 Send PreVote message to Validator sent.
+📍 node id : 16 ----  in phase:  preVote ---- round : 3
+📤 Node 16 Send PreVote message to Validator sent.
+📍 node id : 17 ----  in phase:  preVote ---- round : 3
+📤 Node 17 Send PreVote message to Validator sent.
+📍 node id : 18 ----  in phase:  preVote ---- round : 3
+📤 Node 18 Send PreVote message to Validator sent.
+📍 node id : 19 ----  in phase:  preVote ---- round : 3
+📤 Node 19 Send PreVote message to Validator sent.
+📍 node id : 20 ----  in phase:  preVote ---- round : 3
+📤 Node 20 Send PreVote message to Validator sent.
+📍 node id : 21 ----  in phase:  preVote ---- round : 3
+📤 Node 21 Send PreVote message to Validator sent.
+📍 node id : 22 ----  in phase:  preVote ---- round : 3
+📤 Node 22 Send PreVote message to Validator sent.
+📍 node id : 23 ----  in phase:  preVote ---- round : 3
+📤 Node 23 Send PreVote message to Validator sent.
+📍 node id : 24 ----  in phase:  preVote ---- round : 3
+📤 Node 24 Send PreVote message to Validator sent.
+📍node id : 15 ----  in phase :  preCommit ---- round : 3
+🔍 Node 15 Check the number of PreVotes: 23 from 24
+📤 Node 15 Sent the PreCommit message to all nodes in the network.
+📍node id : 3 ----  in phase :  preCommit ---- round : 3
+🔍 Node 3 Check the number of PreVotes: 23 from 24
+📤 Node 3 Sent the PreCommit message to all nodes in the network.
+📍node id : 1 ----  in phase :  preCommit ---- round : 3
+🔍 Node 1 Check the number of PreVotes: 23 from 24
+📤 Node 1 Sent the PreCommit message to all nodes in the network.
+📍node id : 0 ----  in phase :  preCommit ---- round : 3
+🔍 Node 0 Check the number of PreVotes: 23 from 24
+📤 Node 0 Sent the PreCommit message to all nodes in the network.
+📍node id : 2 ----  in phase :  preCommit ---- round : 3
+🔍 Node 2 Check the number of PreVotes: 23 from 24
+📤 Node 2 Sent the PreCommit message to all nodes in the network.
+📍node id : 4 ----  in phase :  preCommit ---- round : 3
+🔍 Node 4 Check the number of PreVotes: 23 from 24
+📤 Node 4 Sent the PreCommit message to all nodes in the network.
+📍node id : 5 ----  in phase :  preCommit ---- round : 3
+🔍 Node 5 Check the number of PreVotes: 23 from 24
+📤 Node 5 Sent the PreCommit message to all nodes in the network.
+📍node id : 7 ----  in phase :  preCommit ---- round : 3
+🔍 Node 7 Check the number of PreVotes: 23 from 24
+📤 Node 7 Sent the PreCommit message to all nodes in the network.
+📍node id : 8 ----  in phase :  preCommit ---- round : 3
+🔍 Node 8 Check the number of PreVotes: 23 from 24
+📤 Node 8 Sent the PreCommit message to all nodes in the network.
+📍node id : 9 ----  in phase :  preCommit ---- round : 3
+🔍 Node 9 Check the number of PreVotes: 23 from 24
+📤 Node 9 Sent the PreCommit message to all nodes in the network.
+📍node id : 10 ----  in phase :  preCommit ---- round : 3
+🔍 Node 10 Check the number of PreVotes: 23 from 24
+📤 Node 10 Sent the PreCommit message to all nodes in the network.
+📍node id : 11 ----  in phase :  preCommit ---- round : 3
+🔍 Node 11 Check the number of PreVotes: 23 from 24
+📤 Node 11 Sent the PreCommit message to all nodes in the network.
+📍node id : 12 ----  in phase :  preCommit ---- round : 3
+🔍 Node 12 Check the number of PreVotes: 23 from 24
+📤 Node 12 Sent the PreCommit message to all nodes in the network.
+📍node id : 13 ----  in phase :  preCommit ---- round : 3
+🔍 Node 13 Check the number of PreVotes: 23 from 24
+📤 Node 13 Sent the PreCommit message to all nodes in the network.
+📍node id : 14 ----  in phase :  preCommit ---- round : 3
+🔍 Node 14 Check the number of PreVotes: 23 from 24
+📤 Node 14 Sent the PreCommit message to all nodes in the network.
+📍node id : 16 ----  in phase :  preCommit ---- round : 3
+🔍 Node 16 Check the number of PreVotes: 23 from 24
+📤 Node 16 Sent the PreCommit message to all nodes in the network.
+📍node id : 17 ----  in phase :  preCommit ---- round : 3
+🔍 Node 17 Check the number of PreVotes: 23 from 24
+📤 Node 17 Sent the PreCommit message to all nodes in the network.
+📍node id : 18 ----  in phase :  preCommit ---- round : 3
+🔍 Node 18 Check the number of PreVotes: 23 from 24
+📤 Node 18 Sent the PreCommit message to all nodes in the network.
+📍node id : 19 ----  in phase :  preCommit ---- round : 3
+🔍 Node 19 Check the number of PreVotes: 23 from 24
+📤 Node 19 Sent the PreCommit message to all nodes in the network.
+📍node id : 20 ----  in phase :  preCommit ---- round : 3
+🔍 Node 20 Check the number of PreVotes: 23 from 24
+📤 Node 20 Sent the PreCommit message to all nodes in the network.
+📍node id : 21 ----  in phase :  preCommit ---- round : 3
+🔍 Node 21 Check the number of PreVotes: 23 from 24
+📤 Node 21 Sent the PreCommit message to all nodes in the network.
+📍node id : 22 ----  in phase :  preCommit ---- round : 3
+🔍 Node 22 Check the number of PreVotes: 23 from 24
+📤 Node 22 Sent the PreCommit message to all nodes in the network.
+📍node id : 23 ----  in phase :  preCommit ---- round : 3
+🔍 Node 23 Check the number of PreVotes: 23 from 24
+📤 Node 23 Sent the PreCommit message to all nodes in the network.
+📍node id : 24 ----  in phase :  preCommit ---- round : 3
+🔍 Node 24 Check the number of PreVotes: 23 from 24
+📤 Node 24 Sent the PreCommit message to all nodes in the network.
+📍 node id : 6 ----  in phase:  commit ---- round : 3
+🔍 Node 6 Check the number of PreCommits: 24 from 24
+📤 Node 6 Sent theCommit message to all nodes in the network.
+📍 node id : 15 ----  in phase:  commit ---- round : 3
+🔍 Node 15 Check the number of PreCommits: 23 from 24
+📤 Node 15 Sent theCommit message to all nodes in the network.
+📍 node id : 3 ----  in phase:  commit ---- round : 3
+🔍 Node 3 Check the number of PreCommits: 23 from 24
+📤 Node 3 Sent theCommit message to all nodes in the network.
+📍 node id : 1 ----  in phase:  commit ---- round : 3
+🔍 Node 1 Check the number of PreCommits: 23 from 24
+📤 Node 1 Sent theCommit message to all nodes in the network.
+📍 node id : 0 ----  in phase:  commit ---- round : 3
+🔍 Node 0 Check the number of PreCommits: 23 from 24
+📤 Node 0 Sent theCommit message to all nodes in the network.
+📍 node id : 2 ----  in phase:  commit ---- round : 3
+🔍 Node 2 Check the number of PreCommits: 23 from 24
+📤 Node 2 Sent theCommit message to all nodes in the network.
+📍 node id : 4 ----  in phase:  commit ---- round : 3
+🔍 Node 4 Check the number of PreCommits: 23 from 24
+📤 Node 4 Sent theCommit message to all nodes in the network.
+📍 node id : 5 ----  in phase:  commit ---- round : 3
+🔍 Node 5 Check the number of PreCommits: 23 from 24
+📤 Node 5 Sent theCommit message to all nodes in the network.
+📍 node id : 7 ----  in phase:  commit ---- round : 3
+🔍 Node 7 Check the number of PreCommits: 23 from 24
+📤 Node 7 Sent theCommit message to all nodes in the network.
+📍 node id : 8 ----  in phase:  commit ---- round : 3
+🔍 Node 8 Check the number of PreCommits: 23 from 24
+📤 Node 8 Sent theCommit message to all nodes in the network.
+📍 node id : 9 ----  in phase:  commit ---- round : 3
+🔍 Node 9 Check the number of PreCommits: 23 from 24
+📤 Node 9 Sent theCommit message to all nodes in the network.
+📍 node id : 10 ----  in phase:  commit ---- round : 3
+🔍 Node 10 Check the number of PreCommits: 23 from 24
+📤 Node 10 Sent theCommit message to all nodes in the network.
+📍 node id : 11 ----  in phase:  commit ---- round : 3
+🔍 Node 11 Check the number of PreCommits: 23 from 24
+📤 Node 11 Sent theCommit message to all nodes in the network.
+📍 node id : 12 ----  in phase:  commit ---- round : 3
+🔍 Node 12 Check the number of PreCommits: 23 from 24
+📤 Node 12 Sent theCommit message to all nodes in the network.
+📍 node id : 13 ----  in phase:  commit ---- round : 3
+🔍 Node 13 Check the number of PreCommits: 23 from 24
+📤 Node 13 Sent theCommit message to all nodes in the network.
+📍 node id : 14 ----  in phase:  commit ---- round : 3
+🔍 Node 14 Check the number of PreCommits: 23 from 24
+📤 Node 14 Sent theCommit message to all nodes in the network.
+📍 node id : 16 ----  in phase:  commit ---- round : 3
+🔍 Node 16 Check the number of PreCommits: 23 from 24
+📤 Node 16 Sent theCommit message to all nodes in the network.
+📍 node id : 17 ----  in phase:  commit ---- round : 3
+🔍 Node 17 Check the number of PreCommits: 23 from 24
+📤 Node 17 Sent theCommit message to all nodes in the network.
+📍 node id : 18 ----  in phase:  commit ---- round : 3
+🔍 Node 18 Check the number of PreCommits: 23 from 24
+📤 Node 18 Sent theCommit message to all nodes in the network.
+📍 node id : 19 ----  in phase:  commit ---- round : 3
+🔍 Node 19 Check the number of PreCommits: 23 from 24
+📤 Node 19 Sent theCommit message to all nodes in the network.
+📍 node id : 20 ----  in phase:  commit ---- round : 3
+🔍 Node 20 Check the number of PreCommits: 23 from 24
+📤 Node 20 Sent theCommit message to all nodes in the network.
+📍 node id : 21 ----  in phase:  commit ---- round : 3
+🔍 Node 21 Check the number of PreCommits: 23 from 24
+📤 Node 21 Sent theCommit message to all nodes in the network.
+📍 node id : 22 ----  in phase:  commit ---- round : 3
+🔍 Node 22 Check the number of PreCommits: 23 from 24
+📤 Node 22 Sent theCommit message to all nodes in the network.
+📍 node id : 23 ----  in phase:  commit ---- round : 3
+🔍 Node 23 Check the number of PreCommits: 23 from 24
+📤 Node 23 Sent theCommit message to all nodes in the network.
+📍 node id : 24 ----  in phase:  commit ---- round : 3
+🔍 Node 24 Check the number of PreCommits: 23 from 24
+📤 Node 24 Sent theCommit message to all nodes in the network.
+✅ Node 6 block  3added to the chain.
+✅ Node 15 block  3added to the chain.
+✅ Node 3 block  3added to the chain.
+✅ Node 1 block  3added to the chain.
+✅ Node 0 block  3added to the chain.
+✅ Node 2 block  3added to the chain.
+✅ Node 4 block  3added to the chain.
+✅ Node 5 block  3added to the chain.
+✅ Node 7 block  3added to the chain.
+✅ Node 8 block  3added to the chain.
+✅ Node 9 block  3added to the chain.
+✅ Node 10 block  3added to the chain.
+✅ Node 11 block  3added to the chain.
+✅ Node 12 block  3added to the chain.
+✅ Node 13 block  3added to the chain.
+✅ Node 14 block  3added to the chain.
+✅ Node 16 block  3added to the chain.
+✅ Node 17 block  3added to the chain.
+✅ Node 18 block  3added to the chain.
+✅ Node 19 block  3added to the chain.
+✅ Node 20 block  3added to the chain.
+✅ Node 21 block  3added to the chain.
+✅ Node 22 block  3added to the chain.
+✅ Node 23 block  3added to the chain.
+✅ Node 24 block  3added to the chain.
+⏳ node id : 6 ---- round : 3 consensus duration : 0.6
+📍 node id : 6 ----  in phase:  newRound ---- round : 4
+💍 node id : 6 ---- Selecting proposers: 16
+⏳ node id : 15 ---- round : 3 consensus duration : 0.6
+📍 node id : 15 ----  in phase:  newRound ---- round : 4
+💍 node id : 15 ---- Selecting proposers: 16
+⏳ node id : 3 ---- round : 3 consensus duration : 0.6
+📍 node id : 3 ----  in phase:  newRound ---- round : 4
+💍 node id : 3 ---- Selecting proposers: 16
+⏳ node id : 1 ---- round : 3 consensus duration : 0.6
+📍 node id : 1 ----  in phase:  newRound ---- round : 4
+💍 node id : 1 ---- Selecting proposers: 16
+⏳ node id : 0 ---- round : 3 consensus duration : 0.6
+📍 node id : 0 ----  in phase:  newRound ---- round : 4
+💍 node id : 0 ---- Selecting proposers: 16
+⏳ node id : 2 ---- round : 3 consensus duration : 0.6
+📍 node id : 2 ----  in phase:  newRound ---- round : 4
+💍 node id : 2 ---- Selecting proposers: 16
+⏳ node id : 4 ---- round : 3 consensus duration : 0.6
+📍 node id : 4 ----  in phase:  newRound ---- round : 4
+💍 node id : 4 ---- Selecting proposers: 16
+⏳ node id : 5 ---- round : 3 consensus duration : 0.6
+📍 node id : 5 ----  in phase:  newRound ---- round : 4
+💍 node id : 5 ---- Selecting proposers: 16
+⏳ node id : 7 ---- round : 3 consensus duration : 0.6
+📍 node id : 7 ----  in phase:  newRound ---- round : 4
+💍 node id : 7 ---- Selecting proposers: 16
+⏳ node id : 8 ---- round : 3 consensus duration : 0.6
+📍 node id : 8 ----  in phase:  newRound ---- round : 4
+💍 node id : 8 ---- Selecting proposers: 16
+⏳ node id : 9 ---- round : 3 consensus duration : 0.6
+📍 node id : 9 ----  in phase:  newRound ---- round : 4
+💍 node id : 9 ---- Selecting proposers: 16
+⏳ node id : 10 ---- round : 3 consensus duration : 0.6
+📍 node id : 10 ----  in phase:  newRound ---- round : 4
+💍 node id : 10 ---- Selecting proposers: 16
+⏳ node id : 11 ---- round : 3 consensus duration : 0.6
+📍 node id : 11 ----  in phase:  newRound ---- round : 4
+💍 node id : 11 ---- Selecting proposers: 16
+⏳ node id : 12 ---- round : 3 consensus duration : 0.6
+📍 node id : 12 ----  in phase:  newRound ---- round : 4
+💍 node id : 12 ---- Selecting proposers: 16
+⏳ node id : 13 ---- round : 3 consensus duration : 0.6
+📍 node id : 13 ----  in phase:  newRound ---- round : 4
+💍 node id : 13 ---- Selecting proposers: 16
+⏳ node id : 14 ---- round : 3 consensus duration : 0.6
+📍 node id : 14 ----  in phase:  newRound ---- round : 4
+💍 node id : 14 ---- Selecting proposers: 16
+⏳ node id : 16 ---- round : 3 consensus duration : 0.6
+📍 node id : 16 ----  in phase:  newRound ---- round : 4
+💍 node id : 16 ---- Selecting proposers: 16
+⏳ node id : 17 ---- round : 3 consensus duration : 0.6
+📍 node id : 17 ----  in phase:  newRound ---- round : 4
+💍 node id : 17 ---- Selecting proposers: 16
+⏳ node id : 18 ---- round : 3 consensus duration : 0.6
+📍 node id : 18 ----  in phase:  newRound ---- round : 4
+💍 node id : 18 ---- Selecting proposers: 16
+⏳ node id : 19 ---- round : 3 consensus duration : 0.6
+📍 node id : 19 ----  in phase:  newRound ---- round : 4
+💍 node id : 19 ---- Selecting proposers: 16
+⏳ node id : 20 ---- round : 3 consensus duration : 0.6
+📍 node id : 20 ----  in phase:  newRound ---- round : 4
+💍 node id : 20 ---- Selecting proposers: 16
+⏳ node id : 21 ---- round : 3 consensus duration : 0.6
+📍 node id : 21 ----  in phase:  newRound ---- round : 4
+💍 node id : 21 ---- Selecting proposers: 16
+⏳ node id : 22 ---- round : 3 consensus duration : 0.6
+📍 node id : 22 ----  in phase:  newRound ---- round : 4
+💍 node id : 22 ---- Selecting proposers: 16
+⏳ node id : 23 ---- round : 3 consensus duration : 0.6
+📍 node id : 23 ----  in phase:  newRound ---- round : 4
+💍 node id : 23 ---- Selecting proposers: 16
+⏳ node id : 24 ---- round : 3 consensus duration : 0.6
+📍 node id : 24 ----  in phase:  newRound ---- round : 4
+💍 node id : 24 ---- Selecting proposers: 16
+📍 node id : 16 ----  in phase:  propose ---- round : 4
+📥 node id : 15 ----  Receive Proposal from Node: 16
+📥 node id : 0 ----  Receive Proposal from Node: 16
+📥 node id : 5 ----  Receive Proposal from Node: 16
+📥 node id : 17 ----  Receive Proposal from Node: 16
+📥 node id : 18 ----  Receive Proposal from Node: 16
+📥 node id : 19 ----  Receive Proposal from Node: 16
+📥 node id : 1 ----  Receive Proposal from Node: 16
+📥 node id : 2 ----  Receive Proposal from Node: 16
+📥 node id : 10 ----  Receive Proposal from Node: 16
+📥 node id : 3 ----  Receive Proposal from Node: 16
+📥 node id : 4 ----  Receive Proposal from Node: 16
+📥 node id : 6 ----  Receive Proposal from Node: 16
+📥 node id : 7 ----  Receive Proposal from Node: 16
+📥 node id : 8 ----  Receive Proposal from Node: 16
+📥 node id : 9 ----  Receive Proposal from Node: 16
+📥 node id : 11 ----  Receive Proposal from Node: 16
+📥 node id : 20 ----  Receive Proposal from Node: 16
+📥 node id : 12 ----  Receive Proposal from Node: 16
+📥 node id : 13 ----  Receive Proposal from Node: 16
+📥 node id : 14 ----  Receive Proposal from Node: 16
+📥 node id : 21 ----  Receive Proposal from Node: 16
+📥 node id : 22 ----  Receive Proposal from Node: 16
+📥 node id : 23 ----  Receive Proposal from Node: 16
+📥 node id : 24 ----  Receive Proposal from Node: 16
+📍 node id : 6 ----  in phase:  preVote ---- round : 4
+📤 Node 6 Send PreVote message to Validator sent.
+📍 node id : 15 ----  in phase:  preVote ---- round : 4
+📤 Node 15 Send PreVote message to Validator sent.
+📍 node id : 3 ----  in phase:  preVote ---- round : 4
+📤 Node 3 Send PreVote message to Validator sent.
+📍 node id : 1 ----  in phase:  preVote ---- round : 4
+📤 Node 1 Send PreVote message to Validator sent.
+📍 node id : 0 ----  in phase:  preVote ---- round : 4
+📤 Node 0 Send PreVote message to Validator sent.
+📍 node id : 2 ----  in phase:  preVote ---- round : 4
+📤 Node 2 Send PreVote message to Validator sent.
+📍 node id : 4 ----  in phase:  preVote ---- round : 4
+📤 Node 4 Send PreVote message to Validator sent.
+📍 node id : 5 ----  in phase:  preVote ---- round : 4
+📤 Node 5 Send PreVote message to Validator sent.
+📍 node id : 7 ----  in phase:  preVote ---- round : 4
+📤 Node 7 Send PreVote message to Validator sent.
+📍 node id : 8 ----  in phase:  preVote ---- round : 4
+📤 Node 8 Send PreVote message to Validator sent.
+📍 node id : 9 ----  in phase:  preVote ---- round : 4
+📤 Node 9 Send PreVote message to Validator sent.
+📍 node id : 10 ----  in phase:  preVote ---- round : 4
+📤 Node 10 Send PreVote message to Validator sent.
+📍 node id : 11 ----  in phase:  preVote ---- round : 4
+📤 Node 11 Send PreVote message to Validator sent.
+📍 node id : 12 ----  in phase:  preVote ---- round : 4
+📤 Node 12 Send PreVote message to Validator sent.
+📍 node id : 13 ----  in phase:  preVote ---- round : 4
+📤 Node 13 Send PreVote message to Validator sent.
+📍 node id : 14 ----  in phase:  preVote ---- round : 4
+📤 Node 14 Send PreVote message to Validator sent.
+📍 node id : 17 ----  in phase:  preVote ---- round : 4
+📤 Node 17 Send PreVote message to Validator sent.
+📍 node id : 18 ----  in phase:  preVote ---- round : 4
+📤 Node 18 Send PreVote message to Validator sent.
+📍 node id : 19 ----  in phase:  preVote ---- round : 4
+📤 Node 19 Send PreVote message to Validator sent.
+📍 node id : 20 ----  in phase:  preVote ---- round : 4
+📤 Node 20 Send PreVote message to Validator sent.
+📍 node id : 21 ----  in phase:  preVote ---- round : 4
+📤 Node 21 Send PreVote message to Validator sent.
+📍 node id : 22 ----  in phase:  preVote ---- round : 4
+📤 Node 22 Send PreVote message to Validator sent.
+📍 node id : 23 ----  in phase:  preVote ---- round : 4
+📤 Node 23 Send PreVote message to Validator sent.
+📍 node id : 24 ----  in phase:  preVote ---- round : 4
+📤 Node 24 Send PreVote message to Validator sent.
+📍node id : 6 ----  in phase :  preCommit ---- round : 4
+🔍 Node 6 Check the number of PreVotes: 23 from 24
+📤 Node 6 Sent the PreCommit message to all nodes in the network.
+📍node id : 15 ----  in phase :  preCommit ---- round : 4
+🔍 Node 15 Check the number of PreVotes: 23 from 24
+📤 Node 15 Sent the PreCommit message to all nodes in the network.
+📍node id : 3 ----  in phase :  preCommit ---- round : 4
+🔍 Node 3 Check the number of PreVotes: 23 from 24
+📤 Node 3 Sent the PreCommit message to all nodes in the network.
+📍node id : 1 ----  in phase :  preCommit ---- round : 4
+🔍 Node 1 Check the number of PreVotes: 23 from 24
+📤 Node 1 Sent the PreCommit message to all nodes in the network.
+📍node id : 0 ----  in phase :  preCommit ---- round : 4
+🔍 Node 0 Check the number of PreVotes: 23 from 24
+📤 Node 0 Sent the PreCommit message to all nodes in the network.
+📍node id : 2 ----  in phase :  preCommit ---- round : 4
+🔍 Node 2 Check the number of PreVotes: 23 from 24
+📤 Node 2 Sent the PreCommit message to all nodes in the network.
+📍node id : 4 ----  in phase :  preCommit ---- round : 4
+🔍 Node 4 Check the number of PreVotes: 23 from 24
+📤 Node 4 Sent the PreCommit message to all nodes in the network.
+📍node id : 5 ----  in phase :  preCommit ---- round : 4
+🔍 Node 5 Check the number of PreVotes: 23 from 24
+📤 Node 5 Sent the PreCommit message to all nodes in the network.
+📍node id : 7 ----  in phase :  preCommit ---- round : 4
+🔍 Node 7 Check the number of PreVotes: 23 from 24
+📤 Node 7 Sent the PreCommit message to all nodes in the network.
+📍node id : 8 ----  in phase :  preCommit ---- round : 4
+🔍 Node 8 Check the number of PreVotes: 23 from 24
+📤 Node 8 Sent the PreCommit message to all nodes in the network.
+📍node id : 9 ----  in phase :  preCommit ---- round : 4
+🔍 Node 9 Check the number of PreVotes: 23 from 24
+📤 Node 9 Sent the PreCommit message to all nodes in the network.
+📍node id : 10 ----  in phase :  preCommit ---- round : 4
+🔍 Node 10 Check the number of PreVotes: 23 from 24
+📤 Node 10 Sent the PreCommit message to all nodes in the network.
+📍node id : 11 ----  in phase :  preCommit ---- round : 4
+🔍 Node 11 Check the number of PreVotes: 23 from 24
+📤 Node 11 Sent the PreCommit message to all nodes in the network.
+📍node id : 12 ----  in phase :  preCommit ---- round : 4
+🔍 Node 12 Check the number of PreVotes: 23 from 24
+📤 Node 12 Sent the PreCommit message to all nodes in the network.
+📍node id : 13 ----  in phase :  preCommit ---- round : 4
+🔍 Node 13 Check the number of PreVotes: 23 from 24
+📤 Node 13 Sent the PreCommit message to all nodes in the network.
+📍node id : 14 ----  in phase :  preCommit ---- round : 4
+🔍 Node 14 Check the number of PreVotes: 23 from 24
+📤 Node 14 Sent the PreCommit message to all nodes in the network.
+📍node id : 17 ----  in phase :  preCommit ---- round : 4
+🔍 Node 17 Check the number of PreVotes: 23 from 24
+📤 Node 17 Sent the PreCommit message to all nodes in the network.
+📍node id : 18 ----  in phase :  preCommit ---- round : 4
+🔍 Node 18 Check the number of PreVotes: 23 from 24
+📤 Node 18 Sent the PreCommit message to all nodes in the network.
+📍node id : 19 ----  in phase :  preCommit ---- round : 4
+🔍 Node 19 Check the number of PreVotes: 23 from 24
+📤 Node 19 Sent the PreCommit message to all nodes in the network.
+📍node id : 20 ----  in phase :  preCommit ---- round : 4
+🔍 Node 20 Check the number of PreVotes: 23 from 24
+📤 Node 20 Sent the PreCommit message to all nodes in the network.
+📍node id : 21 ----  in phase :  preCommit ---- round : 4
+🔍 Node 21 Check the number of PreVotes: 23 from 24
+📤 Node 21 Sent the PreCommit message to all nodes in the network.
+📍node id : 22 ----  in phase :  preCommit ---- round : 4
+🔍 Node 22 Check the number of PreVotes: 23 from 24
+📤 Node 22 Sent the PreCommit message to all nodes in the network.
+📍node id : 23 ----  in phase :  preCommit ---- round : 4
+🔍 Node 23 Check the number of PreVotes: 23 from 24
+📤 Node 23 Sent the PreCommit message to all nodes in the network.
+📍node id : 24 ----  in phase :  preCommit ---- round : 4
+🔍 Node 24 Check the number of PreVotes: 23 from 24
+📤 Node 24 Sent the PreCommit message to all nodes in the network.
+📍 node id : 16 ----  in phase:  commit ---- round : 4
+🔍 Node 16 Check the number of PreCommits: 24 from 24
+📤 Node 16 Sent theCommit message to all nodes in the network.
+📍 node id : 6 ----  in phase:  commit ---- round : 4
+🔍 Node 6 Check the number of PreCommits: 23 from 24
+📤 Node 6 Sent theCommit message to all nodes in the network.
+📍 node id : 15 ----  in phase:  commit ---- round : 4
+🔍 Node 15 Check the number of PreCommits: 23 from 24
+📤 Node 15 Sent theCommit message to all nodes in the network.
+📍 node id : 3 ----  in phase:  commit ---- round : 4
+🔍 Node 3 Check the number of PreCommits: 23 from 24
+📤 Node 3 Sent theCommit message to all nodes in the network.
+📍 node id : 1 ----  in phase:  commit ---- round : 4
+🔍 Node 1 Check the number of PreCommits: 23 from 24
+📤 Node 1 Sent theCommit message to all nodes in the network.
+📍 node id : 0 ----  in phase:  commit ---- round : 4
+🔍 Node 0 Check the number of PreCommits: 23 from 24
+📤 Node 0 Sent theCommit message to all nodes in the network.
+📍 node id : 2 ----  in phase:  commit ---- round : 4
+🔍 Node 2 Check the number of PreCommits: 23 from 24
+📤 Node 2 Sent theCommit message to all nodes in the network.
+📍 node id : 4 ----  in phase:  commit ---- round : 4
+🔍 Node 4 Check the number of PreCommits: 23 from 24
+📤 Node 4 Sent theCommit message to all nodes in the network.
+📍 node id : 5 ----  in phase:  commit ---- round : 4
+🔍 Node 5 Check the number of PreCommits: 23 from 24
+📤 Node 5 Sent theCommit message to all nodes in the network.
+📍 node id : 7 ----  in phase:  commit ---- round : 4
+🔍 Node 7 Check the number of PreCommits: 23 from 24
+📤 Node 7 Sent theCommit message to all nodes in the network.
+📍 node id : 8 ----  in phase:  commit ---- round : 4
+🔍 Node 8 Check the number of PreCommits: 23 from 24
+📤 Node 8 Sent theCommit message to all nodes in the network.
+📍 node id : 9 ----  in phase:  commit ---- round : 4
+🔍 Node 9 Check the number of PreCommits: 23 from 24
+📤 Node 9 Sent theCommit message to all nodes in the network.
+📍 node id : 10 ----  in phase:  commit ---- round : 4
+🔍 Node 10 Check the number of PreCommits: 23 from 24
+📤 Node 10 Sent theCommit message to all nodes in the network.
+📍 node id : 11 ----  in phase:  commit ---- round : 4
+🔍 Node 11 Check the number of PreCommits: 23 from 24
+📤 Node 11 Sent theCommit message to all nodes in the network.
+📍 node id : 12 ----  in phase:  commit ---- round : 4
+🔍 Node 12 Check the number of PreCommits: 23 from 24
+📤 Node 12 Sent theCommit message to all nodes in the network.
+📍 node id : 13 ----  in phase:  commit ---- round : 4
+🔍 Node 13 Check the number of PreCommits: 23 from 24
+📤 Node 13 Sent theCommit message to all nodes in the network.
+📍 node id : 14 ----  in phase:  commit ---- round : 4
+🔍 Node 14 Check the number of PreCommits: 23 from 24
+📤 Node 14 Sent theCommit message to all nodes in the network.
+📍 node id : 17 ----  in phase:  commit ---- round : 4
+🔍 Node 17 Check the number of PreCommits: 23 from 24
+📤 Node 17 Sent theCommit message to all nodes in the network.
+📍 node id : 18 ----  in phase:  commit ---- round : 4
+🔍 Node 18 Check the number of PreCommits: 23 from 24
+📤 Node 18 Sent theCommit message to all nodes in the network.
+📍 node id : 19 ----  in phase:  commit ---- round : 4
+🔍 Node 19 Check the number of PreCommits: 23 from 24
+📤 Node 19 Sent theCommit message to all nodes in the network.
+📍 node id : 20 ----  in phase:  commit ---- round : 4
+🔍 Node 20 Check the number of PreCommits: 23 from 24
+📤 Node 20 Sent theCommit message to all nodes in the network.
+📍 node id : 21 ----  in phase:  commit ---- round : 4
+🔍 Node 21 Check the number of PreCommits: 23 from 24
+📤 Node 21 Sent theCommit message to all nodes in the network.
+📍 node id : 22 ----  in phase:  commit ---- round : 4
+🔍 Node 22 Check the number of PreCommits: 23 from 24
+📤 Node 22 Sent theCommit message to all nodes in the network.
+📍 node id : 23 ----  in phase:  commit ---- round : 4
+🔍 Node 23 Check the number of PreCommits: 23 from 24
+📤 Node 23 Sent theCommit message to all nodes in the network.
+📍 node id : 24 ----  in phase:  commit ---- round : 4
+🔍 Node 24 Check the number of PreCommits: 23 from 24
+📤 Node 24 Sent theCommit message to all nodes in the network.
+✅ Node 16 block  4added to the chain.
+✅ Node 6 block  4added to the chain.
+✅ Node 15 block  4added to the chain.
+✅ Node 3 block  4added to the chain.
+✅ Node 1 block  4added to the chain.
+✅ Node 0 block  4added to the chain.
+✅ Node 2 block  4added to the chain.
+✅ Node 4 block  4added to the chain.
+✅ Node 5 block  4added to the chain.
+✅ Node 7 block  4added to the chain.
+✅ Node 8 block  4added to the chain.
+✅ Node 9 block  4added to the chain.
+✅ Node 10 block  4added to the chain.
+✅ Node 11 block  4added to the chain.
+✅ Node 12 block  4added to the chain.
+✅ Node 13 block  4added to the chain.
+✅ Node 14 block  4added to the chain.
+✅ Node 17 block  4added to the chain.
+✅ Node 18 block  4added to the chain.
+✅ Node 19 block  4added to the chain.
+✅ Node 20 block  4added to the chain.
+✅ Node 21 block  4added to the chain.
+✅ Node 22 block  4added to the chain.
+✅ Node 23 block  4added to the chain.
+✅ Node 24 block  4added to the chain.
+⏳ node id : 16 ---- round : 4 consensus duration : 0.6
+📍 node id : 16 ----  in phase:  newRound ---- round : 5
+💍 node id : 16 ---- Selecting proposers: 17
+⏳ node id : 6 ---- round : 4 consensus duration : 0.6
+📍 node id : 6 ----  in phase:  newRound ---- round : 5
+💍 node id : 6 ---- Selecting proposers: 17
+⏳ node id : 15 ---- round : 4 consensus duration : 0.6
+📍 node id : 15 ----  in phase:  newRound ---- round : 5
+💍 node id : 15 ---- Selecting proposers: 17
+⏳ node id : 3 ---- round : 4 consensus duration : 0.6
+📍 node id : 3 ----  in phase:  newRound ---- round : 5
+💍 node id : 3 ---- Selecting proposers: 17
+⏳ node id : 1 ---- round : 4 consensus duration : 0.6
+📍 node id : 1 ----  in phase:  newRound ---- round : 5
+💍 node id : 1 ---- Selecting proposers: 17
+⏳ node id : 0 ---- round : 4 consensus duration : 0.6
+📍 node id : 0 ----  in phase:  newRound ---- round : 5
+💍 node id : 0 ---- Selecting proposers: 17
+⏳ node id : 2 ---- round : 4 consensus duration : 0.6
+📍 node id : 2 ----  in phase:  newRound ---- round : 5
+💍 node id : 2 ---- Selecting proposers: 17
+⏳ node id : 4 ---- round : 4 consensus duration : 0.6
+📍 node id : 4 ----  in phase:  newRound ---- round : 5
+💍 node id : 4 ---- Selecting proposers: 17
+⏳ node id : 5 ---- round : 4 consensus duration : 0.6
+📍 node id : 5 ----  in phase:  newRound ---- round : 5
+💍 node id : 5 ---- Selecting proposers: 17
+⏳ node id : 7 ---- round : 4 consensus duration : 0.6
+📍 node id : 7 ----  in phase:  newRound ---- round : 5
+💍 node id : 7 ---- Selecting proposers: 17
+⏳ node id : 8 ---- round : 4 consensus duration : 0.6
+📍 node id : 8 ----  in phase:  newRound ---- round : 5
+💍 node id : 8 ---- Selecting proposers: 17
+⏳ node id : 9 ---- round : 4 consensus duration : 0.6
+📍 node id : 9 ----  in phase:  newRound ---- round : 5
+💍 node id : 9 ---- Selecting proposers: 17
+⏳ node id : 10 ---- round : 4 consensus duration : 0.6
+📍 node id : 10 ----  in phase:  newRound ---- round : 5
+💍 node id : 10 ---- Selecting proposers: 17
+⏳ node id : 11 ---- round : 4 consensus duration : 0.6
+📍 node id : 11 ----  in phase:  newRound ---- round : 5
+💍 node id : 11 ---- Selecting proposers: 17
+⏳ node id : 12 ---- round : 4 consensus duration : 0.6
+📍 node id : 12 ----  in phase:  newRound ---- round : 5
+💍 node id : 12 ---- Selecting proposers: 17
+⏳ node id : 13 ---- round : 4 consensus duration : 0.6
+📍 node id : 13 ----  in phase:  newRound ---- round : 5
+💍 node id : 13 ---- Selecting proposers: 17
+⏳ node id : 14 ---- round : 4 consensus duration : 0.6
+📍 node id : 14 ----  in phase:  newRound ---- round : 5
+💍 node id : 14 ---- Selecting proposers: 17
+⏳ node id : 17 ---- round : 4 consensus duration : 0.6
+📍 node id : 17 ----  in phase:  newRound ---- round : 5
+💍 node id : 17 ---- Selecting proposers: 17
+⏳ node id : 18 ---- round : 4 consensus duration : 0.6
+📍 node id : 18 ----  in phase:  newRound ---- round : 5
+💍 node id : 18 ---- Selecting proposers: 17
+⏳ node id : 19 ---- round : 4 consensus duration : 0.6
+📍 node id : 19 ----  in phase:  newRound ---- round : 5
+💍 node id : 19 ---- Selecting proposers: 17
+⏳ node id : 20 ---- round : 4 consensus duration : 0.6
+📍 node id : 20 ----  in phase:  newRound ---- round : 5
+💍 node id : 20 ---- Selecting proposers: 17
+⏳ node id : 21 ---- round : 4 consensus duration : 0.6
+📍 node id : 21 ----  in phase:  newRound ---- round : 5
+💍 node id : 21 ---- Selecting proposers: 17
+⏳ node id : 22 ---- round : 4 consensus duration : 0.6
+📍 node id : 22 ----  in phase:  newRound ---- round : 5
+💍 node id : 22 ---- Selecting proposers: 17
+⏳ node id : 23 ---- round : 4 consensus duration : 0.6
+📍 node id : 23 ----  in phase:  newRound ---- round : 5
+💍 node id : 23 ---- Selecting proposers: 17
+⏳ node id : 24 ---- round : 4 consensus duration : 0.6
+📍 node id : 24 ----  in phase:  newRound ---- round : 5
+💍 node id : 24 ---- Selecting proposers: 17
+📍 node id : 17 ----  in phase:  propose ---- round : 5
+📥 node id : 15 ----  Receive Proposal from Node: 17
+📥 node id : 0 ----  Receive Proposal from Node: 17
+📥 node id : 5 ----  Receive Proposal from Node: 17
+📥 node id : 16 ----  Receive Proposal from Node: 17
+📥 node id : 18 ----  Receive Proposal from Node: 17
+📥 node id : 1 ----  Receive Proposal from Node: 17
+📥 node id : 19 ----  Receive Proposal from Node: 17
+📥 node id : 2 ----  Receive Proposal from Node: 17
+📥 node id : 10 ----  Receive Proposal from Node: 17
+📥 node id : 3 ----  Receive Proposal from Node: 17
+📥 node id : 4 ----  Receive Proposal from Node: 17
+📥 node id : 6 ----  Receive Proposal from Node: 17
+📥 node id : 7 ----  Receive Proposal from Node: 17
+📥 node id : 8 ----  Receive Proposal from Node: 17
+📥 node id : 9 ----  Receive Proposal from Node: 17
+📥 node id : 11 ----  Receive Proposal from Node: 17
+📥 node id : 20 ----  Receive Proposal from Node: 17
+📥 node id : 12 ----  Receive Proposal from Node: 17
+📥 node id : 13 ----  Receive Proposal from Node: 17
+📥 node id : 14 ----  Receive Proposal from Node: 17
+📥 node id : 21 ----  Receive Proposal from Node: 17
+📥 node id : 22 ----  Receive Proposal from Node: 17
+📥 node id : 23 ----  Receive Proposal from Node: 17
+📥 node id : 24 ----  Receive Proposal from Node: 17
+📍 node id : 16 ----  in phase:  preVote ---- round : 5
+📤 Node 16 Send PreVote message to Validator sent.
+📍 node id : 6 ----  in phase:  preVote ---- round : 5
+📤 Node 6 Send PreVote message to Validator sent.
+📍 node id : 15 ----  in phase:  preVote ---- round : 5
+📤 Node 15 Send PreVote message to Validator sent.
+📍 node id : 3 ----  in phase:  preVote ---- round : 5
+📤 Node 3 Send PreVote message to Validator sent.
+📍 node id : 1 ----  in phase:  preVote ---- round : 5
+📤 Node 1 Send PreVote message to Validator sent.
+📍 node id : 0 ----  in phase:  preVote ---- round : 5
+📤 Node 0 Send PreVote message to Validator sent.
+📍 node id : 2 ----  in phase:  preVote ---- round : 5
+📤 Node 2 Send PreVote message to Validator sent.
+📍 node id : 4 ----  in phase:  preVote ---- round : 5
+📤 Node 4 Send PreVote message to Validator sent.
+📍 node id : 5 ----  in phase:  preVote ---- round : 5
+📤 Node 5 Send PreVote message to Validator sent.
+📍 node id : 7 ----  in phase:  preVote ---- round : 5
+📤 Node 7 Send PreVote message to Validator sent.
+📍 node id : 8 ----  in phase:  preVote ---- round : 5
+📤 Node 8 Send PreVote message to Validator sent.
+📍 node id : 9 ----  in phase:  preVote ---- round : 5
+📤 Node 9 Send PreVote message to Validator sent.
+📍 node id : 10 ----  in phase:  preVote ---- round : 5
+📤 Node 10 Send PreVote message to Validator sent.
+📍 node id : 11 ----  in phase:  preVote ---- round : 5
+📤 Node 11 Send PreVote message to Validator sent.
+📍 node id : 12 ----  in phase:  preVote ---- round : 5
+📤 Node 12 Send PreVote message to Validator sent.
+📍 node id : 13 ----  in phase:  preVote ---- round : 5
+📤 Node 13 Send PreVote message to Validator sent.
+📍 node id : 14 ----  in phase:  preVote ---- round : 5
+📤 Node 14 Send PreVote message to Validator sent.
+📍 node id : 18 ----  in phase:  preVote ---- round : 5
+📤 Node 18 Send PreVote message to Validator sent.
+📍 node id : 19 ----  in phase:  preVote ---- round : 5
+📤 Node 19 Send PreVote message to Validator sent.
+📍 node id : 20 ----  in phase:  preVote ---- round : 5
+📤 Node 20 Send PreVote message to Validator sent.
+📍 node id : 21 ----  in phase:  preVote ---- round : 5
+📤 Node 21 Send PreVote message to Validator sent.
+📍 node id : 22 ----  in phase:  preVote ---- round : 5
+📤 Node 22 Send PreVote message to Validator sent.
+📍 node id : 23 ----  in phase:  preVote ---- round : 5
+📤 Node 23 Send PreVote message to Validator sent.
+📍 node id : 24 ----  in phase:  preVote ---- round : 5
+📤 Node 24 Send PreVote message to Validator sent.
+📍node id : 16 ----  in phase :  preCommit ---- round : 5
+🔍 Node 16 Check the number of PreVotes: 23 from 24
+📤 Node 16 Sent the PreCommit message to all nodes in the network.
+📍node id : 6 ----  in phase :  preCommit ---- round : 5
+🔍 Node 6 Check the number of PreVotes: 23 from 24
+📤 Node 6 Sent the PreCommit message to all nodes in the network.
+📍node id : 15 ----  in phase :  preCommit ---- round : 5
+🔍 Node 15 Check the number of PreVotes: 23 from 24
+📤 Node 15 Sent the PreCommit message to all nodes in the network.
+📍node id : 3 ----  in phase :  preCommit ---- round : 5
+🔍 Node 3 Check the number of PreVotes: 23 from 24
+📤 Node 3 Sent the PreCommit message to all nodes in the network.
+📍node id : 1 ----  in phase :  preCommit ---- round : 5
+🔍 Node 1 Check the number of PreVotes: 23 from 24
+📤 Node 1 Sent the PreCommit message to all nodes in the network.
+📍node id : 0 ----  in phase :  preCommit ---- round : 5
+🔍 Node 0 Check the number of PreVotes: 23 from 24
+📤 Node 0 Sent the PreCommit message to all nodes in the network.
+📍node id : 2 ----  in phase :  preCommit ---- round : 5
+🔍 Node 2 Check the number of PreVotes: 23 from 24
+📤 Node 2 Sent the PreCommit message to all nodes in the network.
+📍node id : 4 ----  in phase :  preCommit ---- round : 5
+🔍 Node 4 Check the number of PreVotes: 23 from 24
+📤 Node 4 Sent the PreCommit message to all nodes in the network.
+📍node id : 5 ----  in phase :  preCommit ---- round : 5
+🔍 Node 5 Check the number of PreVotes: 23 from 24
+📤 Node 5 Sent the PreCommit message to all nodes in the network.
+📍node id : 7 ----  in phase :  preCommit ---- round : 5
+🔍 Node 7 Check the number of PreVotes: 23 from 24
+📤 Node 7 Sent the PreCommit message to all nodes in the network.
+📍node id : 8 ----  in phase :  preCommit ---- round : 5
+🔍 Node 8 Check the number of PreVotes: 23 from 24
+📤 Node 8 Sent the PreCommit message to all nodes in the network.
+📍node id : 9 ----  in phase :  preCommit ---- round : 5
+🔍 Node 9 Check the number of PreVotes: 23 from 24
+📤 Node 9 Sent the PreCommit message to all nodes in the network.
+📍node id : 10 ----  in phase :  preCommit ---- round : 5
+🔍 Node 10 Check the number of PreVotes: 23 from 24
+📤 Node 10 Sent the PreCommit message to all nodes in the network.
+📍node id : 11 ----  in phase :  preCommit ---- round : 5
+🔍 Node 11 Check the number of PreVotes: 23 from 24
+📤 Node 11 Sent the PreCommit message to all nodes in the network.
+📍node id : 12 ----  in phase :  preCommit ---- round : 5
+🔍 Node 12 Check the number of PreVotes: 23 from 24
+📤 Node 12 Sent the PreCommit message to all nodes in the network.
+📍node id : 13 ----  in phase :  preCommit ---- round : 5
+🔍 Node 13 Check the number of PreVotes: 23 from 24
+📤 Node 13 Sent the PreCommit message to all nodes in the network.
+📍node id : 14 ----  in phase :  preCommit ---- round : 5
+🔍 Node 14 Check the number of PreVotes: 23 from 24
+📤 Node 14 Sent the PreCommit message to all nodes in the network.
+📍node id : 18 ----  in phase :  preCommit ---- round : 5
+🔍 Node 18 Check the number of PreVotes: 23 from 24
+📤 Node 18 Sent the PreCommit message to all nodes in the network.
+📍node id : 19 ----  in phase :  preCommit ---- round : 5
+🔍 Node 19 Check the number of PreVotes: 23 from 24
+📤 Node 19 Sent the PreCommit message to all nodes in the network.
+📍node id : 20 ----  in phase :  preCommit ---- round : 5
+🔍 Node 20 Check the number of PreVotes: 23 from 24
+📤 Node 20 Sent the PreCommit message to all nodes in the network.
+📍node id : 21 ----  in phase :  preCommit ---- round : 5
+🔍 Node 21 Check the number of PreVotes: 23 from 24
+📤 Node 21 Sent the PreCommit message to all nodes in the network.
+📍node id : 22 ----  in phase :  preCommit ---- round : 5
+🔍 Node 22 Check the number of PreVotes: 23 from 24
+📤 Node 22 Sent the PreCommit message to all nodes in the network.
+📍node id : 23 ----  in phase :  preCommit ---- round : 5
+🔍 Node 23 Check the number of PreVotes: 23 from 24
+📤 Node 23 Sent the PreCommit message to all nodes in the network.
+📍node id : 24 ----  in phase :  preCommit ---- round : 5
+🔍 Node 24 Check the number of PreVotes: 23 from 24
+📤 Node 24 Sent the PreCommit message to all nodes in the network.
+📍 node id : 17 ----  in phase:  commit ---- round : 5
+🔍 Node 17 Check the number of PreCommits: 24 from 24
+📤 Node 17 Sent theCommit message to all nodes in the network.
+📍 node id : 16 ----  in phase:  commit ---- round : 5
+🔍 Node 16 Check the number of PreCommits: 23 from 24
+📤 Node 16 Sent theCommit message to all nodes in the network.
+📍 node id : 6 ----  in phase:  commit ---- round : 5
+🔍 Node 6 Check the number of PreCommits: 23 from 24
+📤 Node 6 Sent theCommit message to all nodes in the network.
+📍 node id : 15 ----  in phase:  commit ---- round : 5
+🔍 Node 15 Check the number of PreCommits: 23 from 24
+📤 Node 15 Sent theCommit message to all nodes in the network.
+📍 node id : 3 ----  in phase:  commit ---- round : 5
+🔍 Node 3 Check the number of PreCommits: 23 from 24
+📤 Node 3 Sent theCommit message to all nodes in the network.
+📍 node id : 1 ----  in phase:  commit ---- round : 5
+🔍 Node 1 Check the number of PreCommits: 23 from 24
+📤 Node 1 Sent theCommit message to all nodes in the network.
+📍 node id : 0 ----  in phase:  commit ---- round : 5
+🔍 Node 0 Check the number of PreCommits: 23 from 24
+📤 Node 0 Sent theCommit message to all nodes in the network.
+📍 node id : 2 ----  in phase:  commit ---- round : 5
+🔍 Node 2 Check the number of PreCommits: 23 from 24
+📤 Node 2 Sent theCommit message to all nodes in the network.
+📍 node id : 4 ----  in phase:  commit ---- round : 5
+🔍 Node 4 Check the number of PreCommits: 23 from 24
+📤 Node 4 Sent theCommit message to all nodes in the network.
+📍 node id : 5 ----  in phase:  commit ---- round : 5
+🔍 Node 5 Check the number of PreCommits: 23 from 24
+📤 Node 5 Sent theCommit message to all nodes in the network.
+📍 node id : 7 ----  in phase:  commit ---- round : 5
+🔍 Node 7 Check the number of PreCommits: 23 from 24
+📤 Node 7 Sent theCommit message to all nodes in the network.
+📍 node id : 8 ----  in phase:  commit ---- round : 5
+🔍 Node 8 Check the number of PreCommits: 23 from 24
+📤 Node 8 Sent theCommit message to all nodes in the network.
+📍 node id : 9 ----  in phase:  commit ---- round : 5
+🔍 Node 9 Check the number of PreCommits: 23 from 24
+📤 Node 9 Sent theCommit message to all nodes in the network.
+📍 node id : 10 ----  in phase:  commit ---- round : 5
+🔍 Node 10 Check the number of PreCommits: 23 from 24
+📤 Node 10 Sent theCommit message to all nodes in the network.
+📍 node id : 11 ----  in phase:  commit ---- round : 5
+🔍 Node 11 Check the number of PreCommits: 23 from 24
+📤 Node 11 Sent theCommit message to all nodes in the network.
+📍 node id : 12 ----  in phase:  commit ---- round : 5
+🔍 Node 12 Check the number of PreCommits: 23 from 24
+📤 Node 12 Sent theCommit message to all nodes in the network.
+📍 node id : 13 ----  in phase:  commit ---- round : 5
+🔍 Node 13 Check the number of PreCommits: 23 from 24
+📤 Node 13 Sent theCommit message to all nodes in the network.
+📍 node id : 14 ----  in phase:  commit ---- round : 5
+🔍 Node 14 Check the number of PreCommits: 23 from 24
+📤 Node 14 Sent theCommit message to all nodes in the network.
+📍 node id : 18 ----  in phase:  commit ---- round : 5
+🔍 Node 18 Check the number of PreCommits: 23 from 24
+📤 Node 18 Sent theCommit message to all nodes in the network.
+📍 node id : 19 ----  in phase:  commit ---- round : 5
+🔍 Node 19 Check the number of PreCommits: 23 from 24
+📤 Node 19 Sent theCommit message to all nodes in the network.
+📍 node id : 20 ----  in phase:  commit ---- round : 5
+🔍 Node 20 Check the number of PreCommits: 23 from 24
+📤 Node 20 Sent theCommit message to all nodes in the network.
+📍 node id : 21 ----  in phase:  commit ---- round : 5
+🔍 Node 21 Check the number of PreCommits: 23 from 24
+📤 Node 21 Sent theCommit message to all nodes in the network.
+📍 node id : 22 ----  in phase:  commit ---- round : 5
+🔍 Node 22 Check the number of PreCommits: 23 from 24
+📤 Node 22 Sent theCommit message to all nodes in the network.
+📍 node id : 23 ----  in phase:  commit ---- round : 5
+🔍 Node 23 Check the number of PreCommits: 23 from 24
+📤 Node 23 Sent theCommit message to all nodes in the network.
+📍 node id : 24 ----  in phase:  commit ---- round : 5
+🔍 Node 24 Check the number of PreCommits: 23 from 24
+📤 Node 24 Sent theCommit message to all nodes in the network.
+✅ Node 17 block  5added to the chain.
+✅ Node 16 block  5added to the chain.
+✅ Node 6 block  5added to the chain.
+✅ Node 15 block  5added to the chain.
+✅ Node 3 block  5added to the chain.
+✅ Node 1 block  5added to the chain.
+✅ Node 0 block  5added to the chain.
+✅ Node 2 block  5added to the chain.
+✅ Node 4 block  5added to the chain.
+✅ Node 5 block  5added to the chain.
+✅ Node 7 block  5added to the chain.
+✅ Node 8 block  5added to the chain.
+✅ Node 9 block  5added to the chain.
+✅ Node 10 block  5added to the chain.
+✅ Node 11 block  5added to the chain.
+✅ Node 12 block  5added to the chain.
+✅ Node 13 block  5added to the chain.
+✅ Node 14 block  5added to the chain.
+✅ Node 18 block  5added to the chain.
+✅ Node 19 block  5added to the chain.
+✅ Node 20 block  5added to the chain.
+✅ Node 21 block  5added to the chain.
+✅ Node 22 block  5added to the chain.
+✅ Node 23 block  5added to the chain.
+✅ Node 24 block  5added to the chain.
+⏳ node id : 17 ---- round : 5 consensus duration : 0.6
+📍 node id : 17 ----  in phase:  newRound ---- round : 6
+💍 node id : 17 ---- Selecting proposers: 3
+⏳ node id : 16 ---- round : 5 consensus duration : 0.6
+📍 node id : 16 ----  in phase:  newRound ---- round : 6
+💍 node id : 16 ---- Selecting proposers: 3
+⏳ node id : 6 ---- round : 5 consensus duration : 0.6
+📍 node id : 6 ----  in phase:  newRound ---- round : 6
+💍 node id : 6 ---- Selecting proposers: 3
+⏳ node id : 15 ---- round : 5 consensus duration : 0.6
+📍 node id : 15 ----  in phase:  newRound ---- round : 6
+💍 node id : 15 ---- Selecting proposers: 3
+⏳ node id : 3 ---- round : 5 consensus duration : 0.6
+📍 node id : 3 ----  in phase:  newRound ---- round : 6
+💍 node id : 3 ---- Selecting proposers: 3
+⏳ node id : 1 ---- round : 5 consensus duration : 0.6
+📍 node id : 1 ----  in phase:  newRound ---- round : 6
+💍 node id : 1 ---- Selecting proposers: 3
+⏳ node id : 0 ---- round : 5 consensus duration : 0.6
+📍 node id : 0 ----  in phase:  newRound ---- round : 6
+💍 node id : 0 ---- Selecting proposers: 3
+⏳ node id : 2 ---- round : 5 consensus duration : 0.6
+📍 node id : 2 ----  in phase:  newRound ---- round : 6
+💍 node id : 2 ---- Selecting proposers: 3
+⏳ node id : 4 ---- round : 5 consensus duration : 0.6
+📍 node id : 4 ----  in phase:  newRound ---- round : 6
+💍 node id : 4 ---- Selecting proposers: 3
+⏳ node id : 5 ---- round : 5 consensus duration : 0.6
+📍 node id : 5 ----  in phase:  newRound ---- round : 6
+💍 node id : 5 ---- Selecting proposers: 3
+⏳ node id : 7 ---- round : 5 consensus duration : 0.6
+📍 node id : 7 ----  in phase:  newRound ---- round : 6
+💍 node id : 7 ---- Selecting proposers: 3
+⏳ node id : 8 ---- round : 5 consensus duration : 0.6
+📍 node id : 8 ----  in phase:  newRound ---- round : 6
+💍 node id : 8 ---- Selecting proposers: 3
+⏳ node id : 9 ---- round : 5 consensus duration : 0.6
+📍 node id : 9 ----  in phase:  newRound ---- round : 6
+💍 node id : 9 ---- Selecting proposers: 3
+⏳ node id : 10 ---- round : 5 consensus duration : 0.6
+📍 node id : 10 ----  in phase:  newRound ---- round : 6
+💍 node id : 10 ---- Selecting proposers: 3
+⏳ node id : 11 ---- round : 5 consensus duration : 0.6
+📍 node id : 11 ----  in phase:  newRound ---- round : 6
+💍 node id : 11 ---- Selecting proposers: 3
+⏳ node id : 12 ---- round : 5 consensus duration : 0.6
+📍 node id : 12 ----  in phase:  newRound ---- round : 6
+💍 node id : 12 ---- Selecting proposers: 3
+⏳ node id : 13 ---- round : 5 consensus duration : 0.6
+📍 node id : 13 ----  in phase:  newRound ---- round : 6
+💍 node id : 13 ---- Selecting proposers: 3
+⏳ node id : 14 ---- round : 5 consensus duration : 0.6
+📍 node id : 14 ----  in phase:  newRound ---- round : 6
+💍 node id : 14 ---- Selecting proposers: 3
+⏳ node id : 18 ---- round : 5 consensus duration : 0.6
+📍 node id : 18 ----  in phase:  newRound ---- round : 6
+💍 node id : 18 ---- Selecting proposers: 3
+⏳ node id : 19 ---- round : 5 consensus duration : 0.6
+📍 node id : 19 ----  in phase:  newRound ---- round : 6
+💍 node id : 19 ---- Selecting proposers: 3
+⏳ node id : 20 ---- round : 5 consensus duration : 0.6
+📍 node id : 20 ----  in phase:  newRound ---- round : 6
+💍 node id : 20 ---- Selecting proposers: 3
+⏳ node id : 21 ---- round : 5 consensus duration : 0.6
+📍 node id : 21 ----  in phase:  newRound ---- round : 6
+💍 node id : 21 ---- Selecting proposers: 3
+⏳ node id : 22 ---- round : 5 consensus duration : 0.6
+📍 node id : 22 ----  in phase:  newRound ---- round : 6
+💍 node id : 22 ---- Selecting proposers: 3
+⏳ node id : 23 ---- round : 5 consensus duration : 0.6
+📍 node id : 23 ----  in phase:  newRound ---- round : 6
+💍 node id : 23 ---- Selecting proposers: 3
+⏳ node id : 24 ---- round : 5 consensus duration : 0.6
+📍 node id : 24 ----  in phase:  newRound ---- round : 6
+💍 node id : 24 ---- Selecting proposers: 3
+📍 node id : 3 ----  in phase:  propose ---- round : 6
+📥 node id : 0 ----  Receive Proposal from Node: 3
+📥 node id : 1 ----  Receive Proposal from Node: 3
+📥 node id : 2 ----  Receive Proposal from Node: 3
+📥 node id : 4 ----  Receive Proposal from Node: 3
+📥 node id : 5 ----  Receive Proposal from Node: 3
+📥 node id : 10 ----  Receive Proposal from Node: 3
+📥 node id : 6 ----  Receive Proposal from Node: 3
+📥 node id : 7 ----  Receive Proposal from Node: 3
+📥 node id : 15 ----  Receive Proposal from Node: 3
+📥 node id : 8 ----  Receive Proposal from Node: 3
+📥 node id : 9 ----  Receive Proposal from Node: 3
+📥 node id : 11 ----  Receive Proposal from Node: 3
+📥 node id : 12 ----  Receive Proposal from Node: 3
+📥 node id : 20 ----  Receive Proposal from Node: 3
+📥 node id : 13 ----  Receive Proposal from Node: 3
+📥 node id : 14 ----  Receive Proposal from Node: 3
+📥 node id : 16 ----  Receive Proposal from Node: 3
+📥 node id : 17 ----  Receive Proposal from Node: 3
+📥 node id : 18 ----  Receive Proposal from Node: 3
+📥 node id : 19 ----  Receive Proposal from Node: 3
+📥 node id : 21 ----  Receive Proposal from Node: 3
+📥 node id : 22 ----  Receive Proposal from Node: 3
+📥 node id : 23 ----  Receive Proposal from Node: 3
+📥 node id : 24 ----  Receive Proposal from Node: 3
+📍 node id : 17 ----  in phase:  preVote ---- round : 6
+📤 Node 17 Send PreVote message to Validator sent.
+📍 node id : 16 ----  in phase:  preVote ---- round : 6
+📤 Node 16 Send PreVote message to Validator sent.
+📍 node id : 6 ----  in phase:  preVote ---- round : 6
+📤 Node 6 Send PreVote message to Validator sent.
+📍 node id : 15 ----  in phase:  preVote ---- round : 6
+📤 Node 15 Send PreVote message to Validator sent.
+📍 node id : 1 ----  in phase:  preVote ---- round : 6
+📤 Node 1 Send PreVote message to Validator sent.
+📍 node id : 0 ----  in phase:  preVote ---- round : 6
+📤 Node 0 Send PreVote message to Validator sent.
+📍 node id : 2 ----  in phase:  preVote ---- round : 6
+📤 Node 2 Send PreVote message to Validator sent.
+📍 node id : 4 ----  in phase:  preVote ---- round : 6
+📤 Node 4 Send PreVote message to Validator sent.
+📍 node id : 5 ----  in phase:  preVote ---- round : 6
+📤 Node 5 Send PreVote message to Validator sent.
+📍 node id : 7 ----  in phase:  preVote ---- round : 6
+📤 Node 7 Send PreVote message to Validator sent.
+📍 node id : 8 ----  in phase:  preVote ---- round : 6
+📤 Node 8 Send PreVote message to Validator sent.
+📍 node id : 9 ----  in phase:  preVote ---- round : 6
+📤 Node 9 Send PreVote message to Validator sent.
+📍 node id : 10 ----  in phase:  preVote ---- round : 6
+📤 Node 10 Send PreVote message to Validator sent.
+📍 node id : 11 ----  in phase:  preVote ---- round : 6
+📤 Node 11 Send PreVote message to Validator sent.
+📍 node id : 12 ----  in phase:  preVote ---- round : 6
+📤 Node 12 Send PreVote message to Validator sent.
+📍 node id : 13 ----  in phase:  preVote ---- round : 6
+📤 Node 13 Send PreVote message to Validator sent.
+📍 node id : 14 ----  in phase:  preVote ---- round : 6
+📤 Node 14 Send PreVote message to Validator sent.
+📍 node id : 18 ----  in phase:  preVote ---- round : 6
+📤 Node 18 Send PreVote message to Validator sent.
+📍 node id : 19 ----  in phase:  preVote ---- round : 6
+📤 Node 19 Send PreVote message to Validator sent.
+📍 node id : 20 ----  in phase:  preVote ---- round : 6
+📤 Node 20 Send PreVote message to Validator sent.
+📍 node id : 21 ----  in phase:  preVote ---- round : 6
+📤 Node 21 Send PreVote message to Validator sent.
+📍 node id : 22 ----  in phase:  preVote ---- round : 6
+📤 Node 22 Send PreVote message to Validator sent.
+📍 node id : 23 ----  in phase:  preVote ---- round : 6
+📤 Node 23 Send PreVote message to Validator sent.
+📍 node id : 24 ----  in phase:  preVote ---- round : 6
+📤 Node 24 Send PreVote message to Validator sent.
+📍node id : 17 ----  in phase :  preCommit ---- round : 6
+🔍 Node 17 Check the number of PreVotes: 23 from 24
+📤 Node 17 Sent the PreCommit message to all nodes in the network.
+📍node id : 16 ----  in phase :  preCommit ---- round : 6
+🔍 Node 16 Check the number of PreVotes: 23 from 24
+📤 Node 16 Sent the PreCommit message to all nodes in the network.
+📍node id : 6 ----  in phase :  preCommit ---- round : 6
+🔍 Node 6 Check the number of PreVotes: 23 from 24
+📤 Node 6 Sent the PreCommit message to all nodes in the network.
+📍node id : 15 ----  in phase :  preCommit ---- round : 6
+🔍 Node 15 Check the number of PreVotes: 23 from 24
+📤 Node 15 Sent the PreCommit message to all nodes in the network.
+📍node id : 1 ----  in phase :  preCommit ---- round : 6
+🔍 Node 1 Check the number of PreVotes: 23 from 24
+📤 Node 1 Sent the PreCommit message to all nodes in the network.
+📍node id : 0 ----  in phase :  preCommit ---- round : 6
+🔍 Node 0 Check the number of PreVotes: 23 from 24
+📤 Node 0 Sent the PreCommit message to all nodes in the network.
+📍node id : 2 ----  in phase :  preCommit ---- round : 6
+🔍 Node 2 Check the number of PreVotes: 23 from 24
+📤 Node 2 Sent the PreCommit message to all nodes in the network.
+📍node id : 4 ----  in phase :  preCommit ---- round : 6
+🔍 Node 4 Check the number of PreVotes: 23 from 24
+📤 Node 4 Sent the PreCommit message to all nodes in the network.
+📍node id : 5 ----  in phase :  preCommit ---- round : 6
+🔍 Node 5 Check the number of PreVotes: 23 from 24
+📤 Node 5 Sent the PreCommit message to all nodes in the network.
+📍node id : 7 ----  in phase :  preCommit ---- round : 6
+🔍 Node 7 Check the number of PreVotes: 23 from 24
+📤 Node 7 Sent the PreCommit message to all nodes in the network.
+📍node id : 8 ----  in phase :  preCommit ---- round : 6
+🔍 Node 8 Check the number of PreVotes: 23 from 24
+📤 Node 8 Sent the PreCommit message to all nodes in the network.
+📍node id : 9 ----  in phase :  preCommit ---- round : 6
+🔍 Node 9 Check the number of PreVotes: 23 from 24
+📤 Node 9 Sent the PreCommit message to all nodes in the network.
+📍node id : 10 ----  in phase :  preCommit ---- round : 6
+🔍 Node 10 Check the number of PreVotes: 23 from 24
+📤 Node 10 Sent the PreCommit message to all nodes in the network.
+📍node id : 11 ----  in phase :  preCommit ---- round : 6
+🔍 Node 11 Check the number of PreVotes: 23 from 24
+📤 Node 11 Sent the PreCommit message to all nodes in the network.
+📍node id : 12 ----  in phase :  preCommit ---- round : 6
+🔍 Node 12 Check the number of PreVotes: 23 from 24
+📤 Node 12 Sent the PreCommit message to all nodes in the network.
+📍node id : 13 ----  in phase :  preCommit ---- round : 6
+🔍 Node 13 Check the number of PreVotes: 23 from 24
+📤 Node 13 Sent the PreCommit message to all nodes in the network.
+📍node id : 14 ----  in phase :  preCommit ---- round : 6
+🔍 Node 14 Check the number of PreVotes: 23 from 24
+📤 Node 14 Sent the PreCommit message to all nodes in the network.
+📍node id : 18 ----  in phase :  preCommit ---- round : 6
+🔍 Node 18 Check the number of PreVotes: 23 from 24
+📤 Node 18 Sent the PreCommit message to all nodes in the network.
+📍node id : 19 ----  in phase :  preCommit ---- round : 6
+🔍 Node 19 Check the number of PreVotes: 23 from 24
+📤 Node 19 Sent the PreCommit message to all nodes in the network.
+📍node id : 20 ----  in phase :  preCommit ---- round : 6
+🔍 Node 20 Check the number of PreVotes: 23 from 24
+📤 Node 20 Sent the PreCommit message to all nodes in the network.
+📍node id : 21 ----  in phase :  preCommit ---- round : 6
+🔍 Node 21 Check the number of PreVotes: 23 from 24
+📤 Node 21 Sent the PreCommit message to all nodes in the network.
+📍node id : 22 ----  in phase :  preCommit ---- round : 6
+🔍 Node 22 Check the number of PreVotes: 23 from 24
+📤 Node 22 Sent the PreCommit message to all nodes in the network.
+📍node id : 23 ----  in phase :  preCommit ---- round : 6
+🔍 Node 23 Check the number of PreVotes: 23 from 24
+📤 Node 23 Sent the PreCommit message to all nodes in the network.
+📍node id : 24 ----  in phase :  preCommit ---- round : 6
+🔍 Node 24 Check the number of PreVotes: 23 from 24
+📤 Node 24 Sent the PreCommit message to all nodes in the network.
+📍 node id : 3 ----  in phase:  commit ---- round : 6
+🔍 Node 3 Check the number of PreCommits: 24 from 24
+📤 Node 3 Sent theCommit message to all nodes in the network.
+📍 node id : 17 ----  in phase:  commit ---- round : 6
+🔍 Node 17 Check the number of PreCommits: 23 from 24
+📤 Node 17 Sent theCommit message to all nodes in the network.
+📍 node id : 16 ----  in phase:  commit ---- round : 6
+🔍 Node 16 Check the number of PreCommits: 23 from 24
+📤 Node 16 Sent theCommit message to all nodes in the network.
+📍 node id : 6 ----  in phase:  commit ---- round : 6
+🔍 Node 6 Check the number of PreCommits: 23 from 24
+📤 Node 6 Sent theCommit message to all nodes in the network.
+📍 node id : 15 ----  in phase:  commit ---- round : 6
+🔍 Node 15 Check the number of PreCommits: 23 from 24
+📤 Node 15 Sent theCommit message to all nodes in the network.
+📍 node id : 1 ----  in phase:  commit ---- round : 6
+🔍 Node 1 Check the number of PreCommits: 23 from 24
+📤 Node 1 Sent theCommit message to all nodes in the network.
+📍 node id : 0 ----  in phase:  commit ---- round : 6
+🔍 Node 0 Check the number of PreCommits: 23 from 24
+📤 Node 0 Sent theCommit message to all nodes in the network.
+📍 node id : 2 ----  in phase:  commit ---- round : 6
+🔍 Node 2 Check the number of PreCommits: 23 from 24
+📤 Node 2 Sent theCommit message to all nodes in the network.
+📍 node id : 4 ----  in phase:  commit ---- round : 6
+🔍 Node 4 Check the number of PreCommits: 23 from 24
+📤 Node 4 Sent theCommit message to all nodes in the network.
+📍 node id : 5 ----  in phase:  commit ---- round : 6
+🔍 Node 5 Check the number of PreCommits: 23 from 24
+📤 Node 5 Sent theCommit message to all nodes in the network.
+📍 node id : 7 ----  in phase:  commit ---- round : 6
+🔍 Node 7 Check the number of PreCommits: 23 from 24
+📤 Node 7 Sent theCommit message to all nodes in the network.
+📍 node id : 8 ----  in phase:  commit ---- round : 6
+🔍 Node 8 Check the number of PreCommits: 23 from 24
+📤 Node 8 Sent theCommit message to all nodes in the network.
+📍 node id : 9 ----  in phase:  commit ---- round : 6
+🔍 Node 9 Check the number of PreCommits: 23 from 24
+📤 Node 9 Sent theCommit message to all nodes in the network.
+📍 node id : 10 ----  in phase:  commit ---- round : 6
+🔍 Node 10 Check the number of PreCommits: 23 from 24
+📤 Node 10 Sent theCommit message to all nodes in the network.
+📍 node id : 11 ----  in phase:  commit ---- round : 6
+🔍 Node 11 Check the number of PreCommits: 23 from 24
+📤 Node 11 Sent theCommit message to all nodes in the network.
+📍 node id : 12 ----  in phase:  commit ---- round : 6
+🔍 Node 12 Check the number of PreCommits: 23 from 24
+📤 Node 12 Sent theCommit message to all nodes in the network.
+📍 node id : 13 ----  in phase:  commit ---- round : 6
+🔍 Node 13 Check the number of PreCommits: 23 from 24
+📤 Node 13 Sent theCommit message to all nodes in the network.
+📍 node id : 14 ----  in phase:  commit ---- round : 6
+🔍 Node 14 Check the number of PreCommits: 23 from 24
+📤 Node 14 Sent theCommit message to all nodes in the network.
+📍 node id : 18 ----  in phase:  commit ---- round : 6
+🔍 Node 18 Check the number of PreCommits: 23 from 24
+📤 Node 18 Sent theCommit message to all nodes in the network.
+📍 node id : 19 ----  in phase:  commit ---- round : 6
+🔍 Node 19 Check the number of PreCommits: 23 from 24
+📤 Node 19 Sent theCommit message to all nodes in the network.
+📍 node id : 20 ----  in phase:  commit ---- round : 6
+🔍 Node 20 Check the number of PreCommits: 23 from 24
+📤 Node 20 Sent theCommit message to all nodes in the network.
+📍 node id : 21 ----  in phase:  commit ---- round : 6
+🔍 Node 21 Check the number of PreCommits: 23 from 24
+📤 Node 21 Sent theCommit message to all nodes in the network.
+📍 node id : 22 ----  in phase:  commit ---- round : 6
+🔍 Node 22 Check the number of PreCommits: 23 from 24
+📤 Node 22 Sent theCommit message to all nodes in the network.
+📍 node id : 23 ----  in phase:  commit ---- round : 6
+🔍 Node 23 Check the number of PreCommits: 23 from 24
+📤 Node 23 Sent theCommit message to all nodes in the network.
+📍 node id : 24 ----  in phase:  commit ---- round : 6
+🔍 Node 24 Check the number of PreCommits: 23 from 24
+📤 Node 24 Sent theCommit message to all nodes in the network.
+✅ Node 3 block  6added to the chain.
+✅ Node 17 block  6added to the chain.
+✅ Node 16 block  6added to the chain.
+✅ Node 6 block  6added to the chain.
+✅ Node 15 block  6added to the chain.
+✅ Node 1 block  6added to the chain.
+✅ Node 0 block  6added to the chain.
+✅ Node 2 block  6added to the chain.
+✅ Node 4 block  6added to the chain.
+✅ Node 5 block  6added to the chain.
+✅ Node 7 block  6added to the chain.
+✅ Node 8 block  6added to the chain.
+✅ Node 9 block  6added to the chain.
+✅ Node 10 block  6added to the chain.
+✅ Node 11 block  6added to the chain.
+✅ Node 12 block  6added to the chain.
+✅ Node 13 block  6added to the chain.
+✅ Node 14 block  6added to the chain.
+✅ Node 18 block  6added to the chain.
+✅ Node 19 block  6added to the chain.
+✅ Node 20 block  6added to the chain.
+✅ Node 21 block  6added to the chain.
+✅ Node 22 block  6added to the chain.
+✅ Node 23 block  6added to the chain.
+✅ Node 24 block  6added to the chain.
+⏳ node id : 3 ---- round : 6 consensus duration : 0.6
+📍 node id : 3 ----  in phase:  newRound ---- round : 7
+💍 node id : 3 ---- Selecting proposers: 7
+⏳ node id : 17 ---- round : 6 consensus duration : 0.6
+📍 node id : 17 ----  in phase:  newRound ---- round : 7
+💍 node id : 17 ---- Selecting proposers: 7
+⏳ node id : 16 ---- round : 6 consensus duration : 0.6
+📍 node id : 16 ----  in phase:  newRound ---- round : 7
+💍 node id : 16 ---- Selecting proposers: 7
+⏳ node id : 6 ---- round : 6 consensus duration : 0.6
+📍 node id : 6 ----  in phase:  newRound ---- round : 7
+💍 node id : 6 ---- Selecting proposers: 7
+⏳ node id : 15 ---- round : 6 consensus duration : 0.6
+📍 node id : 15 ----  in phase:  newRound ---- round : 7
+💍 node id : 15 ---- Selecting proposers: 7
+⏳ node id : 1 ---- round : 6 consensus duration : 0.6
+📍 node id : 1 ----  in phase:  newRound ---- round : 7
+💍 node id : 1 ---- Selecting proposers: 7
+⏳ node id : 0 ---- round : 6 consensus duration : 0.6
+📍 node id : 0 ----  in phase:  newRound ---- round : 7
+💍 node id : 0 ---- Selecting proposers: 7
+⏳ node id : 2 ---- round : 6 consensus duration : 0.6
+📍 node id : 2 ----  in phase:  newRound ---- round : 7
+💍 node id : 2 ---- Selecting proposers: 7
+⏳ node id : 4 ---- round : 6 consensus duration : 0.6
+📍 node id : 4 ----  in phase:  newRound ---- round : 7
+💍 node id : 4 ---- Selecting proposers: 7
+⏳ node id : 5 ---- round : 6 consensus duration : 0.6
+📍 node id : 5 ----  in phase:  newRound ---- round : 7
+💍 node id : 5 ---- Selecting proposers: 7
+⏳ node id : 7 ---- round : 6 consensus duration : 0.6
+📍 node id : 7 ----  in phase:  newRound ---- round : 7
+💍 node id : 7 ---- Selecting proposers: 7
+⏳ node id : 8 ---- round : 6 consensus duration : 0.6
+📍 node id : 8 ----  in phase:  newRound ---- round : 7
+💍 node id : 8 ---- Selecting proposers: 7
+⏳ node id : 9 ---- round : 6 consensus duration : 0.6
+📍 node id : 9 ----  in phase:  newRound ---- round : 7
+💍 node id : 9 ---- Selecting proposers: 7
+⏳ node id : 10 ---- round : 6 consensus duration : 0.6
+📍 node id : 10 ----  in phase:  newRound ---- round : 7
+💍 node id : 10 ---- Selecting proposers: 7
+⏳ node id : 11 ---- round : 6 consensus duration : 0.6
+📍 node id : 11 ----  in phase:  newRound ---- round : 7
+💍 node id : 11 ---- Selecting proposers: 7
+⏳ node id : 12 ---- round : 6 consensus duration : 0.6
+📍 node id : 12 ----  in phase:  newRound ---- round : 7
+💍 node id : 12 ---- Selecting proposers: 7
+⏳ node id : 13 ---- round : 6 consensus duration : 0.6
+📍 node id : 13 ----  in phase:  newRound ---- round : 7
+💍 node id : 13 ---- Selecting proposers: 7
+⏳ node id : 14 ---- round : 6 consensus duration : 0.6
+📍 node id : 14 ----  in phase:  newRound ---- round : 7
+💍 node id : 14 ---- Selecting proposers: 7
+⏳ node id : 18 ---- round : 6 consensus duration : 0.6
+📍 node id : 18 ----  in phase:  newRound ---- round : 7
+💍 node id : 18 ---- Selecting proposers: 7
+⏳ node id : 19 ---- round : 6 consensus duration : 0.6
+📍 node id : 19 ----  in phase:  newRound ---- round : 7
+💍 node id : 19 ---- Selecting proposers: 7
+⏳ node id : 20 ---- round : 6 consensus duration : 0.6
+📍 node id : 20 ----  in phase:  newRound ---- round : 7
+💍 node id : 20 ---- Selecting proposers: 7
+⏳ node id : 21 ---- round : 6 consensus duration : 0.6
+📍 node id : 21 ----  in phase:  newRound ---- round : 7
+💍 node id : 21 ---- Selecting proposers: 7
+⏳ node id : 22 ---- round : 6 consensus duration : 0.6
+📍 node id : 22 ----  in phase:  newRound ---- round : 7
+💍 node id : 22 ---- Selecting proposers: 7
+⏳ node id : 23 ---- round : 6 consensus duration : 0.6
+📍 node id : 23 ----  in phase:  newRound ---- round : 7
+💍 node id : 23 ---- Selecting proposers: 7
+⏳ node id : 24 ---- round : 6 consensus duration : 0.6
+📍 node id : 24 ----  in phase:  newRound ---- round : 7
+💍 node id : 24 ---- Selecting proposers: 7
+📍 node id : 7 ----  in phase:  propose ---- round : 7
+📥 node id : 5 ----  Receive Proposal from Node: 7
+📥 node id : 6 ----  Receive Proposal from Node: 7
+📥 node id : 8 ----  Receive Proposal from Node: 7
+📥 node id : 9 ----  Receive Proposal from Node: 7
+📥 node id : 0 ----  Receive Proposal from Node: 7
+📥 node id : 1 ----  Receive Proposal from Node: 7
+📥 node id : 10 ----  Receive Proposal from Node: 7
+📥 node id : 2 ----  Receive Proposal from Node: 7
+📥 node id : 3 ----  Receive Proposal from Node: 7
+📥 node id : 4 ----  Receive Proposal from Node: 7
+📥 node id : 15 ----  Receive Proposal from Node: 7
+📥 node id : 11 ----  Receive Proposal from Node: 7
+📥 node id : 12 ----  Receive Proposal from Node: 7
+📥 node id : 20 ----  Receive Proposal from Node: 7
+📥 node id : 13 ----  Receive Proposal from Node: 7
+📥 node id : 14 ----  Receive Proposal from Node: 7
+📥 node id : 16 ----  Receive Proposal from Node: 7
+📥 node id : 17 ----  Receive Proposal from Node: 7
+📥 node id : 18 ----  Receive Proposal from Node: 7
+📥 node id : 19 ----  Receive Proposal from Node: 7
+📥 node id : 21 ----  Receive Proposal from Node: 7
+📥 node id : 22 ----  Receive Proposal from Node: 7
+📥 node id : 23 ----  Receive Proposal from Node: 7
+📥 node id : 24 ----  Receive Proposal from Node: 7
+📍 node id : 3 ----  in phase:  preVote ---- round : 7
+📤 Node 3 Send PreVote message to Validator sent.
+📍 node id : 17 ----  in phase:  preVote ---- round : 7
+📤 Node 17 Send PreVote message to Validator sent.
+📍 node id : 16 ----  in phase:  preVote ---- round : 7
+📤 Node 16 Send PreVote message to Validator sent.
+📍 node id : 6 ----  in phase:  preVote ---- round : 7
+📤 Node 6 Send PreVote message to Validator sent.
+📍 node id : 15 ----  in phase:  preVote ---- round : 7
+📤 Node 15 Send PreVote message to Validator sent.
+📍 node id : 1 ----  in phase:  preVote ---- round : 7
+📤 Node 1 Send PreVote message to Validator sent.
+📍 node id : 0 ----  in phase:  preVote ---- round : 7
+📤 Node 0 Send PreVote message to Validator sent.
+📍 node id : 2 ----  in phase:  preVote ---- round : 7
+📤 Node 2 Send PreVote message to Validator sent.
+📍 node id : 4 ----  in phase:  preVote ---- round : 7
+📤 Node 4 Send PreVote message to Validator sent.
+📍 node id : 5 ----  in phase:  preVote ---- round : 7
+📤 Node 5 Send PreVote message to Validator sent.
+📍 node id : 8 ----  in phase:  preVote ---- round : 7
+📤 Node 8 Send PreVote message to Validator sent.
+📍 node id : 9 ----  in phase:  preVote ---- round : 7
+📤 Node 9 Send PreVote message to Validator sent.
+📍 node id : 10 ----  in phase:  preVote ---- round : 7
+📤 Node 10 Send PreVote message to Validator sent.
+📍 node id : 11 ----  in phase:  preVote ---- round : 7
+📤 Node 11 Send PreVote message to Validator sent.
+📍 node id : 12 ----  in phase:  preVote ---- round : 7
+📤 Node 12 Send PreVote message to Validator sent.
+📍 node id : 13 ----  in phase:  preVote ---- round : 7
+📤 Node 13 Send PreVote message to Validator sent.
+📍 node id : 14 ----  in phase:  preVote ---- round : 7
+📤 Node 14 Send PreVote message to Validator sent.
+📍 node id : 18 ----  in phase:  preVote ---- round : 7
+📤 Node 18 Send PreVote message to Validator sent.
+📍 node id : 19 ----  in phase:  preVote ---- round : 7
+📤 Node 19 Send PreVote message to Validator sent.
+📍 node id : 20 ----  in phase:  preVote ---- round : 7
+📤 Node 20 Send PreVote message to Validator sent.
+📍 node id : 21 ----  in phase:  preVote ---- round : 7
+📤 Node 21 Send PreVote message to Validator sent.
+📍 node id : 22 ----  in phase:  preVote ---- round : 7
+📤 Node 22 Send PreVote message to Validator sent.
+📍 node id : 23 ----  in phase:  preVote ---- round : 7
+📤 Node 23 Send PreVote message to Validator sent.
+📍 node id : 24 ----  in phase:  preVote ---- round : 7
+📤 Node 24 Send PreVote message to Validator sent.
+📍node id : 3 ----  in phase :  preCommit ---- round : 7
+🔍 Node 3 Check the number of PreVotes: 23 from 24
+📤 Node 3 Sent the PreCommit message to all nodes in the network.
+📍node id : 17 ----  in phase :  preCommit ---- round : 7
+🔍 Node 17 Check the number of PreVotes: 23 from 24
+📤 Node 17 Sent the PreCommit message to all nodes in the network.
+📍node id : 16 ----  in phase :  preCommit ---- round : 7
+🔍 Node 16 Check the number of PreVotes: 23 from 24
+📤 Node 16 Sent the PreCommit message to all nodes in the network.
+📍node id : 6 ----  in phase :  preCommit ---- round : 7
+🔍 Node 6 Check the number of PreVotes: 23 from 24
+📤 Node 6 Sent the PreCommit message to all nodes in the network.
+📍node id : 15 ----  in phase :  preCommit ---- round : 7
+🔍 Node 15 Check the number of PreVotes: 23 from 24
+📤 Node 15 Sent the PreCommit message to all nodes in the network.
+📍node id : 1 ----  in phase :  preCommit ---- round : 7
+🔍 Node 1 Check the number of PreVotes: 23 from 24
+📤 Node 1 Sent the PreCommit message to all nodes in the network.
+📍node id : 0 ----  in phase :  preCommit ---- round : 7
+🔍 Node 0 Check the number of PreVotes: 23 from 24
+📤 Node 0 Sent the PreCommit message to all nodes in the network.
+📍node id : 2 ----  in phase :  preCommit ---- round : 7
+🔍 Node 2 Check the number of PreVotes: 23 from 24
+📤 Node 2 Sent the PreCommit message to all nodes in the network.
+📍node id : 4 ----  in phase :  preCommit ---- round : 7
+🔍 Node 4 Check the number of PreVotes: 23 from 24
+📤 Node 4 Sent the PreCommit message to all nodes in the network.
+📍node id : 5 ----  in phase :  preCommit ---- round : 7
+🔍 Node 5 Check the number of PreVotes: 23 from 24
+📤 Node 5 Sent the PreCommit message to all nodes in the network.
+📍node id : 8 ----  in phase :  preCommit ---- round : 7
+🔍 Node 8 Check the number of PreVotes: 23 from 24
+📤 Node 8 Sent the PreCommit message to all nodes in the network.
+📍node id : 9 ----  in phase :  preCommit ---- round : 7
+🔍 Node 9 Check the number of PreVotes: 23 from 24
+📤 Node 9 Sent the PreCommit message to all nodes in the network.
+📍node id : 10 ----  in phase :  preCommit ---- round : 7
+🔍 Node 10 Check the number of PreVotes: 23 from 24
+📤 Node 10 Sent the PreCommit message to all nodes in the network.
+📍node id : 11 ----  in phase :  preCommit ---- round : 7
+🔍 Node 11 Check the number of PreVotes: 23 from 24
+📤 Node 11 Sent the PreCommit message to all nodes in the network.
+📍node id : 12 ----  in phase :  preCommit ---- round : 7
+🔍 Node 12 Check the number of PreVotes: 23 from 24
+📤 Node 12 Sent the PreCommit message to all nodes in the network.
+📍node id : 13 ----  in phase :  preCommit ---- round : 7
+🔍 Node 13 Check the number of PreVotes: 23 from 24
+📤 Node 13 Sent the PreCommit message to all nodes in the network.
+📍node id : 14 ----  in phase :  preCommit ---- round : 7
+🔍 Node 14 Check the number of PreVotes: 23 from 24
+📤 Node 14 Sent the PreCommit message to all nodes in the network.
+📍node id : 18 ----  in phase :  preCommit ---- round : 7
+🔍 Node 18 Check the number of PreVotes: 23 from 24
+📤 Node 18 Sent the PreCommit message to all nodes in the network.
+📍node id : 19 ----  in phase :  preCommit ---- round : 7
+🔍 Node 19 Check the number of PreVotes: 23 from 24
+📤 Node 19 Sent the PreCommit message to all nodes in the network.
+📍node id : 20 ----  in phase :  preCommit ---- round : 7
+🔍 Node 20 Check the number of PreVotes: 23 from 24
+📤 Node 20 Sent the PreCommit message to all nodes in the network.
+📍node id : 21 ----  in phase :  preCommit ---- round : 7
+🔍 Node 21 Check the number of PreVotes: 23 from 24
+📤 Node 21 Sent the PreCommit message to all nodes in the network.
+📍node id : 22 ----  in phase :  preCommit ---- round : 7
+🔍 Node 22 Check the number of PreVotes: 23 from 24
+📤 Node 22 Sent the PreCommit message to all nodes in the network.
+📍node id : 23 ----  in phase :  preCommit ---- round : 7
+🔍 Node 23 Check the number of PreVotes: 23 from 24
+📤 Node 23 Sent the PreCommit message to all nodes in the network.
+📍node id : 24 ----  in phase :  preCommit ---- round : 7
+🔍 Node 24 Check the number of PreVotes: 23 from 24
+📤 Node 24 Sent the PreCommit message to all nodes in the network.
+📍 node id : 7 ----  in phase:  commit ---- round : 7
+🔍 Node 7 Check the number of PreCommits: 24 from 24
+📤 Node 7 Sent theCommit message to all nodes in the network.
+📍 node id : 3 ----  in phase:  commit ---- round : 7
+🔍 Node 3 Check the number of PreCommits: 23 from 24
+📤 Node 3 Sent theCommit message to all nodes in the network.
+📍 node id : 17 ----  in phase:  commit ---- round : 7
+🔍 Node 17 Check the number of PreCommits: 23 from 24
+📤 Node 17 Sent theCommit message to all nodes in the network.
+📍 node id : 16 ----  in phase:  commit ---- round : 7
+🔍 Node 16 Check the number of PreCommits: 23 from 24
+📤 Node 16 Sent theCommit message to all nodes in the network.
+📍 node id : 6 ----  in phase:  commit ---- round : 7
+🔍 Node 6 Check the number of PreCommits: 23 from 24
+📤 Node 6 Sent theCommit message to all nodes in the network.
+📍 node id : 15 ----  in phase:  commit ---- round : 7
+🔍 Node 15 Check the number of PreCommits: 23 from 24
+📤 Node 15 Sent theCommit message to all nodes in the network.
+📍 node id : 1 ----  in phase:  commit ---- round : 7
+🔍 Node 1 Check the number of PreCommits: 23 from 24
+📤 Node 1 Sent theCommit message to all nodes in the network.
+📍 node id : 0 ----  in phase:  commit ---- round : 7
+🔍 Node 0 Check the number of PreCommits: 23 from 24
+📤 Node 0 Sent theCommit message to all nodes in the network.
+📍 node id : 2 ----  in phase:  commit ---- round : 7
+🔍 Node 2 Check the number of PreCommits: 23 from 24
+📤 Node 2 Sent theCommit message to all nodes in the network.
+📍 node id : 4 ----  in phase:  commit ---- round : 7
+🔍 Node 4 Check the number of PreCommits: 23 from 24
+📤 Node 4 Sent theCommit message to all nodes in the network.
+📍 node id : 5 ----  in phase:  commit ---- round : 7
+🔍 Node 5 Check the number of PreCommits: 23 from 24
+📤 Node 5 Sent theCommit message to all nodes in the network.
+📍 node id : 8 ----  in phase:  commit ---- round : 7
+🔍 Node 8 Check the number of PreCommits: 23 from 24
+📤 Node 8 Sent theCommit message to all nodes in the network.
+📍 node id : 9 ----  in phase:  commit ---- round : 7
+🔍 Node 9 Check the number of PreCommits: 23 from 24
+📤 Node 9 Sent theCommit message to all nodes in the network.
+📍 node id : 10 ----  in phase:  commit ---- round : 7
+🔍 Node 10 Check the number of PreCommits: 23 from 24
+📤 Node 10 Sent theCommit message to all nodes in the network.
+📍 node id : 11 ----  in phase:  commit ---- round : 7
+🔍 Node 11 Check the number of PreCommits: 23 from 24
+📤 Node 11 Sent theCommit message to all nodes in the network.
+📍 node id : 12 ----  in phase:  commit ---- round : 7
+🔍 Node 12 Check the number of PreCommits: 23 from 24
+📤 Node 12 Sent theCommit message to all nodes in the network.
+📍 node id : 13 ----  in phase:  commit ---- round : 7
+🔍 Node 13 Check the number of PreCommits: 23 from 24
+📤 Node 13 Sent theCommit message to all nodes in the network.
+📍 node id : 14 ----  in phase:  commit ---- round : 7
+🔍 Node 14 Check the number of PreCommits: 23 from 24
+📤 Node 14 Sent theCommit message to all nodes in the network.
+📍 node id : 18 ----  in phase:  commit ---- round : 7
+🔍 Node 18 Check the number of PreCommits: 23 from 24
+📤 Node 18 Sent theCommit message to all nodes in the network.
+📍 node id : 19 ----  in phase:  commit ---- round : 7
+🔍 Node 19 Check the number of PreCommits: 23 from 24
+📤 Node 19 Sent theCommit message to all nodes in the network.
+📍 node id : 20 ----  in phase:  commit ---- round : 7
+🔍 Node 20 Check the number of PreCommits: 23 from 24
+📤 Node 20 Sent theCommit message to all nodes in the network.
+📍 node id : 21 ----  in phase:  commit ---- round : 7
+🔍 Node 21 Check the number of PreCommits: 23 from 24
+📤 Node 21 Sent theCommit message to all nodes in the network.
+📍 node id : 22 ----  in phase:  commit ---- round : 7
+🔍 Node 22 Check the number of PreCommits: 23 from 24
+📤 Node 22 Sent theCommit message to all nodes in the network.
+📍 node id : 23 ----  in phase:  commit ---- round : 7
+🔍 Node 23 Check the number of PreCommits: 23 from 24
+📤 Node 23 Sent theCommit message to all nodes in the network.
+📍 node id : 24 ----  in phase:  commit ---- round : 7
+🔍 Node 24 Check the number of PreCommits: 23 from 24
+📤 Node 24 Sent theCommit message to all nodes in the network.
+✅ Node 7 block  7added to the chain.
+✅ Node 3 block  7added to the chain.
+✅ Node 17 block  7added to the chain.
+✅ Node 16 block  7added to the chain.
+✅ Node 6 block  7added to the chain.
+✅ Node 15 block  7added to the chain.
+✅ Node 1 block  7added to the chain.
+✅ Node 0 block  7added to the chain.
+✅ Node 2 block  7added to the chain.
+✅ Node 4 block  7added to the chain.
+✅ Node 5 block  7added to the chain.
+✅ Node 8 block  7added to the chain.
+✅ Node 9 block  7added to the chain.
+✅ Node 10 block  7added to the chain.
+✅ Node 11 block  7added to the chain.
+✅ Node 12 block  7added to the chain.
+✅ Node 13 block  7added to the chain.
+✅ Node 14 block  7added to the chain.
+✅ Node 18 block  7added to the chain.
+✅ Node 19 block  7added to the chain.
+✅ Node 20 block  7added to the chain.
+✅ Node 21 block  7added to the chain.
+✅ Node 22 block  7added to the chain.
+✅ Node 23 block  7added to the chain.
+✅ Node 24 block  7added to the chain.
+⏳ node id : 7 ---- round : 7 consensus duration : 0.6
+⛔ Node 7The consensus process is over.
+⏳ node id : 3 ---- round : 7 consensus duration : 0.6
+⛔ Node 3The consensus process is over.
+⏳ node id : 17 ---- round : 7 consensus duration : 0.6
+⛔ Node 17The consensus process is over.
+⏳ node id : 16 ---- round : 7 consensus duration : 0.6
+⛔ Node 16The consensus process is over.
+⏳ node id : 6 ---- round : 7 consensus duration : 0.6
+⛔ Node 6The consensus process is over.
+⏳ node id : 15 ---- round : 7 consensus duration : 0.6
+⛔ Node 15The consensus process is over.
+⏳ node id : 1 ---- round : 7 consensus duration : 0.6
+⛔ Node 1The consensus process is over.
+⏳ node id : 0 ---- round : 7 consensus duration : 0.6
+⛔ Node 0The consensus process is over.
+⏳ node id : 2 ---- round : 7 consensus duration : 0.6
+⛔ Node 2The consensus process is over.
+⏳ node id : 4 ---- round : 7 consensus duration : 0.6
+⛔ Node 4The consensus process is over.
+⏳ node id : 5 ---- round : 7 consensus duration : 0.6
+⛔ Node 5The consensus process is over.
+⏳ node id : 8 ---- round : 7 consensus duration : 0.6
+⛔ Node 8The consensus process is over.
+⏳ node id : 9 ---- round : 7 consensus duration : 0.6
+⛔ Node 9The consensus process is over.
+⏳ node id : 10 ---- round : 7 consensus duration : 0.6
+⛔ Node 10The consensus process is over.
+⏳ node id : 11 ---- round : 7 consensus duration : 0.6
+⛔ Node 11The consensus process is over.
+⏳ node id : 12 ---- round : 7 consensus duration : 0.6
+⛔ Node 12The consensus process is over.
+⏳ node id : 13 ---- round : 7 consensus duration : 0.6
+⛔ Node 13The consensus process is over.
+⏳ node id : 14 ---- round : 7 consensus duration : 0.6
+⛔ Node 14The consensus process is over.
+⏳ node id : 18 ---- round : 7 consensus duration : 0.6
+⛔ Node 18The consensus process is over.
+⏳ node id : 19 ---- round : 7 consensus duration : 0.6
+⛔ Node 19The consensus process is over.
+⏳ node id : 20 ---- round : 7 consensus duration : 0.6
+⛔ Node 20The consensus process is over.
+⏳ node id : 21 ---- round : 7 consensus duration : 0.6
+⛔ Node 21The consensus process is over.
+⏳ node id : 22 ---- round : 7 consensus duration : 0.6
+⛔ Node 22The consensus process is over.
+⏳ node id : 23 ---- round : 7 consensus duration : 0.6
+⛔ Node 23The consensus process is over.
+⏳ node id : 24 ---- round : 7 consensus duration : 0.6
+⛔ Node 24The consensus process is over.
+Simulation ended. Calculating metrics...
+======================== FINAL METRICS REPORT ============================
+User CPU time: 0.604366 sec
+System CPU time: 0.056933 sec
+Memory usage: 55520 KB
+Total Time: 5 sec
+Confirmed Transactions: 160
+Average Latency: 0.4 sec
+Throughput: 32 tx/sec
+Metrics successfully saved to metrics.csv

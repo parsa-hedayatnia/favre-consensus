@@ -1,0 +1,8 @@
+protocol                                       n=4 f=1 p=0 rounds 0..1  q=3 qf=4 qc=3 -> safe           states=65949    16.4s 
+protocol, three blocks                         n=4 f=1 p=0 rounds 0..1  q=3 qf=4 qc=3 -> safe           states=83447    50.2s 
+protocol, one spare validator                  n=5 f=1 p=0 rounds 0..1  q=4 qf=5 qc=4 -> safe           states=449861   176.2s 
+MUTANT fast quorum one vote too small          n=4 f=1 p=0 rounds 0..1  q=3 qf=3 qc=3 -> two decisions  states=309      0.0s 
+MUTANT selection looks at locks only           n=4 f=1 p=0 rounds 0..1  q=3 qf=4 qc=3 -> two decisions  states=61385    14.7s 
+MUTANT one validator too few, n=3f+2p          n=5 f=1 p=1 rounds 0..1  q=4 qf=4 qc=4 -> two decisions  states=91476    32.6s 
+MUTANT selection threshold one too large       n=6 f=1 p=1 rounds 0..1  q=4 qf=5 qc=5 -> two decisions  states=409223   162.6s 
+unexpected results: 0

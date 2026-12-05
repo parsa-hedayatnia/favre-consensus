@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "FAVRE: Proof-of-Stake Byzantine Agreement with a Private Leader Lottery and an Optimistic Fast Path"
+type: software
+authors:
+  - family-names: Hedayatnia
+    given-names: Parsa
+    orcid: "https://orcid.org/0009-0008-0379-8165"
+    affiliation: "Ferdowsi University of Mashhad"
+  - family-names: Tavakkoli
+    given-names: Tina
+    orcid: "https://orcid.org/0009-0001-8766-6897"
+    affiliation: "Ferdowsi University of Mashhad"
+  - family-names: Amini
+    given-names: Hadi
+    orcid: "https://orcid.org/0009-0006-6848-4904"
+    affiliation: "Ferdowsi University of Mashhad"
+  - family-names: Allahbakhsh
+    given-names: Mohammad
+    orcid: "https://orcid.org/0000-0002-2861-7745"
+    affiliation: "Ferdowsi University of Mashhad"
+  - family-names: Amintoosi
+    given-names: Haleh
+    orcid: "https://orcid.org/0000-0002-1447-8086"
+    affiliation: "Ferdowsi University of Mashhad"

@@ -1,0 +1,62 @@
+protocol                                       n=4  f=1 p=0 rounds 0..3  quorums 3/4/3  runs=500000  with a decision=318802  violations=0  90s
+protocol                                       n=6  f=1 p=1 rounds 0..3  quorums 4/5/5  runs=500000  with a decision=317010  violations=0  164s
+protocol                                       n=7  f=2 p=0 rounds 0..3  quorums 5/7/5  runs=500000  with a decision=259658  violations=0  169s
+protocol                                       n=8  f=1 p=2 rounds 0..3  quorums 5/6/7  runs=500000  with a decision=321328  violations=0  253s
+protocol                                       n=9  f=2 p=1 rounds 0..2  quorums 6/8/7  runs=500000  with a decision=272904  violations=0  221s
+protocol                                       n=13 f=2 p=3 rounds 0..2  quorums 8/10/11  runs=500000  with a decision=291679  violations=0  388s
+protocol                                       n=10 f=1 p=0 rounds 0..3  quorums 6/10/9  runs=500000  with a decision=219724  violations=0  357s
+protocol                                       n=25 f=2 p=8 rounds 0..2  quorums 14/17/23  runs=500000  with a decision=299290  violations=0  720s
+protocol                                       n=25 f=6 p=3 rounds 0..2  quorums 16/22/19  runs=500000  with a decision=237594  violations=0  613s
+protocol, three blocks                         n=4  f=1 p=0 rounds 0..3  quorums 3/4/3  runs=500000  with a decision=293685  violations=0  100s
+protocol, three blocks                         n=7  f=2 p=0 rounds 0..2  quorums 5/7/5  runs=500000  with a decision=235195  violations=0  160s
+protocol, two rounds                           n=8  f=1 p=2 rounds 0..1  quorums 5/6/7  runs=500000  with a decision=315346  violations=0  132s
+MUTANT fast quorum one vote too small          n=4  f=1 p=0 rounds 0..3  quorums 3/3/3  runs=26      with a decision=22      violations=1  0s
+MUTANT lock quorum one vote too small          n=4  f=1 p=0 rounds 0..3  quorums 2/4/3  runs=1       with a decision=1       violations=1  0s
+MUTANT selection threshold one too large       n=4  f=1 p=0 rounds 0..3  quorums 3/4/3  runs=2       with a decision=2       violations=1  0s
+MUTANT selection looks at locks only           n=4  f=1 p=0 rounds 0..3  quorums 3/4/3  runs=4       with a decision=3       violations=1  0s
+MUTANT one validator too few, n=3f+2p          n=3  f=1 p=0 rounds 0..3  quorums 3/3/2  runs=7       with a decision=4       violations=1  0s
+MUTANT selection ignores the round of a vote   n=4  f=1 p=0 rounds 0..3  quorums 3/4/3  runs=41      with a decision=24      violations=1  0s
+MUTANT fast quorum one vote too small          n=6  f=1 p=1 rounds 0..3  quorums 4/4/5  runs=2       with a decision=2       violations=1  0s
+MUTANT lock quorum one vote too small          n=6  f=1 p=1 rounds 0..3  quorums 3/5/5  runs=2       with a decision=1       violations=1  0s
+MUTANT selection threshold one too large       n=6  f=1 p=1 rounds 0..3  quorums 4/5/5  runs=12      with a decision=6       violations=1  0s
+MUTANT selection looks at locks only           n=6  f=1 p=1 rounds 0..3  quorums 4/5/5  runs=53      with a decision=38      violations=1  0s
+MUTANT one validator too few, n=3f+2p          n=5  f=1 p=1 rounds 0..3  quorums 4/4/4  runs=29      with a decision=20      violations=1  0s
+MUTANT selection ignores the round of a vote   n=6  f=1 p=1 rounds 0..3  quorums 4/5/5  runs=61      with a decision=38      violations=1  0s
+MUTANT fast quorum one vote too small          n=7  f=2 p=0 rounds 0..3  quorums 5/6/5  runs=25      with a decision=15      violations=1  0s
+MUTANT lock quorum one vote too small          n=7  f=2 p=0 rounds 0..3  quorums 4/7/5  runs=8       with a decision=6       violations=1  0s
+MUTANT selection threshold one too large       n=7  f=2 p=0 rounds 0..3  quorums 5/7/5  runs=36      with a decision=24      violations=1  0s
+MUTANT selection looks at locks only           n=7  f=2 p=0 rounds 0..3  quorums 5/7/5  runs=5       with a decision=5       violations=1  0s
+MUTANT one validator too few, n=3f+2p          n=6  f=2 p=0 rounds 0..3  quorums 5/6/4  runs=16      with a decision=7       violations=1  0s
+MUTANT selection ignores the round of a vote   n=7  f=2 p=0 rounds 0..3  quorums 5/7/5  runs=93      with a decision=44      violations=1  0s
+MUTANT fast quorum one vote too small          n=8  f=1 p=2 rounds 0..3  quorums 5/5/7  runs=41      with a decision=36      violations=1  0s
+MUTANT lock quorum one vote too small          n=8  f=1 p=2 rounds 0..3  quorums 4/6/7  runs=3       with a decision=2       violations=1  0s
+MUTANT selection threshold one too large       n=8  f=1 p=2 rounds 0..3  quorums 5/6/7  runs=18      with a decision=12      violations=1  0s
+MUTANT selection looks at locks only           n=8  f=1 p=2 rounds 0..3  quorums 5/6/7  runs=124     with a decision=77      violations=1  0s
+MUTANT one validator too few, n=3f+2p          n=7  f=1 p=2 rounds 0..3  quorums 5/5/6  runs=118     with a decision=86      violations=1  0s
+MUTANT selection ignores the round of a vote   n=8  f=1 p=2 rounds 0..3  quorums 5/6/7  runs=188     with a decision=123     violations=1  0s
+MUTANT fast quorum one vote too small          n=9  f=2 p=1 rounds 0..2  quorums 6/7/7  runs=63      with a decision=43      violations=1  0s
+MUTANT lock quorum one vote too small          n=9  f=2 p=1 rounds 0..2  quorums 5/8/7  runs=12      with a decision=6       violations=1  0s
+MUTANT selection threshold one too large       n=9  f=2 p=1 rounds 0..2  quorums 6/8/7  runs=5       with a decision=3       violations=1  0s
+MUTANT selection looks at locks only           n=9  f=2 p=1 rounds 0..2  quorums 6/8/7  runs=50      with a decision=26      violations=1  0s
+MUTANT one validator too few, n=3f+2p          n=8  f=2 p=1 rounds 0..2  quorums 6/7/6  runs=110     with a decision=60      violations=1  0s
+MUTANT selection ignores the round of a vote   n=9  f=2 p=1 rounds 0..2  quorums 6/8/7  runs=60      with a decision=27      violations=1  0s
+MUTANT fast quorum one vote too small          n=13 f=2 p=3 rounds 0..2  quorums 8/9/11  runs=48      with a decision=28      violations=1  0s
+MUTANT lock quorum one vote too small          n=13 f=2 p=3 rounds 0..2  quorums 7/10/11  runs=5       with a decision=3       violations=1  0s
+MUTANT selection threshold one too large       n=13 f=2 p=3 rounds 0..2  quorums 8/10/11  runs=268     with a decision=158     violations=1  0s
+MUTANT selection looks at locks only           n=13 f=2 p=3 rounds 0..2  quorums 8/10/11  runs=294     with a decision=167     violations=1  0s
+MUTANT one validator too few, n=3f+2p          n=12 f=2 p=3 rounds 0..2  quorums 8/9/10  runs=14392   with a decision=8150    violations=1  10s
+MUTANT selection ignores the round of a vote   n=13 f=2 p=3 rounds 0..2  quorums 8/10/11  runs=420     with a decision=234     violations=1  0s
+MUTANT fast quorum one vote too small          n=10 f=1 p=0 rounds 0..3  quorums 6/9/9  runs=923     with a decision=469     violations=1  1s
+MUTANT lock quorum one vote too small          n=10 f=1 p=0 rounds 0..3  quorums 5/10/9  runs=7       with a decision=6       violations=1  0s
+MUTANT selection threshold one too large       n=10 f=1 p=0 rounds 0..3  quorums 6/10/9  runs=7134    with a decision=3157    violations=1  5s
+MUTANT selection looks at locks only           n=10 f=1 p=0 rounds 0..3  quorums 6/10/9  runs=2002    with a decision=894     violations=1  1s
+MUTANT fast quorum one vote too small          n=25 f=2 p=8 rounds 0..2  quorums 14/16/23  runs=15660   with a decision=10103   violations=1  38s
+MUTANT lock quorum one vote too small          n=25 f=2 p=8 rounds 0..2  quorums 13/17/23  runs=17      with a decision=13      violations=1  0s
+MUTANT selection threshold one too large       n=25 f=2 p=8 rounds 0..2  quorums 14/17/23  runs=42594   with a decision=25603   violations=1  82s
+MUTANT selection looks at locks only           n=25 f=2 p=8 rounds 0..2  quorums 14/17/23  runs=8305    with a decision=4909    violations=1  19s
+MUTANT fast quorum one vote too small          n=25 f=6 p=3 rounds 0..2  quorums 16/21/19  runs=2212    with a decision=1122    violations=1  4s
+MUTANT lock quorum one vote too small          n=25 f=6 p=3 rounds 0..2  quorums 15/22/19  runs=225     with a decision=125     violations=1  0s
+MUTANT selection threshold one too large       n=25 f=6 p=3 rounds 0..2  quorums 16/22/19  runs=10692   with a decision=5062    violations=1  16s
+MUTANT selection looks at locks only           n=25 f=6 p=3 rounds 0..2  quorums 16/22/19  runs=1111    with a decision=538     violations=1  2s
+MUTANT selection ignores the round of a vote   n=25 f=6 p=3 rounds 0..2  quorums 16/22/19  runs=555     with a decision=279     violations=1  1s
+unexpected results: 0

@@ -1,0 +1,15 @@
+PROTOCOL  n=4  f=1 p=0                                     q=3 qf=4 qc=3 R=4  ->  SAFE                   states=31366    68.5s  as expected
+PROTOCOL  n=4  f=1 p=0, three blocks                       q=3 qf=4 qc=3 R=3  ->  SAFE                   states=6387     30.7s  as expected
+PROTOCOL  n=7  f=2 p=0                                     q=5 qf=7 qc=5 R=3  ->  SAFE                   states=58021    104.6s  as expected
+PROTOCOL  n=5  f=1 p=0 (slack)                             q=4 qf=5 qc=4 R=3  ->  SAFE                   states=10925    27.2s  as expected
+PROTOCOL  n=8  f=1 p=2 (P larger than F)                   q=5 qf=6 qc=7 R=2  ->  SAFE                   states=11052    11.0s  as expected
+MUTANT    fast quorum one vote too small (n=4)             q=3 qf=3 qc=3 R=3  ->  VIOLATION in round 1   states=130      0.0s  as expected
+MUTANT    selection threshold one too large (n=6, p=1)     q=4 qf=5 qc=5 R=3  ->  VIOLATION in round 1   states=1080     0.5s  as expected
+MUTANT    selection ignores vote rounds (n=4)              q=3 qf=4 qc=3 R=4  ->  VIOLATION in round 1   states=53       0.0s  as expected
+MUTANT    selection looks at locks only (n=4)              q=3 qf=4 qc=3 R=3  ->  VIOLATION in round 1   states=397      0.1s  as expected
+MUTANT    one validator too few: n=3f+2p=5 (f=1,p=1)       q=4 qf=4 qc=4 R=3  ->  VIOLATION in round 1   states=304      0.1s  as expected
+STRAWMAN  one vote per round, quorum 2f+1 decides (n=4)    q=3 qf=3 qc=3 R=2  ->  VIOLATION in round 1   states=43       0.0s  as expected
+unexpected results: 0
+--- larger settings (run_large.py, exhaustive, 16 minutes)
+PROTOCOL n=6 f=1 p=1 R=3 q=4 qf=5 qc=5 {'ok': True, 'round': 2, 'states': 89697, 'sec': 1295.3787715435028}
+PROTOCOL n=9 f=2 p=1 R=2 q=6 qf=8 qc=7 {'ok': True, 'round': 1, 'states': 15026, 'sec': 17.13252091407776}

@@ -1,0 +1,35 @@
+== latency from the proposal, in message delays (median over heights)
+   n=4,  f=1, p=0, no fault         all decide after 2.0   {'fast': 240}
+   n=25, f=8, p=0, no fault         all decide after 2.0   {'fast': 1500}
+   n=25, f=8, p=0, one crash        all decide after 3.0   {'slow': 1440}
+   n=25, f=6, p=3, three crashes    all decide after 2.0   {'fast': 1320}
+   n=25, f=6, p=3, four crashes     all decide after 3.0   {'slow': 1260}
+   n=25, f=2, p=8, eight crashes    all decide after 2.0   {'fast': 1020}
+== messages per height, n=25, fast path (p=0): 1824.0  (theory (3n+1)(n-1) = 1824)  {'ELECT': 600.0, 'PROPOSE': 24.0, 'VOTE': 600.0, 'COMMIT': 600.0}
+== messages per height, n=25, slow path (one crash, p=0): 2328.0  {'ELECT': 576.0, 'PROPOSE': 24.0, 'VOTE': 576.0, 'CONFIRM': 576.0, 'COMMIT': 576.0}
+== randomized runs: Byzantine validators, asynchronous start, random delays, leaked certificates, thresholds
+   runs=1500  agreement violations=0  runs that missed a height=0   {'split': 322, 'silent': 289, 'isolate': 306, 'equivocate': 281, 'mute': 302}
+== a validator that enters alone and a validator that jumps over a round (n=7, f=2)
+   certificates need NEW-VIEW for exactly the round     final rounds [1, 0, 0, 0, 0]  STUCK
+   NEW-VIEW for a higher round counts as well           final rounds [50, 50, 50, 50, 50]  keeps moving
+   random schedules: exact rule                               stuck runs: 0 of 20000
+   random schedules: rule of the paper                        stuck runs: 0 of 20000
+== a good round ends within 5*Delta + ticket window + Tf (random delays up to Delta, random Byzantine behavior)
+   first good round of a height, time after the window: 3064 times in round 0, longest 3.46; 607 times in a later round, longest 3.06  (bound 5)
+== failed rounds per height and share of Byzantine blocks (bounds 1/g-1 with g=(1-a)(1-exp(-lambda)), and a; +- is one standard error)
+   n=4   f=1  lambda=inf  silent     heights 8000  failed 0.000 +- 0.000 (bound 0.333)   Byzantine share 0.000 +- 0.000 (bound 0.250)
+   n=4   f=1  lambda=inf  mute       heights 8000  failed 0.328 +- 0.007 (bound 0.333)   Byzantine share 0.000 +- 0.000 (bound 0.250)
+   n=4   f=1  lambda=inf  equivocate heights 8000  failed 0.234 +- 0.006 (bound 0.333)   Byzantine share 0.104 +- 0.003 (bound 0.250)
+   n=4   f=1  lambda=inf  split      heights 8000  failed 0.214 +- 0.006 (bound 0.333)   Byzantine share 0.101 +- 0.003 (bound 0.250)
+   n=10  f=3  lambda=inf  silent     heights 8000  failed 0.000 +- 0.000 (bound 0.429)   Byzantine share 0.000 +- 0.000 (bound 0.300)
+   n=10  f=3  lambda=inf  mute       heights 8000  failed 0.440 +- 0.009 (bound 0.429)   Byzantine share 0.000 +- 0.000 (bound 0.300)
+   n=10  f=3  lambda=inf  equivocate heights 8000  failed 0.408 +- 0.009 (bound 0.429)   Byzantine share 0.037 +- 0.002 (bound 0.300)
+   n=10  f=3  lambda=inf  split      heights 8000  failed 0.378 +- 0.008 (bound 0.429)   Byzantine share 0.050 +- 0.002 (bound 0.300)
+   n=10  f=3  lambda=3.0  silent     heights 8000  failed 0.138 +- 0.004 (bound 0.503)   Byzantine share 0.000 +- 0.000 (bound 0.300)
+   n=10  f=3  lambda=3.0  mute       heights 8000  failed 0.512 +- 0.010 (bound 0.503)   Byzantine share 0.000 +- 0.000 (bound 0.300)
+   n=10  f=3  lambda=3.0  equivocate heights 8000  failed 0.477 +- 0.010 (bound 0.503)   Byzantine share 0.038 +- 0.002 (bound 0.300)
+   n=10  f=3  lambda=3.0  split      heights 8000  failed 0.445 +- 0.009 (bound 0.503)   Byzantine share 0.053 +- 0.003 (bound 0.300)
+   n=25  f=8  lambda=inf  silent     heights 3200  failed 0.000 +- 0.000 (bound 0.471)   Byzantine share 0.000 +- 0.000 (bound 0.320)
+   n=25  f=8  lambda=inf  mute       heights 3200  failed 0.492 +- 0.015 (bound 0.471)   Byzantine share 0.000 +- 0.000 (bound 0.320)
+   n=25  f=8  lambda=inf  equivocate heights 3200  failed 0.492 +- 0.015 (bound 0.471)   Byzantine share 0.000 +- 0.000 (bound 0.320)
+   n=25  f=8  lambda=inf  split      heights 3200  failed 0.487 +- 0.015 (bound 0.471)   Byzantine share 0.005 +- 0.001 (bound 0.320)

@@ -1,0 +1,8 @@
+# the same line endings on every computer
+* text=auto eol=lf
+*.patch -text
+*.pdf binary
+*.png binary
+*.zip binary
+# result logs are data, not source code
+results/** linguist-generated=true

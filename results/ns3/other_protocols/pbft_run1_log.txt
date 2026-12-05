@@ -1,0 +1,2889 @@
+======================== CPU USAGE ============================
+User CPU time: 0.039939 sec
+System CPU time: 0.050832 sec
+======================== MEMORY USAGE ============================
+Memory usage: 48000 KB
+⏳ Node 0 selected proposer: 0 round: 1 consensus duration: 0
+⏳ Node 1 selected proposer: 0 round: 1 consensus duration: 0
+⏳ Node 2 selected proposer: 0 round: 1 consensus duration: 0
+⏳ Node 3 selected proposer: 0 round: 1 consensus duration: 0
+⏳ Node 4 selected proposer: 0 round: 1 consensus duration: 0
+⏳ Node 5 selected proposer: 0 round: 1 consensus duration: 0
+⏳ Node 6 selected proposer: 0 round: 1 consensus duration: 0
+⏳ Node 7 selected proposer: 0 round: 1 consensus duration: 0
+⏳ Node 8 selected proposer: 0 round: 1 consensus duration: 0
+⏳ Node 9 selected proposer: 0 round: 1 consensus duration: 0
+⏳ Node 10 selected proposer: 0 round: 1 consensus duration: 0
+⏳ Node 11 selected proposer: 0 round: 1 consensus duration: 0
+⏳ Node 12 selected proposer: 0 round: 1 consensus duration: 0
+⏳ Node 13 selected proposer: 0 round: 1 consensus duration: 0
+⏳ Node 14 selected proposer: 0 round: 1 consensus duration: 0
+⏳ Node 15 selected proposer: 0 round: 1 consensus duration: 0
+⏳ Node 16 selected proposer: 0 round: 1 consensus duration: 0
+⏳ Node 17 selected proposer: 0 round: 1 consensus duration: 0
+⏳ Node 18 selected proposer: 0 round: 1 consensus duration: 0
+⏳ Node 19 selected proposer: 0 round: 1 consensus duration: 0
+⏳ Node 20 selected proposer: 0 round: 1 consensus duration: 0
+⏳ Node 21 selected proposer: 0 round: 1 consensus duration: 0
+⏳ Node 22 selected proposer: 0 round: 1 consensus duration: 0
+⏳ Node 23 selected proposer: 0 round: 1 consensus duration: 0
+⏳ Node 24 selected proposer: 0 round: 1 consensus duration: 0
+📍 Node 0 in propose, round: 0 pm.sequenceNumber:0 pm.currentview0
+🔍 Node 1 received PRE_PREPARE from proposer.
+🔍 Node 2 received PRE_PREPARE from proposer.
+🔍 Node 3 received PRE_PREPARE from proposer.
+🔍 Node 4 received PRE_PREPARE from proposer.
+🔍 Node 5 received PRE_PREPARE from proposer.
+🔍 Node 10 received PRE_PREPARE from proposer.
+🔍 Node 15 received PRE_PREPARE from proposer.
+🔍 Node 20 received PRE_PREPARE from proposer.
+🔍 Node 6 received PRE_PREPARE from proposer.
+🔍 Node 11 received PRE_PREPARE from proposer.
+🔍 Node 16 received PRE_PREPARE from proposer.
+🔍 Node 21 received PRE_PREPARE from proposer.
+🔍 Node 7 received PRE_PREPARE from proposer.
+🔍 Node 12 received PRE_PREPARE from proposer.
+🔍 Node 17 received PRE_PREPARE from proposer.
+🔍 Node 22 received PRE_PREPARE from proposer.
+🔍 Node 8 received PRE_PREPARE from proposer.
+🔍 Node 13 received PRE_PREPARE from proposer.
+🔍 Node 18 received PRE_PREPARE from proposer.
+🔍 Node 23 received PRE_PREPARE from proposer.
+🔍 Node 9 received PRE_PREPARE from proposer.
+🔍 Node 14 received PRE_PREPARE from proposer.
+🔍 Node 19 received PRE_PREPARE from proposer.
+🔍 Node 24 received PRE_PREPARE from proposer.
+🔍 Node 1 checking preprepare: 1 out of 25
+✅ Node 1 received enough preprepare. Moving to next phase.
+🔍 Node 2 checking preprepare: 1 out of 25
+✅ Node 2 received enough preprepare. Moving to next phase.
+🔍 Node 3 checking preprepare: 1 out of 25
+✅ Node 3 received enough preprepare. Moving to next phase.
+🔍 Node 4 checking preprepare: 1 out of 25
+✅ Node 4 received enough preprepare. Moving to next phase.
+🔍 Node 5 checking preprepare: 1 out of 25
+✅ Node 5 received enough preprepare. Moving to next phase.
+🔍 Node 6 checking preprepare: 1 out of 25
+✅ Node 6 received enough preprepare. Moving to next phase.
+🔍 Node 7 checking preprepare: 1 out of 25
+✅ Node 7 received enough preprepare. Moving to next phase.
+🔍 Node 8 checking preprepare: 1 out of 25
+✅ Node 8 received enough preprepare. Moving to next phase.
+🔍 Node 9 checking preprepare: 1 out of 25
+✅ Node 9 received enough preprepare. Moving to next phase.
+🔍 Node 10 checking preprepare: 1 out of 25
+✅ Node 10 received enough preprepare. Moving to next phase.
+🔍 Node 11 checking preprepare: 1 out of 25
+✅ Node 11 received enough preprepare. Moving to next phase.
+🔍 Node 12 checking preprepare: 1 out of 25
+✅ Node 12 received enough preprepare. Moving to next phase.
+🔍 Node 13 checking preprepare: 1 out of 25
+✅ Node 13 received enough preprepare. Moving to next phase.
+🔍 Node 14 checking preprepare: 1 out of 25
+✅ Node 14 received enough preprepare. Moving to next phase.
+🔍 Node 15 checking preprepare: 1 out of 25
+✅ Node 15 received enough preprepare. Moving to next phase.
+🔍 Node 16 checking preprepare: 1 out of 25
+✅ Node 16 received enough preprepare. Moving to next phase.
+🔍 Node 17 checking preprepare: 1 out of 25
+✅ Node 17 received enough preprepare. Moving to next phase.
+🔍 Node 18 checking preprepare: 1 out of 25
+✅ Node 18 received enough preprepare. Moving to next phase.
+🔍 Node 19 checking preprepare: 1 out of 25
+✅ Node 19 received enough preprepare. Moving to next phase.
+🔍 Node 20 checking preprepare: 1 out of 25
+✅ Node 20 received enough preprepare. Moving to next phase.
+🔍 Node 21 checking preprepare: 1 out of 25
+✅ Node 21 received enough preprepare. Moving to next phase.
+🔍 Node 22 checking preprepare: 1 out of 25
+✅ Node 22 received enough preprepare. Moving to next phase.
+🔍 Node 23 checking preprepare: 1 out of 25
+✅ Node 23 received enough preprepare. Moving to next phase.
+🔍 Node 24 checking preprepare: 1 out of 25
+✅ Node 24 received enough preprepare. Moving to next phase.
+⏰ Node 1 in prepare 0.2sround: 1
+⏰ Node 2 in prepare 0.2sround: 1
+⏰ Node 3 in prepare 0.2sround: 1
+⏰ Node 4 in prepare 0.2sround: 1
+⏰ Node 5 in prepare 0.2sround: 1
+⏰ Node 6 in prepare 0.2sround: 1
+⏰ Node 7 in prepare 0.2sround: 1
+⏰ Node 8 in prepare 0.2sround: 1
+⏰ Node 9 in prepare 0.2sround: 1
+⏰ Node 10 in prepare 0.2sround: 1
+⏰ Node 11 in prepare 0.2sround: 1
+⏰ Node 12 in prepare 0.2sround: 1
+⏰ Node 13 in prepare 0.2sround: 1
+⏰ Node 14 in prepare 0.2sround: 1
+⏰ Node 15 in prepare 0.2sround: 1
+⏰ Node 16 in prepare 0.2sround: 1
+⏰ Node 17 in prepare 0.2sround: 1
+⏰ Node 18 in prepare 0.2sround: 1
+⏰ Node 19 in prepare 0.2sround: 1
+⏰ Node 20 in prepare 0.2sround: 1
+⏰ Node 21 in prepare 0.2sround: 1
+⏰ Node 22 in prepare 0.2sround: 1
+⏰ Node 23 in prepare 0.2sround: 1
+⏰ Node 24 in prepare 0.2sround: 1
+🔍 Node 1 checking prepare: 24 out of 25
+✅ Node 1 received enough prepare. Moving to commit.
+🔍 Node 2 checking prepare: 24 out of 25
+✅ Node 2 received enough prepare. Moving to commit.
+🔍 Node 3 checking prepare: 24 out of 25
+✅ Node 3 received enough prepare. Moving to commit.
+🔍 Node 4 checking prepare: 24 out of 25
+✅ Node 4 received enough prepare. Moving to commit.
+🔍 Node 5 checking prepare: 24 out of 25
+✅ Node 5 received enough prepare. Moving to commit.
+🔍 Node 6 checking prepare: 24 out of 25
+✅ Node 6 received enough prepare. Moving to commit.
+🔍 Node 7 checking prepare: 24 out of 25
+✅ Node 7 received enough prepare. Moving to commit.
+🔍 Node 8 checking prepare: 24 out of 25
+✅ Node 8 received enough prepare. Moving to commit.
+🔍 Node 9 checking prepare: 24 out of 25
+✅ Node 9 received enough prepare. Moving to commit.
+🔍 Node 10 checking prepare: 24 out of 25
+✅ Node 10 received enough prepare. Moving to commit.
+🔍 Node 11 checking prepare: 24 out of 25
+✅ Node 11 received enough prepare. Moving to commit.
+🔍 Node 12 checking prepare: 24 out of 25
+✅ Node 12 received enough prepare. Moving to commit.
+🔍 Node 13 checking prepare: 24 out of 25
+✅ Node 13 received enough prepare. Moving to commit.
+🔍 Node 14 checking prepare: 24 out of 25
+✅ Node 14 received enough prepare. Moving to commit.
+🔍 Node 15 checking prepare: 24 out of 25
+✅ Node 15 received enough prepare. Moving to commit.
+🔍 Node 16 checking prepare: 24 out of 25
+✅ Node 16 received enough prepare. Moving to commit.
+🔍 Node 17 checking prepare: 24 out of 25
+✅ Node 17 received enough prepare. Moving to commit.
+🔍 Node 18 checking prepare: 24 out of 25
+✅ Node 18 received enough prepare. Moving to commit.
+🔍 Node 19 checking prepare: 24 out of 25
+✅ Node 19 received enough prepare. Moving to commit.
+🔍 Node 20 checking prepare: 24 out of 25
+✅ Node 20 received enough prepare. Moving to commit.
+🔍 Node 21 checking prepare: 24 out of 25
+✅ Node 21 received enough prepare. Moving to commit.
+🔍 Node 22 checking prepare: 24 out of 25
+✅ Node 22 received enough prepare. Moving to commit.
+🔍 Node 23 checking prepare: 24 out of 25
+✅ Node 23 received enough prepare. Moving to commit.
+🔍 Node 24 checking prepare: 24 out of 25
+✅ Node 24 received enough prepare. Moving to commit.
+📤 Node 1 sent COMMIT for round 1pm.sequenceNumber: 00.4s
+📤 Node 2 sent COMMIT for round 1pm.sequenceNumber: 00.4s
+📤 Node 3 sent COMMIT for round 1pm.sequenceNumber: 00.4s
+📤 Node 4 sent COMMIT for round 1pm.sequenceNumber: 00.4s
+📤 Node 5 sent COMMIT for round 1pm.sequenceNumber: 00.4s
+📤 Node 6 sent COMMIT for round 1pm.sequenceNumber: 00.4s
+📤 Node 7 sent COMMIT for round 1pm.sequenceNumber: 00.4s
+📤 Node 8 sent COMMIT for round 1pm.sequenceNumber: 00.4s
+📤 Node 9 sent COMMIT for round 1pm.sequenceNumber: 00.4s
+📤 Node 10 sent COMMIT for round 1pm.sequenceNumber: 00.4s
+📤 Node 11 sent COMMIT for round 1pm.sequenceNumber: 00.4s
+📤 Node 12 sent COMMIT for round 1pm.sequenceNumber: 00.4s
+📤 Node 13 sent COMMIT for round 1pm.sequenceNumber: 00.4s
+📤 Node 14 sent COMMIT for round 1pm.sequenceNumber: 00.4s
+📤 Node 15 sent COMMIT for round 1pm.sequenceNumber: 00.4s
+📤 Node 16 sent COMMIT for round 1pm.sequenceNumber: 00.4s
+📤 Node 17 sent COMMIT for round 1pm.sequenceNumber: 00.4s
+📤 Node 18 sent COMMIT for round 1pm.sequenceNumber: 00.4s
+📤 Node 19 sent COMMIT for round 1pm.sequenceNumber: 00.4s
+📤 Node 20 sent COMMIT for round 1pm.sequenceNumber: 00.4s
+📤 Node 21 sent COMMIT for round 1pm.sequenceNumber: 00.4s
+📤 Node 22 sent COMMIT for round 1pm.sequenceNumber: 00.4s
+📤 Node 23 sent COMMIT for round 1pm.sequenceNumber: 00.4s
+📤 Node 24 sent COMMIT for round 1pm.sequenceNumber: 00.4s
+🔍 Node 0 checking prepare: 24 out of 25
+✅ Node 0 received enough prepare. Moving to commit.
+🔍 Node 1 checking commit: 24 out of 25
+⏳ Node 1 waiting for more node commit.
+🔍 Node 2 checking commit: 24 out of 25
+⏳ Node 2 waiting for more node commit.
+🔍 Node 3 checking commit: 24 out of 25
+⏳ Node 3 waiting for more node commit.
+🔍 Node 4 checking commit: 24 out of 25
+⏳ Node 4 waiting for more node commit.
+🔍 Node 5 checking commit: 24 out of 25
+⏳ Node 5 waiting for more node commit.
+🔍 Node 6 checking commit: 24 out of 25
+⏳ Node 6 waiting for more node commit.
+🔍 Node 7 checking commit: 24 out of 25
+⏳ Node 7 waiting for more node commit.
+🔍 Node 8 checking commit: 24 out of 25
+⏳ Node 8 waiting for more node commit.
+🔍 Node 9 checking commit: 24 out of 25
+⏳ Node 9 waiting for more node commit.
+🔍 Node 10 checking commit: 24 out of 25
+⏳ Node 10 waiting for more node commit.
+🔍 Node 11 checking commit: 24 out of 25
+⏳ Node 11 waiting for more node commit.
+🔍 Node 12 checking commit: 24 out of 25
+⏳ Node 12 waiting for more node commit.
+🔍 Node 13 checking commit: 24 out of 25
+⏳ Node 13 waiting for more node commit.
+🔍 Node 14 checking commit: 24 out of 25
+⏳ Node 14 waiting for more node commit.
+🔍 Node 15 checking commit: 24 out of 25
+⏳ Node 15 waiting for more node commit.
+🔍 Node 16 checking commit: 24 out of 25
+⏳ Node 16 waiting for more node commit.
+🔍 Node 17 checking commit: 24 out of 25
+⏳ Node 17 waiting for more node commit.
+🔍 Node 18 checking commit: 24 out of 25
+⏳ Node 18 waiting for more node commit.
+🔍 Node 19 checking commit: 24 out of 25
+⏳ Node 19 waiting for more node commit.
+🔍 Node 20 checking commit: 24 out of 25
+⏳ Node 20 waiting for more node commit.
+🔍 Node 21 checking commit: 24 out of 25
+⏳ Node 21 waiting for more node commit.
+🔍 Node 22 checking commit: 24 out of 25
+⏳ Node 22 waiting for more node commit.
+🔍 Node 23 checking commit: 24 out of 25
+⏳ Node 23 waiting for more node commit.
+🔍 Node 24 checking commit: 24 out of 25
+⏳ Node 24 waiting for more node commit.
+📤 Node 0 sent COMMIT for round 1pm.sequenceNumber: 00.6s
+🔍 Node 1 checking commit: 24 out of 25
+⏳ Node 1 waiting for more node commit.
+🔍 Node 2 checking commit: 24 out of 25
+⏳ Node 2 waiting for more node commit.
+🔍 Node 3 checking commit: 24 out of 25
+⏳ Node 3 waiting for more node commit.
+🔍 Node 4 checking commit: 24 out of 25
+⏳ Node 4 waiting for more node commit.
+🔍 Node 5 checking commit: 24 out of 25
+⏳ Node 5 waiting for more node commit.
+🔍 Node 6 checking commit: 24 out of 25
+⏳ Node 6 waiting for more node commit.
+🔍 Node 7 checking commit: 24 out of 25
+⏳ Node 7 waiting for more node commit.
+🔍 Node 8 checking commit: 24 out of 25
+⏳ Node 8 waiting for more node commit.
+🔍 Node 9 checking commit: 24 out of 25
+⏳ Node 9 waiting for more node commit.
+🔍 Node 10 checking commit: 24 out of 25
+⏳ Node 10 waiting for more node commit.
+🔍 Node 11 checking commit: 24 out of 25
+⏳ Node 11 waiting for more node commit.
+🔍 Node 12 checking commit: 24 out of 25
+⏳ Node 12 waiting for more node commit.
+🔍 Node 13 checking commit: 24 out of 25
+⏳ Node 13 waiting for more node commit.
+🔍 Node 14 checking commit: 24 out of 25
+⏳ Node 14 waiting for more node commit.
+🔍 Node 15 checking commit: 24 out of 25
+⏳ Node 15 waiting for more node commit.
+🔍 Node 16 checking commit: 24 out of 25
+⏳ Node 16 waiting for more node commit.
+🔍 Node 17 checking commit: 24 out of 25
+⏳ Node 17 waiting for more node commit.
+🔍 Node 18 checking commit: 24 out of 25
+⏳ Node 18 waiting for more node commit.
+🔍 Node 19 checking commit: 24 out of 25
+⏳ Node 19 waiting for more node commit.
+🔍 Node 20 checking commit: 24 out of 25
+⏳ Node 20 waiting for more node commit.
+🔍 Node 21 checking commit: 24 out of 25
+⏳ Node 21 waiting for more node commit.
+🔍 Node 22 checking commit: 24 out of 25
+⏳ Node 22 waiting for more node commit.
+🔍 Node 23 checking commit: 24 out of 25
+⏳ Node 23 waiting for more node commit.
+🔍 Node 24 checking commit: 24 out of 25
+⏳ Node 24 waiting for more node commit.
+🔍 Node 0 checking commit: 25 out of 25
+✅ Node 0 received enough commit. move to next round.
+🔍 Node 1 checking commit: 25 out of 25
+✅ Node 1 received enough commit. move to next round.
+🔍 Node 2 checking commit: 25 out of 25
+✅ Node 2 received enough commit. move to next round.
+🔍 Node 3 checking commit: 25 out of 25
+✅ Node 3 received enough commit. move to next round.
+🔍 Node 4 checking commit: 25 out of 25
+✅ Node 4 received enough commit. move to next round.
+🔍 Node 5 checking commit: 25 out of 25
+✅ Node 5 received enough commit. move to next round.
+🔍 Node 6 checking commit: 25 out of 25
+✅ Node 6 received enough commit. move to next round.
+🔍 Node 7 checking commit: 25 out of 25
+✅ Node 7 received enough commit. move to next round.
+🔍 Node 8 checking commit: 25 out of 25
+✅ Node 8 received enough commit. move to next round.
+🔍 Node 9 checking commit: 25 out of 25
+✅ Node 9 received enough commit. move to next round.
+🔍 Node 10 checking commit: 25 out of 25
+✅ Node 10 received enough commit. move to next round.
+🔍 Node 11 checking commit: 25 out of 25
+✅ Node 11 received enough commit. move to next round.
+🔍 Node 12 checking commit: 25 out of 25
+✅ Node 12 received enough commit. move to next round.
+🔍 Node 13 checking commit: 25 out of 25
+✅ Node 13 received enough commit. move to next round.
+🔍 Node 14 checking commit: 25 out of 25
+✅ Node 14 received enough commit. move to next round.
+🔍 Node 15 checking commit: 25 out of 25
+✅ Node 15 received enough commit. move to next round.
+🔍 Node 16 checking commit: 25 out of 25
+✅ Node 16 received enough commit. move to next round.
+🔍 Node 17 checking commit: 25 out of 25
+✅ Node 17 received enough commit. move to next round.
+🔍 Node 18 checking commit: 25 out of 25
+✅ Node 18 received enough commit. move to next round.
+🔍 Node 19 checking commit: 25 out of 25
+✅ Node 19 received enough commit. move to next round.
+🔍 Node 20 checking commit: 25 out of 25
+✅ Node 20 received enough commit. move to next round.
+🔍 Node 21 checking commit: 25 out of 25
+✅ Node 21 received enough commit. move to next round.
+🔍 Node 22 checking commit: 25 out of 25
+✅ Node 22 received enough commit. move to next round.
+🔍 Node 23 checking commit: 25 out of 25
+✅ Node 23 received enough commit. move to next round.
+🔍 Node 24 checking commit: 25 out of 25
+✅ Node 24 received enough commit. move to next round.
+💍 Node 0 selected proposer: 1
+💍 Node 1 selected proposer: 1
+💍 Node 2 selected proposer: 1
+💍 Node 3 selected proposer: 1
+💍 Node 4 selected proposer: 1
+💍 Node 5 selected proposer: 1
+💍 Node 6 selected proposer: 1
+💍 Node 7 selected proposer: 1
+💍 Node 8 selected proposer: 1
+💍 Node 9 selected proposer: 1
+💍 Node 10 selected proposer: 1
+💍 Node 11 selected proposer: 1
+💍 Node 12 selected proposer: 1
+💍 Node 13 selected proposer: 1
+💍 Node 14 selected proposer: 1
+💍 Node 15 selected proposer: 1
+💍 Node 16 selected proposer: 1
+💍 Node 17 selected proposer: 1
+💍 Node 18 selected proposer: 1
+💍 Node 19 selected proposer: 1
+💍 Node 20 selected proposer: 1
+💍 Node 21 selected proposer: 1
+💍 Node 22 selected proposer: 1
+💍 Node 23 selected proposer: 1
+💍 Node 24 selected proposer: 1
+🔍 Node 0 checking preprepare: 0 out of 25
+⏳ Node 0 waiting for more preprepare.
+📍 Node 1 in propose, round: 1 pm.sequenceNumber:1 pm.currentview0
+🔍 Node 2 checking preprepare: 0 out of 25
+⏳ Node 2 waiting for more preprepare.
+🔍 Node 3 checking preprepare: 0 out of 25
+⏳ Node 3 waiting for more preprepare.
+🔍 Node 4 checking preprepare: 0 out of 25
+⏳ Node 4 waiting for more preprepare.
+🔍 Node 5 checking preprepare: 0 out of 25
+⏳ Node 5 waiting for more preprepare.
+🔍 Node 6 checking preprepare: 0 out of 25
+⏳ Node 6 waiting for more preprepare.
+🔍 Node 7 checking preprepare: 0 out of 25
+⏳ Node 7 waiting for more preprepare.
+🔍 Node 8 checking preprepare: 0 out of 25
+⏳ Node 8 waiting for more preprepare.
+🔍 Node 9 checking preprepare: 0 out of 25
+⏳ Node 9 waiting for more preprepare.
+🔍 Node 10 checking preprepare: 0 out of 25
+⏳ Node 10 waiting for more preprepare.
+🔍 Node 11 checking preprepare: 0 out of 25
+⏳ Node 11 waiting for more preprepare.
+🔍 Node 12 checking preprepare: 0 out of 25
+⏳ Node 12 waiting for more preprepare.
+🔍 Node 13 checking preprepare: 0 out of 25
+⏳ Node 13 waiting for more preprepare.
+🔍 Node 14 checking preprepare: 0 out of 25
+⏳ Node 14 waiting for more preprepare.
+🔍 Node 15 checking preprepare: 0 out of 25
+⏳ Node 15 waiting for more preprepare.
+🔍 Node 16 checking preprepare: 0 out of 25
+⏳ Node 16 waiting for more preprepare.
+🔍 Node 17 checking preprepare: 0 out of 25
+⏳ Node 17 waiting for more preprepare.
+🔍 Node 18 checking preprepare: 0 out of 25
+⏳ Node 18 waiting for more preprepare.
+🔍 Node 19 checking preprepare: 0 out of 25
+⏳ Node 19 waiting for more preprepare.
+🔍 Node 20 checking preprepare: 0 out of 25
+⏳ Node 20 waiting for more preprepare.
+🔍 Node 21 checking preprepare: 0 out of 25
+⏳ Node 21 waiting for more preprepare.
+🔍 Node 22 checking preprepare: 0 out of 25
+⏳ Node 22 waiting for more preprepare.
+🔍 Node 23 checking preprepare: 0 out of 25
+⏳ Node 23 waiting for more preprepare.
+🔍 Node 24 checking preprepare: 0 out of 25
+⏳ Node 24 waiting for more preprepare.
+🔍 Node 0 received PRE_PREPARE from proposer.
+🔍 Node 2 received PRE_PREPARE from proposer.
+🔍 Node 3 received PRE_PREPARE from proposer.
+🔍 Node 4 received PRE_PREPARE from proposer.
+🔍 Node 5 received PRE_PREPARE from proposer.
+🔍 Node 10 received PRE_PREPARE from proposer.
+🔍 Node 6 received PRE_PREPARE from proposer.
+🔍 Node 7 received PRE_PREPARE from proposer.
+🔍 Node 15 received PRE_PREPARE from proposer.
+🔍 Node 8 received PRE_PREPARE from proposer.
+🔍 Node 9 received PRE_PREPARE from proposer.
+🔍 Node 11 received PRE_PREPARE from proposer.
+🔍 Node 12 received PRE_PREPARE from proposer.
+🔍 Node 20 received PRE_PREPARE from proposer.
+🔍 Node 13 received PRE_PREPARE from proposer.
+🔍 Node 14 received PRE_PREPARE from proposer.
+🔍 Node 16 received PRE_PREPARE from proposer.
+🔍 Node 17 received PRE_PREPARE from proposer.
+🔍 Node 18 received PRE_PREPARE from proposer.
+🔍 Node 19 received PRE_PREPARE from proposer.
+🔍 Node 21 received PRE_PREPARE from proposer.
+🔍 Node 22 received PRE_PREPARE from proposer.
+🔍 Node 23 received PRE_PREPARE from proposer.
+🔍 Node 24 received PRE_PREPARE from proposer.
+🔍 Node 1 checking prepare: 0 out of 25
+⏳ Node 1 waiting for more prepare.
+🔍 Node 1 checking prepare: 0 out of 25
+⏳ Node 1 waiting for more prepare.
+🔍 Node 1 checking prepare: 0 out of 25
+⏳ Node 1 waiting for more prepare.
+🔍 Node 1 checking prepare: 0 out of 25
+⏳ Node 1 waiting for more prepare.
+🔍 Node 1 checking prepare: 0 out of 25
+⏳ Node 1 waiting for more prepare.
+🔍 Node 0 checking preprepare: 1 out of 25
+✅ Node 0 received enough preprepare. Moving to next phase.
+🔍 Node 2 checking preprepare: 1 out of 25
+✅ Node 2 received enough preprepare. Moving to next phase.
+🔍 Node 3 checking preprepare: 1 out of 25
+✅ Node 3 received enough preprepare. Moving to next phase.
+🔍 Node 4 checking preprepare: 1 out of 25
+✅ Node 4 received enough preprepare. Moving to next phase.
+🔍 Node 5 checking preprepare: 1 out of 25
+✅ Node 5 received enough preprepare. Moving to next phase.
+🔍 Node 6 checking preprepare: 1 out of 25
+✅ Node 6 received enough preprepare. Moving to next phase.
+🔍 Node 7 checking preprepare: 1 out of 25
+✅ Node 7 received enough preprepare. Moving to next phase.
+🔍 Node 8 checking preprepare: 1 out of 25
+✅ Node 8 received enough preprepare. Moving to next phase.
+🔍 Node 9 checking preprepare: 1 out of 25
+✅ Node 9 received enough preprepare. Moving to next phase.
+🔍 Node 10 checking preprepare: 1 out of 25
+✅ Node 10 received enough preprepare. Moving to next phase.
+🔍 Node 11 checking preprepare: 1 out of 25
+✅ Node 11 received enough preprepare. Moving to next phase.
+🔍 Node 12 checking preprepare: 1 out of 25
+✅ Node 12 received enough preprepare. Moving to next phase.
+🔍 Node 13 checking preprepare: 1 out of 25
+✅ Node 13 received enough preprepare. Moving to next phase.
+🔍 Node 14 checking preprepare: 1 out of 25
+✅ Node 14 received enough preprepare. Moving to next phase.
+🔍 Node 15 checking preprepare: 1 out of 25
+✅ Node 15 received enough preprepare. Moving to next phase.
+🔍 Node 16 checking preprepare: 1 out of 25
+✅ Node 16 received enough preprepare. Moving to next phase.
+🔍 Node 17 checking preprepare: 1 out of 25
+✅ Node 17 received enough preprepare. Moving to next phase.
+🔍 Node 18 checking preprepare: 1 out of 25
+✅ Node 18 received enough preprepare. Moving to next phase.
+🔍 Node 19 checking preprepare: 1 out of 25
+✅ Node 19 received enough preprepare. Moving to next phase.
+🔍 Node 20 checking preprepare: 1 out of 25
+✅ Node 20 received enough preprepare. Moving to next phase.
+🔍 Node 21 checking preprepare: 1 out of 25
+✅ Node 21 received enough preprepare. Moving to next phase.
+🔍 Node 22 checking preprepare: 1 out of 25
+✅ Node 22 received enough preprepare. Moving to next phase.
+🔍 Node 23 checking preprepare: 1 out of 25
+✅ Node 23 received enough preprepare. Moving to next phase.
+🔍 Node 24 checking preprepare: 1 out of 25
+✅ Node 24 received enough preprepare. Moving to next phase.
+🔍 Node 1 checking prepare: 0 out of 25
+⏳ Node 1 waiting for more prepare.
+⏰ Node 0 in prepare 1.2sround: 2
+⏰ Node 2 in prepare 1.2sround: 2
+⏰ Node 3 in prepare 1.2sround: 2
+⏰ Node 4 in prepare 1.2sround: 2
+⏰ Node 5 in prepare 1.2sround: 2
+⏰ Node 6 in prepare 1.2sround: 2
+⏰ Node 7 in prepare 1.2sround: 2
+⏰ Node 8 in prepare 1.2sround: 2
+⏰ Node 9 in prepare 1.2sround: 2
+⏰ Node 10 in prepare 1.2sround: 2
+⏰ Node 11 in prepare 1.2sround: 2
+⏰ Node 12 in prepare 1.2sround: 2
+⏰ Node 13 in prepare 1.2sround: 2
+⏰ Node 14 in prepare 1.2sround: 2
+⏰ Node 15 in prepare 1.2sround: 2
+⏰ Node 16 in prepare 1.2sround: 2
+⏰ Node 17 in prepare 1.2sround: 2
+⏰ Node 18 in prepare 1.2sround: 2
+⏰ Node 19 in prepare 1.2sround: 2
+⏰ Node 20 in prepare 1.2sround: 2
+⏰ Node 21 in prepare 1.2sround: 2
+⏰ Node 22 in prepare 1.2sround: 2
+⏰ Node 23 in prepare 1.2sround: 2
+⏰ Node 24 in prepare 1.2sround: 2
+🔍 Node 1 checking prepare: 0 out of 25
+⏳ Node 1 waiting for more prepare.
+🔍 Node 0 checking prepare: 24 out of 25
+✅ Node 0 received enough prepare. Moving to commit.
+🔍 Node 2 checking prepare: 24 out of 25
+✅ Node 2 received enough prepare. Moving to commit.
+🔍 Node 3 checking prepare: 24 out of 25
+✅ Node 3 received enough prepare. Moving to commit.
+🔍 Node 4 checking prepare: 24 out of 25
+✅ Node 4 received enough prepare. Moving to commit.
+🔍 Node 5 checking prepare: 24 out of 25
+✅ Node 5 received enough prepare. Moving to commit.
+🔍 Node 6 checking prepare: 24 out of 25
+✅ Node 6 received enough prepare. Moving to commit.
+🔍 Node 7 checking prepare: 24 out of 25
+✅ Node 7 received enough prepare. Moving to commit.
+🔍 Node 8 checking prepare: 24 out of 25
+✅ Node 8 received enough prepare. Moving to commit.
+🔍 Node 9 checking prepare: 24 out of 25
+✅ Node 9 received enough prepare. Moving to commit.
+🔍 Node 10 checking prepare: 24 out of 25
+✅ Node 10 received enough prepare. Moving to commit.
+🔍 Node 11 checking prepare: 24 out of 25
+✅ Node 11 received enough prepare. Moving to commit.
+🔍 Node 12 checking prepare: 24 out of 25
+✅ Node 12 received enough prepare. Moving to commit.
+🔍 Node 13 checking prepare: 24 out of 25
+✅ Node 13 received enough prepare. Moving to commit.
+🔍 Node 14 checking prepare: 24 out of 25
+✅ Node 14 received enough prepare. Moving to commit.
+🔍 Node 15 checking prepare: 24 out of 25
+✅ Node 15 received enough prepare. Moving to commit.
+🔍 Node 16 checking prepare: 24 out of 25
+✅ Node 16 received enough prepare. Moving to commit.
+🔍 Node 17 checking prepare: 24 out of 25
+✅ Node 17 received enough prepare. Moving to commit.
+🔍 Node 18 checking prepare: 24 out of 25
+✅ Node 18 received enough prepare. Moving to commit.
+🔍 Node 19 checking prepare: 24 out of 25
+✅ Node 19 received enough prepare. Moving to commit.
+🔍 Node 20 checking prepare: 24 out of 25
+✅ Node 20 received enough prepare. Moving to commit.
+🔍 Node 21 checking prepare: 24 out of 25
+✅ Node 21 received enough prepare. Moving to commit.
+🔍 Node 22 checking prepare: 24 out of 25
+✅ Node 22 received enough prepare. Moving to commit.
+🔍 Node 23 checking prepare: 24 out of 25
+✅ Node 23 received enough prepare. Moving to commit.
+🔍 Node 24 checking prepare: 24 out of 25
+✅ Node 24 received enough prepare. Moving to commit.
+🔍 Node 1 checking prepare: 24 out of 25
+✅ Node 1 received enough prepare. Moving to commit.
+📤 Node 0 sent COMMIT for round 2pm.sequenceNumber: 11.4s
+📤 Node 2 sent COMMIT for round 2pm.sequenceNumber: 11.4s
+📤 Node 3 sent COMMIT for round 2pm.sequenceNumber: 11.4s
+📤 Node 4 sent COMMIT for round 2pm.sequenceNumber: 11.4s
+📤 Node 5 sent COMMIT for round 2pm.sequenceNumber: 11.4s
+📤 Node 6 sent COMMIT for round 2pm.sequenceNumber: 11.4s
+📤 Node 7 sent COMMIT for round 2pm.sequenceNumber: 11.4s
+📤 Node 8 sent COMMIT for round 2pm.sequenceNumber: 11.4s
+📤 Node 9 sent COMMIT for round 2pm.sequenceNumber: 11.4s
+📤 Node 10 sent COMMIT for round 2pm.sequenceNumber: 11.4s
+📤 Node 11 sent COMMIT for round 2pm.sequenceNumber: 11.4s
+📤 Node 12 sent COMMIT for round 2pm.sequenceNumber: 11.4s
+📤 Node 13 sent COMMIT for round 2pm.sequenceNumber: 11.4s
+📤 Node 14 sent COMMIT for round 2pm.sequenceNumber: 11.4s
+📤 Node 15 sent COMMIT for round 2pm.sequenceNumber: 11.4s
+📤 Node 16 sent COMMIT for round 2pm.sequenceNumber: 11.4s
+📤 Node 17 sent COMMIT for round 2pm.sequenceNumber: 11.4s
+📤 Node 18 sent COMMIT for round 2pm.sequenceNumber: 11.4s
+📤 Node 19 sent COMMIT for round 2pm.sequenceNumber: 11.4s
+📤 Node 20 sent COMMIT for round 2pm.sequenceNumber: 11.4s
+📤 Node 21 sent COMMIT for round 2pm.sequenceNumber: 11.4s
+📤 Node 22 sent COMMIT for round 2pm.sequenceNumber: 11.4s
+📤 Node 23 sent COMMIT for round 2pm.sequenceNumber: 11.4s
+📤 Node 24 sent COMMIT for round 2pm.sequenceNumber: 11.4s
+📤 Node 1 sent COMMIT for round 2pm.sequenceNumber: 11.4s
+🔍 Node 0 checking commit: 25 out of 25
+✅ Node 0 received enough commit. move to next round.
+🔍 Node 2 checking commit: 25 out of 25
+✅ Node 2 received enough commit. move to next round.
+🔍 Node 3 checking commit: 25 out of 25
+✅ Node 3 received enough commit. move to next round.
+🔍 Node 4 checking commit: 25 out of 25
+✅ Node 4 received enough commit. move to next round.
+🔍 Node 5 checking commit: 25 out of 25
+✅ Node 5 received enough commit. move to next round.
+🔍 Node 6 checking commit: 25 out of 25
+✅ Node 6 received enough commit. move to next round.
+🔍 Node 7 checking commit: 25 out of 25
+✅ Node 7 received enough commit. move to next round.
+🔍 Node 8 checking commit: 25 out of 25
+✅ Node 8 received enough commit. move to next round.
+🔍 Node 9 checking commit: 25 out of 25
+✅ Node 9 received enough commit. move to next round.
+🔍 Node 10 checking commit: 25 out of 25
+✅ Node 10 received enough commit. move to next round.
+🔍 Node 11 checking commit: 25 out of 25
+✅ Node 11 received enough commit. move to next round.
+🔍 Node 12 checking commit: 25 out of 25
+✅ Node 12 received enough commit. move to next round.
+🔍 Node 13 checking commit: 25 out of 25
+✅ Node 13 received enough commit. move to next round.
+🔍 Node 14 checking commit: 25 out of 25
+✅ Node 14 received enough commit. move to next round.
+🔍 Node 15 checking commit: 25 out of 25
+✅ Node 15 received enough commit. move to next round.
+🔍 Node 16 checking commit: 25 out of 25
+✅ Node 16 received enough commit. move to next round.
+🔍 Node 17 checking commit: 25 out of 25
+✅ Node 17 received enough commit. move to next round.
+🔍 Node 18 checking commit: 25 out of 25
+✅ Node 18 received enough commit. move to next round.
+🔍 Node 19 checking commit: 25 out of 25
+✅ Node 19 received enough commit. move to next round.
+🔍 Node 20 checking commit: 25 out of 25
+✅ Node 20 received enough commit. move to next round.
+🔍 Node 21 checking commit: 25 out of 25
+✅ Node 21 received enough commit. move to next round.
+🔍 Node 22 checking commit: 25 out of 25
+✅ Node 22 received enough commit. move to next round.
+🔍 Node 23 checking commit: 25 out of 25
+✅ Node 23 received enough commit. move to next round.
+🔍 Node 24 checking commit: 25 out of 25
+✅ Node 24 received enough commit. move to next round.
+🔍 Node 1 checking commit: 25 out of 25
+✅ Node 1 received enough commit. move to next round.
+💍 Node 0 selected proposer: 2
+💍 Node 2 selected proposer: 2
+💍 Node 3 selected proposer: 2
+💍 Node 4 selected proposer: 2
+💍 Node 5 selected proposer: 2
+💍 Node 6 selected proposer: 2
+💍 Node 7 selected proposer: 2
+💍 Node 8 selected proposer: 2
+💍 Node 9 selected proposer: 2
+💍 Node 10 selected proposer: 2
+💍 Node 11 selected proposer: 2
+💍 Node 12 selected proposer: 2
+💍 Node 13 selected proposer: 2
+💍 Node 14 selected proposer: 2
+💍 Node 15 selected proposer: 2
+💍 Node 16 selected proposer: 2
+💍 Node 17 selected proposer: 2
+💍 Node 18 selected proposer: 2
+💍 Node 19 selected proposer: 2
+💍 Node 20 selected proposer: 2
+💍 Node 21 selected proposer: 2
+💍 Node 22 selected proposer: 2
+💍 Node 23 selected proposer: 2
+💍 Node 24 selected proposer: 2
+💍 Node 1 selected proposer: 2
+🔍 Node 0 checking preprepare: 0 out of 25
+⏳ Node 0 waiting for more preprepare.
+📍 Node 2 in propose, round: 2 pm.sequenceNumber:2 pm.currentview0
+🔍 Node 3 checking preprepare: 0 out of 25
+⏳ Node 3 waiting for more preprepare.
+🔍 Node 4 checking preprepare: 0 out of 25
+⏳ Node 4 waiting for more preprepare.
+🔍 Node 5 checking preprepare: 0 out of 25
+⏳ Node 5 waiting for more preprepare.
+🔍 Node 6 checking preprepare: 0 out of 25
+⏳ Node 6 waiting for more preprepare.
+🔍 Node 7 checking preprepare: 0 out of 25
+⏳ Node 7 waiting for more preprepare.
+🔍 Node 8 checking preprepare: 0 out of 25
+⏳ Node 8 waiting for more preprepare.
+🔍 Node 9 checking preprepare: 0 out of 25
+⏳ Node 9 waiting for more preprepare.
+🔍 Node 10 checking preprepare: 0 out of 25
+⏳ Node 10 waiting for more preprepare.
+🔍 Node 11 checking preprepare: 0 out of 25
+⏳ Node 11 waiting for more preprepare.
+🔍 Node 12 checking preprepare: 0 out of 25
+⏳ Node 12 waiting for more preprepare.
+🔍 Node 13 checking preprepare: 0 out of 25
+⏳ Node 13 waiting for more preprepare.
+🔍 Node 14 checking preprepare: 0 out of 25
+⏳ Node 14 waiting for more preprepare.
+🔍 Node 15 checking preprepare: 0 out of 25
+⏳ Node 15 waiting for more preprepare.
+🔍 Node 16 checking preprepare: 0 out of 25
+⏳ Node 16 waiting for more preprepare.
+🔍 Node 17 checking preprepare: 0 out of 25
+⏳ Node 17 waiting for more preprepare.
+🔍 Node 18 checking preprepare: 0 out of 25
+⏳ Node 18 waiting for more preprepare.
+🔍 Node 19 checking preprepare: 0 out of 25
+⏳ Node 19 waiting for more preprepare.
+🔍 Node 20 checking preprepare: 0 out of 25
+⏳ Node 20 waiting for more preprepare.
+🔍 Node 21 checking preprepare: 0 out of 25
+⏳ Node 21 waiting for more preprepare.
+🔍 Node 22 checking preprepare: 0 out of 25
+⏳ Node 22 waiting for more preprepare.
+🔍 Node 23 checking preprepare: 0 out of 25
+⏳ Node 23 waiting for more preprepare.
+🔍 Node 24 checking preprepare: 0 out of 25
+⏳ Node 24 waiting for more preprepare.
+🔍 Node 1 checking preprepare: 0 out of 25
+⏳ Node 1 waiting for more preprepare.
+🔍 Node 0 received PRE_PREPARE from proposer.
+🔍 Node 1 received PRE_PREPARE from proposer.
+🔍 Node 3 received PRE_PREPARE from proposer.
+🔍 Node 4 received PRE_PREPARE from proposer.
+🔍 Node 5 received PRE_PREPARE from proposer.
+🔍 Node 10 received PRE_PREPARE from proposer.
+🔍 Node 6 received PRE_PREPARE from proposer.
+🔍 Node 7 received PRE_PREPARE from proposer.
+🔍 Node 15 received PRE_PREPARE from proposer.
+🔍 Node 8 received PRE_PREPARE from proposer.
+🔍 Node 9 received PRE_PREPARE from proposer.
+🔍 Node 11 received PRE_PREPARE from proposer.
+🔍 Node 12 received PRE_PREPARE from proposer.
+🔍 Node 20 received PRE_PREPARE from proposer.
+🔍 Node 13 received PRE_PREPARE from proposer.
+🔍 Node 14 received PRE_PREPARE from proposer.
+🔍 Node 16 received PRE_PREPARE from proposer.
+🔍 Node 17 received PRE_PREPARE from proposer.
+🔍 Node 18 received PRE_PREPARE from proposer.
+🔍 Node 19 received PRE_PREPARE from proposer.
+🔍 Node 21 received PRE_PREPARE from proposer.
+🔍 Node 22 received PRE_PREPARE from proposer.
+🔍 Node 23 received PRE_PREPARE from proposer.
+🔍 Node 24 received PRE_PREPARE from proposer.
+🔍 Node 2 checking prepare: 0 out of 25
+⏳ Node 2 waiting for more prepare.
+🔍 Node 2 checking prepare: 0 out of 25
+⏳ Node 2 waiting for more prepare.
+🔍 Node 2 checking prepare: 0 out of 25
+⏳ Node 2 waiting for more prepare.
+🔍 Node 2 checking prepare: 0 out of 25
+⏳ Node 2 waiting for more prepare.
+🔍 Node 2 checking prepare: 0 out of 25
+⏳ Node 2 waiting for more prepare.
+🔍 Node 0 checking preprepare: 1 out of 25
+✅ Node 0 received enough preprepare. Moving to next phase.
+🔍 Node 3 checking preprepare: 1 out of 25
+✅ Node 3 received enough preprepare. Moving to next phase.
+🔍 Node 4 checking preprepare: 1 out of 25
+✅ Node 4 received enough preprepare. Moving to next phase.
+🔍 Node 5 checking preprepare: 1 out of 25
+✅ Node 5 received enough preprepare. Moving to next phase.
+🔍 Node 6 checking preprepare: 1 out of 25
+✅ Node 6 received enough preprepare. Moving to next phase.
+🔍 Node 7 checking preprepare: 1 out of 25
+✅ Node 7 received enough preprepare. Moving to next phase.
+🔍 Node 8 checking preprepare: 1 out of 25
+✅ Node 8 received enough preprepare. Moving to next phase.
+🔍 Node 9 checking preprepare: 1 out of 25
+✅ Node 9 received enough preprepare. Moving to next phase.
+🔍 Node 10 checking preprepare: 1 out of 25
+✅ Node 10 received enough preprepare. Moving to next phase.
+🔍 Node 11 checking preprepare: 1 out of 25
+✅ Node 11 received enough preprepare. Moving to next phase.
+🔍 Node 12 checking preprepare: 1 out of 25
+✅ Node 12 received enough preprepare. Moving to next phase.
+🔍 Node 13 checking preprepare: 1 out of 25
+✅ Node 13 received enough preprepare. Moving to next phase.
+🔍 Node 14 checking preprepare: 1 out of 25
+✅ Node 14 received enough preprepare. Moving to next phase.
+🔍 Node 15 checking preprepare: 1 out of 25
+✅ Node 15 received enough preprepare. Moving to next phase.
+🔍 Node 16 checking preprepare: 1 out of 25
+✅ Node 16 received enough preprepare. Moving to next phase.
+🔍 Node 17 checking preprepare: 1 out of 25
+✅ Node 17 received enough preprepare. Moving to next phase.
+🔍 Node 18 checking preprepare: 1 out of 25
+✅ Node 18 received enough preprepare. Moving to next phase.
+🔍 Node 19 checking preprepare: 1 out of 25
+✅ Node 19 received enough preprepare. Moving to next phase.
+🔍 Node 20 checking preprepare: 1 out of 25
+✅ Node 20 received enough preprepare. Moving to next phase.
+🔍 Node 21 checking preprepare: 1 out of 25
+✅ Node 21 received enough preprepare. Moving to next phase.
+🔍 Node 22 checking preprepare: 1 out of 25
+✅ Node 22 received enough preprepare. Moving to next phase.
+🔍 Node 23 checking preprepare: 1 out of 25
+✅ Node 23 received enough preprepare. Moving to next phase.
+🔍 Node 24 checking preprepare: 1 out of 25
+✅ Node 24 received enough preprepare. Moving to next phase.
+🔍 Node 1 checking preprepare: 1 out of 25
+✅ Node 1 received enough preprepare. Moving to next phase.
+🔍 Node 2 checking prepare: 0 out of 25
+⏳ Node 2 waiting for more prepare.
+⏰ Node 0 in prepare 1.2sround: 3
+⏰ Node 3 in prepare 1.2sround: 3
+⏰ Node 4 in prepare 1.2sround: 3
+⏰ Node 5 in prepare 1.2sround: 3
+⏰ Node 6 in prepare 1.2sround: 3
+⏰ Node 7 in prepare 1.2sround: 3
+⏰ Node 8 in prepare 1.2sround: 3
+⏰ Node 9 in prepare 1.2sround: 3
+⏰ Node 10 in prepare 1.2sround: 3
+⏰ Node 11 in prepare 1.2sround: 3
+⏰ Node 12 in prepare 1.2sround: 3
+⏰ Node 13 in prepare 1.2sround: 3
+⏰ Node 14 in prepare 1.2sround: 3
+⏰ Node 15 in prepare 1.2sround: 3
+⏰ Node 16 in prepare 1.2sround: 3
+⏰ Node 17 in prepare 1.2sround: 3
+⏰ Node 18 in prepare 1.2sround: 3
+⏰ Node 19 in prepare 1.2sround: 3
+⏰ Node 20 in prepare 1.2sround: 3
+⏰ Node 21 in prepare 1.2sround: 3
+⏰ Node 22 in prepare 1.2sround: 3
+⏰ Node 23 in prepare 1.2sround: 3
+⏰ Node 24 in prepare 1.2sround: 3
+⏰ Node 1 in prepare 1.2sround: 3
+🔍 Node 2 checking prepare: 0 out of 25
+⏳ Node 2 waiting for more prepare.
+🔍 Node 0 checking prepare: 24 out of 25
+✅ Node 0 received enough prepare. Moving to commit.
+🔍 Node 3 checking prepare: 24 out of 25
+✅ Node 3 received enough prepare. Moving to commit.
+🔍 Node 4 checking prepare: 24 out of 25
+✅ Node 4 received enough prepare. Moving to commit.
+🔍 Node 5 checking prepare: 24 out of 25
+✅ Node 5 received enough prepare. Moving to commit.
+🔍 Node 6 checking prepare: 24 out of 25
+✅ Node 6 received enough prepare. Moving to commit.
+🔍 Node 7 checking prepare: 24 out of 25
+✅ Node 7 received enough prepare. Moving to commit.
+🔍 Node 8 checking prepare: 24 out of 25
+✅ Node 8 received enough prepare. Moving to commit.
+🔍 Node 9 checking prepare: 24 out of 25
+✅ Node 9 received enough prepare. Moving to commit.
+🔍 Node 10 checking prepare: 24 out of 25
+✅ Node 10 received enough prepare. Moving to commit.
+🔍 Node 11 checking prepare: 24 out of 25
+✅ Node 11 received enough prepare. Moving to commit.
+🔍 Node 12 checking prepare: 24 out of 25
+✅ Node 12 received enough prepare. Moving to commit.
+🔍 Node 13 checking prepare: 24 out of 25
+✅ Node 13 received enough prepare. Moving to commit.
+🔍 Node 14 checking prepare: 24 out of 25
+✅ Node 14 received enough prepare. Moving to commit.
+🔍 Node 15 checking prepare: 24 out of 25
+✅ Node 15 received enough prepare. Moving to commit.
+🔍 Node 16 checking prepare: 24 out of 25
+✅ Node 16 received enough prepare. Moving to commit.
+🔍 Node 17 checking prepare: 24 out of 25
+✅ Node 17 received enough prepare. Moving to commit.
+🔍 Node 18 checking prepare: 24 out of 25
+✅ Node 18 received enough prepare. Moving to commit.
+🔍 Node 19 checking prepare: 24 out of 25
+✅ Node 19 received enough prepare. Moving to commit.
+🔍 Node 20 checking prepare: 24 out of 25
+✅ Node 20 received enough prepare. Moving to commit.
+🔍 Node 21 checking prepare: 24 out of 25
+✅ Node 21 received enough prepare. Moving to commit.
+🔍 Node 22 checking prepare: 24 out of 25
+✅ Node 22 received enough prepare. Moving to commit.
+🔍 Node 23 checking prepare: 24 out of 25
+✅ Node 23 received enough prepare. Moving to commit.
+🔍 Node 24 checking prepare: 24 out of 25
+✅ Node 24 received enough prepare. Moving to commit.
+🔍 Node 1 checking prepare: 24 out of 25
+✅ Node 1 received enough prepare. Moving to commit.
+🔍 Node 2 checking prepare: 24 out of 25
+✅ Node 2 received enough prepare. Moving to commit.
+📤 Node 0 sent COMMIT for round 3pm.sequenceNumber: 21.4s
+📤 Node 3 sent COMMIT for round 3pm.sequenceNumber: 21.4s
+📤 Node 4 sent COMMIT for round 3pm.sequenceNumber: 21.4s
+📤 Node 5 sent COMMIT for round 3pm.sequenceNumber: 21.4s
+📤 Node 6 sent COMMIT for round 3pm.sequenceNumber: 21.4s
+📤 Node 7 sent COMMIT for round 3pm.sequenceNumber: 21.4s
+📤 Node 8 sent COMMIT for round 3pm.sequenceNumber: 21.4s
+📤 Node 9 sent COMMIT for round 3pm.sequenceNumber: 21.4s
+📤 Node 10 sent COMMIT for round 3pm.sequenceNumber: 21.4s
+📤 Node 11 sent COMMIT for round 3pm.sequenceNumber: 21.4s
+📤 Node 12 sent COMMIT for round 3pm.sequenceNumber: 21.4s
+📤 Node 13 sent COMMIT for round 3pm.sequenceNumber: 21.4s
+📤 Node 14 sent COMMIT for round 3pm.sequenceNumber: 21.4s
+📤 Node 15 sent COMMIT for round 3pm.sequenceNumber: 21.4s
+📤 Node 16 sent COMMIT for round 3pm.sequenceNumber: 21.4s
+📤 Node 17 sent COMMIT for round 3pm.sequenceNumber: 21.4s
+📤 Node 18 sent COMMIT for round 3pm.sequenceNumber: 21.4s
+📤 Node 19 sent COMMIT for round 3pm.sequenceNumber: 21.4s
+📤 Node 20 sent COMMIT for round 3pm.sequenceNumber: 21.4s
+📤 Node 21 sent COMMIT for round 3pm.sequenceNumber: 21.4s
+📤 Node 22 sent COMMIT for round 3pm.sequenceNumber: 21.4s
+📤 Node 23 sent COMMIT for round 3pm.sequenceNumber: 21.4s
+📤 Node 24 sent COMMIT for round 3pm.sequenceNumber: 21.4s
+📤 Node 1 sent COMMIT for round 3pm.sequenceNumber: 21.4s
+📤 Node 2 sent COMMIT for round 3pm.sequenceNumber: 21.4s
+🔍 Node 0 checking commit: 25 out of 25
+✅ Node 0 received enough commit. move to next round.
+🔍 Node 3 checking commit: 25 out of 25
+✅ Node 3 received enough commit. move to next round.
+🔍 Node 4 checking commit: 25 out of 25
+✅ Node 4 received enough commit. move to next round.
+🔍 Node 5 checking commit: 25 out of 25
+✅ Node 5 received enough commit. move to next round.
+🔍 Node 6 checking commit: 25 out of 25
+✅ Node 6 received enough commit. move to next round.
+🔍 Node 7 checking commit: 25 out of 25
+✅ Node 7 received enough commit. move to next round.
+🔍 Node 8 checking commit: 25 out of 25
+✅ Node 8 received enough commit. move to next round.
+🔍 Node 9 checking commit: 25 out of 25
+✅ Node 9 received enough commit. move to next round.
+🔍 Node 10 checking commit: 25 out of 25
+✅ Node 10 received enough commit. move to next round.
+🔍 Node 11 checking commit: 25 out of 25
+✅ Node 11 received enough commit. move to next round.
+🔍 Node 12 checking commit: 25 out of 25
+✅ Node 12 received enough commit. move to next round.
+🔍 Node 13 checking commit: 25 out of 25
+✅ Node 13 received enough commit. move to next round.
+🔍 Node 14 checking commit: 25 out of 25
+✅ Node 14 received enough commit. move to next round.
+🔍 Node 15 checking commit: 25 out of 25
+✅ Node 15 received enough commit. move to next round.
+🔍 Node 16 checking commit: 25 out of 25
+✅ Node 16 received enough commit. move to next round.
+🔍 Node 17 checking commit: 25 out of 25
+✅ Node 17 received enough commit. move to next round.
+🔍 Node 18 checking commit: 25 out of 25
+✅ Node 18 received enough commit. move to next round.
+🔍 Node 19 checking commit: 25 out of 25
+✅ Node 19 received enough commit. move to next round.
+🔍 Node 20 checking commit: 25 out of 25
+✅ Node 20 received enough commit. move to next round.
+🔍 Node 21 checking commit: 25 out of 25
+✅ Node 21 received enough commit. move to next round.
+🔍 Node 22 checking commit: 25 out of 25
+✅ Node 22 received enough commit. move to next round.
+🔍 Node 23 checking commit: 25 out of 25
+✅ Node 23 received enough commit. move to next round.
+🔍 Node 24 checking commit: 25 out of 25
+✅ Node 24 received enough commit. move to next round.
+🔍 Node 1 checking commit: 25 out of 25
+✅ Node 1 received enough commit. move to next round.
+🔍 Node 2 checking commit: 25 out of 25
+✅ Node 2 received enough commit. move to next round.
+💍 Node 0 selected proposer: 3
+💍 Node 3 selected proposer: 3
+💍 Node 4 selected proposer: 3
+💍 Node 5 selected proposer: 3
+💍 Node 6 selected proposer: 3
+💍 Node 7 selected proposer: 3
+💍 Node 8 selected proposer: 3
+💍 Node 9 selected proposer: 3
+💍 Node 10 selected proposer: 3
+💍 Node 11 selected proposer: 3
+💍 Node 12 selected proposer: 3
+💍 Node 13 selected proposer: 3
+💍 Node 14 selected proposer: 3
+💍 Node 15 selected proposer: 3
+💍 Node 16 selected proposer: 3
+💍 Node 17 selected proposer: 3
+💍 Node 18 selected proposer: 3
+💍 Node 19 selected proposer: 3
+💍 Node 20 selected proposer: 3
+💍 Node 21 selected proposer: 3
+💍 Node 22 selected proposer: 3
+💍 Node 23 selected proposer: 3
+💍 Node 24 selected proposer: 3
+💍 Node 1 selected proposer: 3
+💍 Node 2 selected proposer: 3
+🔍 Node 0 checking preprepare: 0 out of 25
+⏳ Node 0 waiting for more preprepare.
+📍 Node 3 in propose, round: 3 pm.sequenceNumber:3 pm.currentview0
+🔍 Node 4 checking preprepare: 0 out of 25
+⏳ Node 4 waiting for more preprepare.
+🔍 Node 5 checking preprepare: 0 out of 25
+⏳ Node 5 waiting for more preprepare.
+🔍 Node 6 checking preprepare: 0 out of 25
+⏳ Node 6 waiting for more preprepare.
+🔍 Node 7 checking preprepare: 0 out of 25
+⏳ Node 7 waiting for more preprepare.
+🔍 Node 8 checking preprepare: 0 out of 25
+⏳ Node 8 waiting for more preprepare.
+🔍 Node 9 checking preprepare: 0 out of 25
+⏳ Node 9 waiting for more preprepare.
+🔍 Node 10 checking preprepare: 0 out of 25
+⏳ Node 10 waiting for more preprepare.
+🔍 Node 11 checking preprepare: 0 out of 25
+⏳ Node 11 waiting for more preprepare.
+🔍 Node 12 checking preprepare: 0 out of 25
+⏳ Node 12 waiting for more preprepare.
+🔍 Node 13 checking preprepare: 0 out of 25
+⏳ Node 13 waiting for more preprepare.
+🔍 Node 14 checking preprepare: 0 out of 25
+⏳ Node 14 waiting for more preprepare.
+🔍 Node 15 checking preprepare: 0 out of 25
+⏳ Node 15 waiting for more preprepare.
+🔍 Node 16 checking preprepare: 0 out of 25
+⏳ Node 16 waiting for more preprepare.
+🔍 Node 17 checking preprepare: 0 out of 25
+⏳ Node 17 waiting for more preprepare.
+🔍 Node 18 checking preprepare: 0 out of 25
+⏳ Node 18 waiting for more preprepare.
+🔍 Node 19 checking preprepare: 0 out of 25
+⏳ Node 19 waiting for more preprepare.
+🔍 Node 20 checking preprepare: 0 out of 25
+⏳ Node 20 waiting for more preprepare.
+🔍 Node 21 checking preprepare: 0 out of 25
+⏳ Node 21 waiting for more preprepare.
+🔍 Node 22 checking preprepare: 0 out of 25
+⏳ Node 22 waiting for more preprepare.
+🔍 Node 23 checking preprepare: 0 out of 25
+⏳ Node 23 waiting for more preprepare.
+🔍 Node 24 checking preprepare: 0 out of 25
+⏳ Node 24 waiting for more preprepare.
+🔍 Node 1 checking preprepare: 0 out of 25
+⏳ Node 1 waiting for more preprepare.
+🔍 Node 2 checking preprepare: 0 out of 25
+⏳ Node 2 waiting for more preprepare.
+🔍 Node 0 received PRE_PREPARE from proposer.
+🔍 Node 1 received PRE_PREPARE from proposer.
+🔍 Node 2 received PRE_PREPARE from proposer.
+🔍 Node 4 received PRE_PREPARE from proposer.
+🔍 Node 5 received PRE_PREPARE from proposer.
+🔍 Node 10 received PRE_PREPARE from proposer.
+🔍 Node 6 received PRE_PREPARE from proposer.
+🔍 Node 7 received PRE_PREPARE from proposer.
+🔍 Node 15 received PRE_PREPARE from proposer.
+🔍 Node 8 received PRE_PREPARE from proposer.
+🔍 Node 9 received PRE_PREPARE from proposer.
+🔍 Node 11 received PRE_PREPARE from proposer.
+🔍 Node 12 received PRE_PREPARE from proposer.
+🔍 Node 20 received PRE_PREPARE from proposer.
+🔍 Node 13 received PRE_PREPARE from proposer.
+🔍 Node 14 received PRE_PREPARE from proposer.
+🔍 Node 16 received PRE_PREPARE from proposer.
+🔍 Node 17 received PRE_PREPARE from proposer.
+🔍 Node 18 received PRE_PREPARE from proposer.
+🔍 Node 19 received PRE_PREPARE from proposer.
+🔍 Node 21 received PRE_PREPARE from proposer.
+🔍 Node 22 received PRE_PREPARE from proposer.
+🔍 Node 23 received PRE_PREPARE from proposer.
+🔍 Node 24 received PRE_PREPARE from proposer.
+🔍 Node 3 checking prepare: 0 out of 25
+⏳ Node 3 waiting for more prepare.
+🔍 Node 3 checking prepare: 0 out of 25
+⏳ Node 3 waiting for more prepare.
+🔍 Node 3 checking prepare: 0 out of 25
+⏳ Node 3 waiting for more prepare.
+🔍 Node 3 checking prepare: 0 out of 25
+⏳ Node 3 waiting for more prepare.
+🔍 Node 3 checking prepare: 0 out of 25
+⏳ Node 3 waiting for more prepare.
+🔍 Node 0 checking preprepare: 1 out of 25
+✅ Node 0 received enough preprepare. Moving to next phase.
+🔍 Node 4 checking preprepare: 1 out of 25
+✅ Node 4 received enough preprepare. Moving to next phase.
+🔍 Node 5 checking preprepare: 1 out of 25
+✅ Node 5 received enough preprepare. Moving to next phase.
+🔍 Node 6 checking preprepare: 1 out of 25
+✅ Node 6 received enough preprepare. Moving to next phase.
+🔍 Node 7 checking preprepare: 1 out of 25
+✅ Node 7 received enough preprepare. Moving to next phase.
+🔍 Node 8 checking preprepare: 1 out of 25
+✅ Node 8 received enough preprepare. Moving to next phase.
+🔍 Node 9 checking preprepare: 1 out of 25
+✅ Node 9 received enough preprepare. Moving to next phase.
+🔍 Node 10 checking preprepare: 1 out of 25
+✅ Node 10 received enough preprepare. Moving to next phase.
+🔍 Node 11 checking preprepare: 1 out of 25
+✅ Node 11 received enough preprepare. Moving to next phase.
+🔍 Node 12 checking preprepare: 1 out of 25
+✅ Node 12 received enough preprepare. Moving to next phase.
+🔍 Node 13 checking preprepare: 1 out of 25
+✅ Node 13 received enough preprepare. Moving to next phase.
+🔍 Node 14 checking preprepare: 1 out of 25
+✅ Node 14 received enough preprepare. Moving to next phase.
+🔍 Node 15 checking preprepare: 1 out of 25
+✅ Node 15 received enough preprepare. Moving to next phase.
+🔍 Node 16 checking preprepare: 1 out of 25
+✅ Node 16 received enough preprepare. Moving to next phase.
+🔍 Node 17 checking preprepare: 1 out of 25
+✅ Node 17 received enough preprepare. Moving to next phase.
+🔍 Node 18 checking preprepare: 1 out of 25
+✅ Node 18 received enough preprepare. Moving to next phase.
+🔍 Node 19 checking preprepare: 1 out of 25
+✅ Node 19 received enough preprepare. Moving to next phase.
+🔍 Node 20 checking preprepare: 1 out of 25
+✅ Node 20 received enough preprepare. Moving to next phase.
+🔍 Node 21 checking preprepare: 1 out of 25
+✅ Node 21 received enough preprepare. Moving to next phase.
+🔍 Node 22 checking preprepare: 1 out of 25
+✅ Node 22 received enough preprepare. Moving to next phase.
+🔍 Node 23 checking preprepare: 1 out of 25
+✅ Node 23 received enough preprepare. Moving to next phase.
+🔍 Node 24 checking preprepare: 1 out of 25
+✅ Node 24 received enough preprepare. Moving to next phase.
+🔍 Node 1 checking preprepare: 1 out of 25
+✅ Node 1 received enough preprepare. Moving to next phase.
+🔍 Node 2 checking preprepare: 1 out of 25
+✅ Node 2 received enough preprepare. Moving to next phase.
+🔍 Node 3 checking prepare: 0 out of 25
+⏳ Node 3 waiting for more prepare.
+⏰ Node 0 in prepare 1.2sround: 4
+⏰ Node 4 in prepare 1.2sround: 4
+⏰ Node 5 in prepare 1.2sround: 4
+⏰ Node 6 in prepare 1.2sround: 4
+⏰ Node 7 in prepare 1.2sround: 4
+⏰ Node 8 in prepare 1.2sround: 4
+⏰ Node 9 in prepare 1.2sround: 4
+⏰ Node 10 in prepare 1.2sround: 4
+⏰ Node 11 in prepare 1.2sround: 4
+⏰ Node 12 in prepare 1.2sround: 4
+⏰ Node 13 in prepare 1.2sround: 4
+⏰ Node 14 in prepare 1.2sround: 4
+⏰ Node 15 in prepare 1.2sround: 4
+⏰ Node 16 in prepare 1.2sround: 4
+⏰ Node 17 in prepare 1.2sround: 4
+⏰ Node 18 in prepare 1.2sround: 4
+⏰ Node 19 in prepare 1.2sround: 4
+⏰ Node 20 in prepare 1.2sround: 4
+⏰ Node 21 in prepare 1.2sround: 4
+⏰ Node 22 in prepare 1.2sround: 4
+⏰ Node 23 in prepare 1.2sround: 4
+⏰ Node 24 in prepare 1.2sround: 4
+⏰ Node 1 in prepare 1.2sround: 4
+⏰ Node 2 in prepare 1.2sround: 4
+🔍 Node 3 checking prepare: 0 out of 25
+⏳ Node 3 waiting for more prepare.
+🔍 Node 0 checking prepare: 24 out of 25
+✅ Node 0 received enough prepare. Moving to commit.
+🔍 Node 4 checking prepare: 24 out of 25
+✅ Node 4 received enough prepare. Moving to commit.
+🔍 Node 5 checking prepare: 24 out of 25
+✅ Node 5 received enough prepare. Moving to commit.
+🔍 Node 6 checking prepare: 24 out of 25
+✅ Node 6 received enough prepare. Moving to commit.
+🔍 Node 7 checking prepare: 24 out of 25
+✅ Node 7 received enough prepare. Moving to commit.
+🔍 Node 8 checking prepare: 24 out of 25
+✅ Node 8 received enough prepare. Moving to commit.
+🔍 Node 9 checking prepare: 24 out of 25
+✅ Node 9 received enough prepare. Moving to commit.
+🔍 Node 10 checking prepare: 24 out of 25
+✅ Node 10 received enough prepare. Moving to commit.
+🔍 Node 11 checking prepare: 24 out of 25
+✅ Node 11 received enough prepare. Moving to commit.
+🔍 Node 12 checking prepare: 24 out of 25
+✅ Node 12 received enough prepare. Moving to commit.
+🔍 Node 13 checking prepare: 24 out of 25
+✅ Node 13 received enough prepare. Moving to commit.
+🔍 Node 14 checking prepare: 24 out of 25
+✅ Node 14 received enough prepare. Moving to commit.
+🔍 Node 15 checking prepare: 24 out of 25
+✅ Node 15 received enough prepare. Moving to commit.
+🔍 Node 16 checking prepare: 24 out of 25
+✅ Node 16 received enough prepare. Moving to commit.
+🔍 Node 17 checking prepare: 24 out of 25
+✅ Node 17 received enough prepare. Moving to commit.
+🔍 Node 18 checking prepare: 24 out of 25
+✅ Node 18 received enough prepare. Moving to commit.
+🔍 Node 19 checking prepare: 24 out of 25
+✅ Node 19 received enough prepare. Moving to commit.
+🔍 Node 20 checking prepare: 24 out of 25
+✅ Node 20 received enough prepare. Moving to commit.
+🔍 Node 21 checking prepare: 24 out of 25
+✅ Node 21 received enough prepare. Moving to commit.
+🔍 Node 22 checking prepare: 24 out of 25
+✅ Node 22 received enough prepare. Moving to commit.
+🔍 Node 23 checking prepare: 24 out of 25
+✅ Node 23 received enough prepare. Moving to commit.
+🔍 Node 24 checking prepare: 24 out of 25
+✅ Node 24 received enough prepare. Moving to commit.
+🔍 Node 1 checking prepare: 24 out of 25
+✅ Node 1 received enough prepare. Moving to commit.
+🔍 Node 2 checking prepare: 24 out of 25
+✅ Node 2 received enough prepare. Moving to commit.
+🔍 Node 3 checking prepare: 24 out of 25
+✅ Node 3 received enough prepare. Moving to commit.
+📤 Node 0 sent COMMIT for round 4pm.sequenceNumber: 31.4s
+📤 Node 4 sent COMMIT for round 4pm.sequenceNumber: 31.4s
+📤 Node 5 sent COMMIT for round 4pm.sequenceNumber: 31.4s
+📤 Node 6 sent COMMIT for round 4pm.sequenceNumber: 31.4s
+📤 Node 7 sent COMMIT for round 4pm.sequenceNumber: 31.4s
+📤 Node 8 sent COMMIT for round 4pm.sequenceNumber: 31.4s
+📤 Node 9 sent COMMIT for round 4pm.sequenceNumber: 31.4s
+📤 Node 10 sent COMMIT for round 4pm.sequenceNumber: 31.4s
+📤 Node 11 sent COMMIT for round 4pm.sequenceNumber: 31.4s
+📤 Node 12 sent COMMIT for round 4pm.sequenceNumber: 31.4s
+📤 Node 13 sent COMMIT for round 4pm.sequenceNumber: 31.4s
+📤 Node 14 sent COMMIT for round 4pm.sequenceNumber: 31.4s
+📤 Node 15 sent COMMIT for round 4pm.sequenceNumber: 31.4s
+📤 Node 16 sent COMMIT for round 4pm.sequenceNumber: 31.4s
+📤 Node 17 sent COMMIT for round 4pm.sequenceNumber: 31.4s
+📤 Node 18 sent COMMIT for round 4pm.sequenceNumber: 31.4s
+📤 Node 19 sent COMMIT for round 4pm.sequenceNumber: 31.4s
+📤 Node 20 sent COMMIT for round 4pm.sequenceNumber: 31.4s
+📤 Node 21 sent COMMIT for round 4pm.sequenceNumber: 31.4s
+📤 Node 22 sent COMMIT for round 4pm.sequenceNumber: 31.4s
+📤 Node 23 sent COMMIT for round 4pm.sequenceNumber: 31.4s
+📤 Node 24 sent COMMIT for round 4pm.sequenceNumber: 31.4s
+📤 Node 1 sent COMMIT for round 4pm.sequenceNumber: 31.4s
+📤 Node 2 sent COMMIT for round 4pm.sequenceNumber: 31.4s
+📤 Node 3 sent COMMIT for round 4pm.sequenceNumber: 31.4s
+🔍 Node 0 checking commit: 25 out of 25
+✅ Node 0 received enough commit. move to next round.
+🔍 Node 4 checking commit: 25 out of 25
+✅ Node 4 received enough commit. move to next round.
+🔍 Node 5 checking commit: 25 out of 25
+✅ Node 5 received enough commit. move to next round.
+🔍 Node 6 checking commit: 25 out of 25
+✅ Node 6 received enough commit. move to next round.
+🔍 Node 7 checking commit: 25 out of 25
+✅ Node 7 received enough commit. move to next round.
+🔍 Node 8 checking commit: 25 out of 25
+✅ Node 8 received enough commit. move to next round.
+🔍 Node 9 checking commit: 25 out of 25
+✅ Node 9 received enough commit. move to next round.
+🔍 Node 10 checking commit: 25 out of 25
+✅ Node 10 received enough commit. move to next round.
+🔍 Node 11 checking commit: 25 out of 25
+✅ Node 11 received enough commit. move to next round.
+🔍 Node 12 checking commit: 25 out of 25
+✅ Node 12 received enough commit. move to next round.
+🔍 Node 13 checking commit: 25 out of 25
+✅ Node 13 received enough commit. move to next round.
+🔍 Node 14 checking commit: 25 out of 25
+✅ Node 14 received enough commit. move to next round.
+🔍 Node 15 checking commit: 25 out of 25
+✅ Node 15 received enough commit. move to next round.
+🔍 Node 16 checking commit: 25 out of 25
+✅ Node 16 received enough commit. move to next round.
+🔍 Node 17 checking commit: 25 out of 25
+✅ Node 17 received enough commit. move to next round.
+🔍 Node 18 checking commit: 25 out of 25
+✅ Node 18 received enough commit. move to next round.
+🔍 Node 19 checking commit: 25 out of 25
+✅ Node 19 received enough commit. move to next round.
+🔍 Node 20 checking commit: 25 out of 25
+✅ Node 20 received enough commit. move to next round.
+🔍 Node 21 checking commit: 25 out of 25
+✅ Node 21 received enough commit. move to next round.
+🔍 Node 22 checking commit: 25 out of 25
+✅ Node 22 received enough commit. move to next round.
+🔍 Node 23 checking commit: 25 out of 25
+✅ Node 23 received enough commit. move to next round.
+🔍 Node 24 checking commit: 25 out of 25
+✅ Node 24 received enough commit. move to next round.
+🔍 Node 1 checking commit: 25 out of 25
+✅ Node 1 received enough commit. move to next round.
+🔍 Node 2 checking commit: 25 out of 25
+✅ Node 2 received enough commit. move to next round.
+🔍 Node 3 checking commit: 25 out of 25
+✅ Node 3 received enough commit. move to next round.
+💍 Node 0 selected proposer: 4
+💍 Node 4 selected proposer: 4
+💍 Node 5 selected proposer: 4
+💍 Node 6 selected proposer: 4
+💍 Node 7 selected proposer: 4
+💍 Node 8 selected proposer: 4
+💍 Node 9 selected proposer: 4
+💍 Node 10 selected proposer: 4
+💍 Node 11 selected proposer: 4
+💍 Node 12 selected proposer: 4
+💍 Node 13 selected proposer: 4
+💍 Node 14 selected proposer: 4
+💍 Node 15 selected proposer: 4
+💍 Node 16 selected proposer: 4
+💍 Node 17 selected proposer: 4
+💍 Node 18 selected proposer: 4
+💍 Node 19 selected proposer: 4
+💍 Node 20 selected proposer: 4
+💍 Node 21 selected proposer: 4
+💍 Node 22 selected proposer: 4
+💍 Node 23 selected proposer: 4
+💍 Node 24 selected proposer: 4
+💍 Node 1 selected proposer: 4
+💍 Node 2 selected proposer: 4
+💍 Node 3 selected proposer: 4
+🔍 Node 0 checking preprepare: 0 out of 25
+⏳ Node 0 waiting for more preprepare.
+📍 Node 4 in propose, round: 4 pm.sequenceNumber:4 pm.currentview0
+🔍 Node 5 checking preprepare: 0 out of 25
+⏳ Node 5 waiting for more preprepare.
+🔍 Node 6 checking preprepare: 0 out of 25
+⏳ Node 6 waiting for more preprepare.
+🔍 Node 7 checking preprepare: 0 out of 25
+⏳ Node 7 waiting for more preprepare.
+🔍 Node 8 checking preprepare: 0 out of 25
+⏳ Node 8 waiting for more preprepare.
+🔍 Node 9 checking preprepare: 0 out of 25
+⏳ Node 9 waiting for more preprepare.
+🔍 Node 10 checking preprepare: 0 out of 25
+⏳ Node 10 waiting for more preprepare.
+🔍 Node 11 checking preprepare: 0 out of 25
+⏳ Node 11 waiting for more preprepare.
+🔍 Node 12 checking preprepare: 0 out of 25
+⏳ Node 12 waiting for more preprepare.
+🔍 Node 13 checking preprepare: 0 out of 25
+⏳ Node 13 waiting for more preprepare.
+🔍 Node 14 checking preprepare: 0 out of 25
+⏳ Node 14 waiting for more preprepare.
+🔍 Node 15 checking preprepare: 0 out of 25
+⏳ Node 15 waiting for more preprepare.
+🔍 Node 16 checking preprepare: 0 out of 25
+⏳ Node 16 waiting for more preprepare.
+🔍 Node 17 checking preprepare: 0 out of 25
+⏳ Node 17 waiting for more preprepare.
+🔍 Node 18 checking preprepare: 0 out of 25
+⏳ Node 18 waiting for more preprepare.
+🔍 Node 19 checking preprepare: 0 out of 25
+⏳ Node 19 waiting for more preprepare.
+🔍 Node 20 checking preprepare: 0 out of 25
+⏳ Node 20 waiting for more preprepare.
+🔍 Node 21 checking preprepare: 0 out of 25
+⏳ Node 21 waiting for more preprepare.
+🔍 Node 22 checking preprepare: 0 out of 25
+⏳ Node 22 waiting for more preprepare.
+🔍 Node 23 checking preprepare: 0 out of 25
+⏳ Node 23 waiting for more preprepare.
+🔍 Node 24 checking preprepare: 0 out of 25
+⏳ Node 24 waiting for more preprepare.
+🔍 Node 1 checking preprepare: 0 out of 25
+⏳ Node 1 waiting for more preprepare.
+🔍 Node 2 checking preprepare: 0 out of 25
+⏳ Node 2 waiting for more preprepare.
+🔍 Node 3 checking preprepare: 0 out of 25
+⏳ Node 3 waiting for more preprepare.
+🔍 Node 0 received PRE_PREPARE from proposer.
+🔍 Node 1 received PRE_PREPARE from proposer.
+🔍 Node 2 received PRE_PREPARE from proposer.
+🔍 Node 3 received PRE_PREPARE from proposer.
+🔍 Node 5 received PRE_PREPARE from proposer.
+🔍 Node 10 received PRE_PREPARE from proposer.
+🔍 Node 6 received PRE_PREPARE from proposer.
+🔍 Node 7 received PRE_PREPARE from proposer.
+🔍 Node 15 received PRE_PREPARE from proposer.
+🔍 Node 8 received PRE_PREPARE from proposer.
+🔍 Node 9 received PRE_PREPARE from proposer.
+🔍 Node 11 received PRE_PREPARE from proposer.
+🔍 Node 12 received PRE_PREPARE from proposer.
+🔍 Node 20 received PRE_PREPARE from proposer.
+🔍 Node 13 received PRE_PREPARE from proposer.
+🔍 Node 14 received PRE_PREPARE from proposer.
+🔍 Node 16 received PRE_PREPARE from proposer.
+🔍 Node 17 received PRE_PREPARE from proposer.
+🔍 Node 18 received PRE_PREPARE from proposer.
+🔍 Node 19 received PRE_PREPARE from proposer.
+🔍 Node 21 received PRE_PREPARE from proposer.
+🔍 Node 22 received PRE_PREPARE from proposer.
+🔍 Node 23 received PRE_PREPARE from proposer.
+🔍 Node 24 received PRE_PREPARE from proposer.
+🔍 Node 4 checking prepare: 0 out of 25
+⏳ Node 4 waiting for more prepare.
+🔍 Node 4 checking prepare: 0 out of 25
+⏳ Node 4 waiting for more prepare.
+🔍 Node 4 checking prepare: 0 out of 25
+⏳ Node 4 waiting for more prepare.
+🔍 Node 4 checking prepare: 0 out of 25
+⏳ Node 4 waiting for more prepare.
+🔍 Node 4 checking prepare: 0 out of 25
+⏳ Node 4 waiting for more prepare.
+🔍 Node 0 checking preprepare: 1 out of 25
+✅ Node 0 received enough preprepare. Moving to next phase.
+🔍 Node 5 checking preprepare: 1 out of 25
+✅ Node 5 received enough preprepare. Moving to next phase.
+🔍 Node 6 checking preprepare: 1 out of 25
+✅ Node 6 received enough preprepare. Moving to next phase.
+🔍 Node 7 checking preprepare: 1 out of 25
+✅ Node 7 received enough preprepare. Moving to next phase.
+🔍 Node 8 checking preprepare: 1 out of 25
+✅ Node 8 received enough preprepare. Moving to next phase.
+🔍 Node 9 checking preprepare: 1 out of 25
+✅ Node 9 received enough preprepare. Moving to next phase.
+🔍 Node 10 checking preprepare: 1 out of 25
+✅ Node 10 received enough preprepare. Moving to next phase.
+🔍 Node 11 checking preprepare: 1 out of 25
+✅ Node 11 received enough preprepare. Moving to next phase.
+🔍 Node 12 checking preprepare: 1 out of 25
+✅ Node 12 received enough preprepare. Moving to next phase.
+🔍 Node 13 checking preprepare: 1 out of 25
+✅ Node 13 received enough preprepare. Moving to next phase.
+🔍 Node 14 checking preprepare: 1 out of 25
+✅ Node 14 received enough preprepare. Moving to next phase.
+🔍 Node 15 checking preprepare: 1 out of 25
+✅ Node 15 received enough preprepare. Moving to next phase.
+🔍 Node 16 checking preprepare: 1 out of 25
+✅ Node 16 received enough preprepare. Moving to next phase.
+🔍 Node 17 checking preprepare: 1 out of 25
+✅ Node 17 received enough preprepare. Moving to next phase.
+🔍 Node 18 checking preprepare: 1 out of 25
+✅ Node 18 received enough preprepare. Moving to next phase.
+🔍 Node 19 checking preprepare: 1 out of 25
+✅ Node 19 received enough preprepare. Moving to next phase.
+🔍 Node 20 checking preprepare: 1 out of 25
+✅ Node 20 received enough preprepare. Moving to next phase.
+🔍 Node 21 checking preprepare: 1 out of 25
+✅ Node 21 received enough preprepare. Moving to next phase.
+🔍 Node 22 checking preprepare: 1 out of 25
+✅ Node 22 received enough preprepare. Moving to next phase.
+🔍 Node 23 checking preprepare: 1 out of 25
+✅ Node 23 received enough preprepare. Moving to next phase.
+🔍 Node 24 checking preprepare: 1 out of 25
+✅ Node 24 received enough preprepare. Moving to next phase.
+🔍 Node 1 checking preprepare: 1 out of 25
+✅ Node 1 received enough preprepare. Moving to next phase.
+🔍 Node 2 checking preprepare: 1 out of 25
+✅ Node 2 received enough preprepare. Moving to next phase.
+🔍 Node 3 checking preprepare: 1 out of 25
+✅ Node 3 received enough preprepare. Moving to next phase.
+🔍 Node 4 checking prepare: 0 out of 25
+⏳ Node 4 waiting for more prepare.
+⏰ Node 0 in prepare 1.2sround: 5
+⏰ Node 5 in prepare 1.2sround: 5
+⏰ Node 6 in prepare 1.2sround: 5
+⏰ Node 7 in prepare 1.2sround: 5
+⏰ Node 8 in prepare 1.2sround: 5
+⏰ Node 9 in prepare 1.2sround: 5
+⏰ Node 10 in prepare 1.2sround: 5
+⏰ Node 11 in prepare 1.2sround: 5
+⏰ Node 12 in prepare 1.2sround: 5
+⏰ Node 13 in prepare 1.2sround: 5
+⏰ Node 14 in prepare 1.2sround: 5
+⏰ Node 15 in prepare 1.2sround: 5
+⏰ Node 16 in prepare 1.2sround: 5
+⏰ Node 17 in prepare 1.2sround: 5
+⏰ Node 18 in prepare 1.2sround: 5
+⏰ Node 19 in prepare 1.2sround: 5
+⏰ Node 20 in prepare 1.2sround: 5
+⏰ Node 21 in prepare 1.2sround: 5
+⏰ Node 22 in prepare 1.2sround: 5
+⏰ Node 23 in prepare 1.2sround: 5
+⏰ Node 24 in prepare 1.2sround: 5
+⏰ Node 1 in prepare 1.2sround: 5
+⏰ Node 2 in prepare 1.2sround: 5
+⏰ Node 3 in prepare 1.2sround: 5
+🔍 Node 4 checking prepare: 0 out of 25
+⏳ Node 4 waiting for more prepare.
+🔍 Node 0 checking prepare: 24 out of 25
+✅ Node 0 received enough prepare. Moving to commit.
+🔍 Node 5 checking prepare: 24 out of 25
+✅ Node 5 received enough prepare. Moving to commit.
+🔍 Node 6 checking prepare: 24 out of 25
+✅ Node 6 received enough prepare. Moving to commit.
+🔍 Node 7 checking prepare: 24 out of 25
+✅ Node 7 received enough prepare. Moving to commit.
+🔍 Node 8 checking prepare: 24 out of 25
+✅ Node 8 received enough prepare. Moving to commit.
+🔍 Node 9 checking prepare: 24 out of 25
+✅ Node 9 received enough prepare. Moving to commit.
+🔍 Node 10 checking prepare: 24 out of 25
+✅ Node 10 received enough prepare. Moving to commit.
+🔍 Node 11 checking prepare: 24 out of 25
+✅ Node 11 received enough prepare. Moving to commit.
+🔍 Node 12 checking prepare: 24 out of 25
+✅ Node 12 received enough prepare. Moving to commit.
+🔍 Node 13 checking prepare: 24 out of 25
+✅ Node 13 received enough prepare. Moving to commit.
+🔍 Node 14 checking prepare: 24 out of 25
+✅ Node 14 received enough prepare. Moving to commit.
+🔍 Node 15 checking prepare: 24 out of 25
+✅ Node 15 received enough prepare. Moving to commit.
+🔍 Node 16 checking prepare: 24 out of 25
+✅ Node 16 received enough prepare. Moving to commit.
+🔍 Node 17 checking prepare: 24 out of 25
+✅ Node 17 received enough prepare. Moving to commit.
+🔍 Node 18 checking prepare: 24 out of 25
+✅ Node 18 received enough prepare. Moving to commit.
+🔍 Node 19 checking prepare: 24 out of 25
+✅ Node 19 received enough prepare. Moving to commit.
+🔍 Node 20 checking prepare: 24 out of 25
+✅ Node 20 received enough prepare. Moving to commit.
+🔍 Node 21 checking prepare: 24 out of 25
+✅ Node 21 received enough prepare. Moving to commit.
+🔍 Node 22 checking prepare: 24 out of 25
+✅ Node 22 received enough prepare. Moving to commit.
+🔍 Node 23 checking prepare: 24 out of 25
+✅ Node 23 received enough prepare. Moving to commit.
+🔍 Node 24 checking prepare: 24 out of 25
+✅ Node 24 received enough prepare. Moving to commit.
+🔍 Node 1 checking prepare: 24 out of 25
+✅ Node 1 received enough prepare. Moving to commit.
+🔍 Node 2 checking prepare: 24 out of 25
+✅ Node 2 received enough prepare. Moving to commit.
+🔍 Node 3 checking prepare: 24 out of 25
+✅ Node 3 received enough prepare. Moving to commit.
+🔍 Node 4 checking prepare: 24 out of 25
+✅ Node 4 received enough prepare. Moving to commit.
+📤 Node 0 sent COMMIT for round 5pm.sequenceNumber: 41.4s
+📤 Node 5 sent COMMIT for round 5pm.sequenceNumber: 41.4s
+📤 Node 6 sent COMMIT for round 5pm.sequenceNumber: 41.4s
+📤 Node 7 sent COMMIT for round 5pm.sequenceNumber: 41.4s
+📤 Node 8 sent COMMIT for round 5pm.sequenceNumber: 41.4s
+📤 Node 9 sent COMMIT for round 5pm.sequenceNumber: 41.4s
+📤 Node 10 sent COMMIT for round 5pm.sequenceNumber: 41.4s
+📤 Node 11 sent COMMIT for round 5pm.sequenceNumber: 41.4s
+📤 Node 12 sent COMMIT for round 5pm.sequenceNumber: 41.4s
+📤 Node 13 sent COMMIT for round 5pm.sequenceNumber: 41.4s
+📤 Node 14 sent COMMIT for round 5pm.sequenceNumber: 41.4s
+📤 Node 15 sent COMMIT for round 5pm.sequenceNumber: 41.4s
+📤 Node 16 sent COMMIT for round 5pm.sequenceNumber: 41.4s
+📤 Node 17 sent COMMIT for round 5pm.sequenceNumber: 41.4s
+📤 Node 18 sent COMMIT for round 5pm.sequenceNumber: 41.4s
+📤 Node 19 sent COMMIT for round 5pm.sequenceNumber: 41.4s
+📤 Node 20 sent COMMIT for round 5pm.sequenceNumber: 41.4s
+📤 Node 21 sent COMMIT for round 5pm.sequenceNumber: 41.4s
+📤 Node 22 sent COMMIT for round 5pm.sequenceNumber: 41.4s
+📤 Node 23 sent COMMIT for round 5pm.sequenceNumber: 41.4s
+📤 Node 24 sent COMMIT for round 5pm.sequenceNumber: 41.4s
+📤 Node 1 sent COMMIT for round 5pm.sequenceNumber: 41.4s
+📤 Node 2 sent COMMIT for round 5pm.sequenceNumber: 41.4s
+📤 Node 3 sent COMMIT for round 5pm.sequenceNumber: 41.4s
+📤 Node 4 sent COMMIT for round 5pm.sequenceNumber: 41.4s
+🔍 Node 0 checking commit: 25 out of 25
+✅ Node 0 received enough commit. move to next round.
+🔍 Node 5 checking commit: 25 out of 25
+✅ Node 5 received enough commit. move to next round.
+🔍 Node 6 checking commit: 25 out of 25
+✅ Node 6 received enough commit. move to next round.
+🔍 Node 7 checking commit: 25 out of 25
+✅ Node 7 received enough commit. move to next round.
+🔍 Node 8 checking commit: 25 out of 25
+✅ Node 8 received enough commit. move to next round.
+🔍 Node 9 checking commit: 25 out of 25
+✅ Node 9 received enough commit. move to next round.
+🔍 Node 10 checking commit: 25 out of 25
+✅ Node 10 received enough commit. move to next round.
+🔍 Node 11 checking commit: 25 out of 25
+✅ Node 11 received enough commit. move to next round.
+🔍 Node 12 checking commit: 25 out of 25
+✅ Node 12 received enough commit. move to next round.
+🔍 Node 13 checking commit: 25 out of 25
+✅ Node 13 received enough commit. move to next round.
+🔍 Node 14 checking commit: 25 out of 25
+✅ Node 14 received enough commit. move to next round.
+🔍 Node 15 checking commit: 25 out of 25
+✅ Node 15 received enough commit. move to next round.
+🔍 Node 16 checking commit: 25 out of 25
+✅ Node 16 received enough commit. move to next round.
+🔍 Node 17 checking commit: 25 out of 25
+✅ Node 17 received enough commit. move to next round.
+🔍 Node 18 checking commit: 25 out of 25
+✅ Node 18 received enough commit. move to next round.
+🔍 Node 19 checking commit: 25 out of 25
+✅ Node 19 received enough commit. move to next round.
+🔍 Node 20 checking commit: 25 out of 25
+✅ Node 20 received enough commit. move to next round.
+🔍 Node 21 checking commit: 25 out of 25
+✅ Node 21 received enough commit. move to next round.
+🔍 Node 22 checking commit: 25 out of 25
+✅ Node 22 received enough commit. move to next round.
+🔍 Node 23 checking commit: 25 out of 25
+✅ Node 23 received enough commit. move to next round.
+🔍 Node 24 checking commit: 25 out of 25
+✅ Node 24 received enough commit. move to next round.
+🔍 Node 1 checking commit: 25 out of 25
+✅ Node 1 received enough commit. move to next round.
+🔍 Node 2 checking commit: 25 out of 25
+✅ Node 2 received enough commit. move to next round.
+🔍 Node 3 checking commit: 25 out of 25
+✅ Node 3 received enough commit. move to next round.
+🔍 Node 4 checking commit: 25 out of 25
+✅ Node 4 received enough commit. move to next round.
+💍 Node 0 selected proposer: 5
+💍 Node 5 selected proposer: 5
+💍 Node 6 selected proposer: 5
+💍 Node 7 selected proposer: 5
+💍 Node 8 selected proposer: 5
+💍 Node 9 selected proposer: 5
+💍 Node 10 selected proposer: 5
+💍 Node 11 selected proposer: 5
+💍 Node 12 selected proposer: 5
+💍 Node 13 selected proposer: 5
+💍 Node 14 selected proposer: 5
+💍 Node 15 selected proposer: 5
+💍 Node 16 selected proposer: 5
+💍 Node 17 selected proposer: 5
+💍 Node 18 selected proposer: 5
+💍 Node 19 selected proposer: 5
+💍 Node 20 selected proposer: 5
+💍 Node 21 selected proposer: 5
+💍 Node 22 selected proposer: 5
+💍 Node 23 selected proposer: 5
+💍 Node 24 selected proposer: 5
+💍 Node 1 selected proposer: 5
+💍 Node 2 selected proposer: 5
+💍 Node 3 selected proposer: 5
+💍 Node 4 selected proposer: 5
+🔍 Node 0 checking preprepare: 0 out of 25
+⏳ Node 0 waiting for more preprepare.
+📍 Node 5 in propose, round: 5 pm.sequenceNumber:5 pm.currentview0
+🔍 Node 6 checking preprepare: 0 out of 25
+⏳ Node 6 waiting for more preprepare.
+🔍 Node 7 checking preprepare: 0 out of 25
+⏳ Node 7 waiting for more preprepare.
+🔍 Node 8 checking preprepare: 0 out of 25
+⏳ Node 8 waiting for more preprepare.
+🔍 Node 9 checking preprepare: 0 out of 25
+⏳ Node 9 waiting for more preprepare.
+🔍 Node 10 checking preprepare: 0 out of 25
+⏳ Node 10 waiting for more preprepare.
+🔍 Node 11 checking preprepare: 0 out of 25
+⏳ Node 11 waiting for more preprepare.
+🔍 Node 12 checking preprepare: 0 out of 25
+⏳ Node 12 waiting for more preprepare.
+🔍 Node 13 checking preprepare: 0 out of 25
+⏳ Node 13 waiting for more preprepare.
+🔍 Node 14 checking preprepare: 0 out of 25
+⏳ Node 14 waiting for more preprepare.
+🔍 Node 15 checking preprepare: 0 out of 25
+⏳ Node 15 waiting for more preprepare.
+🔍 Node 16 checking preprepare: 0 out of 25
+⏳ Node 16 waiting for more preprepare.
+🔍 Node 17 checking preprepare: 0 out of 25
+⏳ Node 17 waiting for more preprepare.
+🔍 Node 18 checking preprepare: 0 out of 25
+⏳ Node 18 waiting for more preprepare.
+🔍 Node 19 checking preprepare: 0 out of 25
+⏳ Node 19 waiting for more preprepare.
+🔍 Node 20 checking preprepare: 0 out of 25
+⏳ Node 20 waiting for more preprepare.
+🔍 Node 21 checking preprepare: 0 out of 25
+⏳ Node 21 waiting for more preprepare.
+🔍 Node 22 checking preprepare: 0 out of 25
+⏳ Node 22 waiting for more preprepare.
+🔍 Node 23 checking preprepare: 0 out of 25
+⏳ Node 23 waiting for more preprepare.
+🔍 Node 24 checking preprepare: 0 out of 25
+⏳ Node 24 waiting for more preprepare.
+🔍 Node 1 checking preprepare: 0 out of 25
+⏳ Node 1 waiting for more preprepare.
+🔍 Node 2 checking preprepare: 0 out of 25
+⏳ Node 2 waiting for more preprepare.
+🔍 Node 3 checking preprepare: 0 out of 25
+⏳ Node 3 waiting for more preprepare.
+🔍 Node 4 checking preprepare: 0 out of 25
+⏳ Node 4 waiting for more preprepare.
+🔍 Node 6 received PRE_PREPARE from proposer.
+🔍 Node 7 received PRE_PREPARE from proposer.
+🔍 Node 8 received PRE_PREPARE from proposer.
+🔍 Node 9 received PRE_PREPARE from proposer.
+🔍 Node 0 received PRE_PREPARE from proposer.
+🔍 Node 10 received PRE_PREPARE from proposer.
+🔍 Node 15 received PRE_PREPARE from proposer.
+🔍 Node 20 received PRE_PREPARE from proposer.
+🔍 Node 1 received PRE_PREPARE from proposer.
+🔍 Node 11 received PRE_PREPARE from proposer.
+🔍 Node 16 received PRE_PREPARE from proposer.
+🔍 Node 21 received PRE_PREPARE from proposer.
+🔍 Node 2 received PRE_PREPARE from proposer.
+🔍 Node 12 received PRE_PREPARE from proposer.
+🔍 Node 17 received PRE_PREPARE from proposer.
+🔍 Node 22 received PRE_PREPARE from proposer.
+🔍 Node 3 received PRE_PREPARE from proposer.
+🔍 Node 13 received PRE_PREPARE from proposer.
+🔍 Node 18 received PRE_PREPARE from proposer.
+🔍 Node 23 received PRE_PREPARE from proposer.
+🔍 Node 4 received PRE_PREPARE from proposer.
+🔍 Node 14 received PRE_PREPARE from proposer.
+🔍 Node 19 received PRE_PREPARE from proposer.
+🔍 Node 24 received PRE_PREPARE from proposer.
+🔍 Node 5 checking prepare: 0 out of 25
+⏳ Node 5 waiting for more prepare.
+🔍 Node 5 checking prepare: 0 out of 25
+⏳ Node 5 waiting for more prepare.
+🔍 Node 5 checking prepare: 0 out of 25
+⏳ Node 5 waiting for more prepare.
+🔍 Node 5 checking prepare: 0 out of 25
+⏳ Node 5 waiting for more prepare.
+🔍 Node 5 checking prepare: 0 out of 25
+⏳ Node 5 waiting for more prepare.
+🔍 Node 0 checking preprepare: 1 out of 25
+✅ Node 0 received enough preprepare. Moving to next phase.
+🔍 Node 6 checking preprepare: 1 out of 25
+✅ Node 6 received enough preprepare. Moving to next phase.
+🔍 Node 7 checking preprepare: 1 out of 25
+✅ Node 7 received enough preprepare. Moving to next phase.
+🔍 Node 8 checking preprepare: 1 out of 25
+✅ Node 8 received enough preprepare. Moving to next phase.
+🔍 Node 9 checking preprepare: 1 out of 25
+✅ Node 9 received enough preprepare. Moving to next phase.
+🔍 Node 10 checking preprepare: 1 out of 25
+✅ Node 10 received enough preprepare. Moving to next phase.
+🔍 Node 11 checking preprepare: 1 out of 25
+✅ Node 11 received enough preprepare. Moving to next phase.
+🔍 Node 12 checking preprepare: 1 out of 25
+✅ Node 12 received enough preprepare. Moving to next phase.
+🔍 Node 13 checking preprepare: 1 out of 25
+✅ Node 13 received enough preprepare. Moving to next phase.
+🔍 Node 14 checking preprepare: 1 out of 25
+✅ Node 14 received enough preprepare. Moving to next phase.
+🔍 Node 15 checking preprepare: 1 out of 25
+✅ Node 15 received enough preprepare. Moving to next phase.
+🔍 Node 16 checking preprepare: 1 out of 25
+✅ Node 16 received enough preprepare. Moving to next phase.
+🔍 Node 17 checking preprepare: 1 out of 25
+✅ Node 17 received enough preprepare. Moving to next phase.
+🔍 Node 18 checking preprepare: 1 out of 25
+✅ Node 18 received enough preprepare. Moving to next phase.
+🔍 Node 19 checking preprepare: 1 out of 25
+✅ Node 19 received enough preprepare. Moving to next phase.
+🔍 Node 20 checking preprepare: 1 out of 25
+✅ Node 20 received enough preprepare. Moving to next phase.
+🔍 Node 21 checking preprepare: 1 out of 25
+✅ Node 21 received enough preprepare. Moving to next phase.
+🔍 Node 22 checking preprepare: 1 out of 25
+✅ Node 22 received enough preprepare. Moving to next phase.
+🔍 Node 23 checking preprepare: 1 out of 25
+✅ Node 23 received enough preprepare. Moving to next phase.
+🔍 Node 24 checking preprepare: 1 out of 25
+✅ Node 24 received enough preprepare. Moving to next phase.
+🔍 Node 1 checking preprepare: 1 out of 25
+✅ Node 1 received enough preprepare. Moving to next phase.
+🔍 Node 2 checking preprepare: 1 out of 25
+✅ Node 2 received enough preprepare. Moving to next phase.
+🔍 Node 3 checking preprepare: 1 out of 25
+✅ Node 3 received enough preprepare. Moving to next phase.
+🔍 Node 4 checking preprepare: 1 out of 25
+✅ Node 4 received enough preprepare. Moving to next phase.
+🔍 Node 5 checking prepare: 0 out of 25
+⏳ Node 5 waiting for more prepare.
+⏰ Node 0 in prepare 1.2sround: 6
+⏰ Node 6 in prepare 1.2sround: 6
+⏰ Node 7 in prepare 1.2sround: 6
+⏰ Node 8 in prepare 1.2sround: 6
+⏰ Node 9 in prepare 1.2sround: 6
+⏰ Node 10 in prepare 1.2sround: 6
+⏰ Node 11 in prepare 1.2sround: 6
+⏰ Node 12 in prepare 1.2sround: 6
+⏰ Node 13 in prepare 1.2sround: 6
+⏰ Node 14 in prepare 1.2sround: 6
+⏰ Node 15 in prepare 1.2sround: 6
+⏰ Node 16 in prepare 1.2sround: 6
+⏰ Node 17 in prepare 1.2sround: 6
+⏰ Node 18 in prepare 1.2sround: 6
+⏰ Node 19 in prepare 1.2sround: 6
+⏰ Node 20 in prepare 1.2sround: 6
+⏰ Node 21 in prepare 1.2sround: 6
+⏰ Node 22 in prepare 1.2sround: 6
+⏰ Node 23 in prepare 1.2sround: 6
+⏰ Node 24 in prepare 1.2sround: 6
+⏰ Node 1 in prepare 1.2sround: 6
+⏰ Node 2 in prepare 1.2sround: 6
+⏰ Node 3 in prepare 1.2sround: 6
+⏰ Node 4 in prepare 1.2sround: 6
+🔍 Node 5 checking prepare: 0 out of 25
+⏳ Node 5 waiting for more prepare.
+🔍 Node 0 checking prepare: 24 out of 25
+✅ Node 0 received enough prepare. Moving to commit.
+🔍 Node 6 checking prepare: 24 out of 25
+✅ Node 6 received enough prepare. Moving to commit.
+🔍 Node 7 checking prepare: 24 out of 25
+✅ Node 7 received enough prepare. Moving to commit.
+🔍 Node 8 checking prepare: 24 out of 25
+✅ Node 8 received enough prepare. Moving to commit.
+🔍 Node 9 checking prepare: 24 out of 25
+✅ Node 9 received enough prepare. Moving to commit.
+🔍 Node 10 checking prepare: 24 out of 25
+✅ Node 10 received enough prepare. Moving to commit.
+🔍 Node 11 checking prepare: 24 out of 25
+✅ Node 11 received enough prepare. Moving to commit.
+🔍 Node 12 checking prepare: 24 out of 25
+✅ Node 12 received enough prepare. Moving to commit.
+🔍 Node 13 checking prepare: 24 out of 25
+✅ Node 13 received enough prepare. Moving to commit.
+🔍 Node 14 checking prepare: 24 out of 25
+✅ Node 14 received enough prepare. Moving to commit.
+🔍 Node 15 checking prepare: 24 out of 25
+✅ Node 15 received enough prepare. Moving to commit.
+🔍 Node 16 checking prepare: 24 out of 25
+✅ Node 16 received enough prepare. Moving to commit.
+🔍 Node 17 checking prepare: 24 out of 25
+✅ Node 17 received enough prepare. Moving to commit.
+🔍 Node 18 checking prepare: 24 out of 25
+✅ Node 18 received enough prepare. Moving to commit.
+🔍 Node 19 checking prepare: 24 out of 25
+✅ Node 19 received enough prepare. Moving to commit.
+🔍 Node 20 checking prepare: 24 out of 25
+✅ Node 20 received enough prepare. Moving to commit.
+🔍 Node 21 checking prepare: 24 out of 25
+✅ Node 21 received enough prepare. Moving to commit.
+🔍 Node 22 checking prepare: 24 out of 25
+✅ Node 22 received enough prepare. Moving to commit.
+🔍 Node 23 checking prepare: 24 out of 25
+✅ Node 23 received enough prepare. Moving to commit.
+🔍 Node 24 checking prepare: 24 out of 25
+✅ Node 24 received enough prepare. Moving to commit.
+🔍 Node 1 checking prepare: 24 out of 25
+✅ Node 1 received enough prepare. Moving to commit.
+🔍 Node 2 checking prepare: 24 out of 25
+✅ Node 2 received enough prepare. Moving to commit.
+🔍 Node 3 checking prepare: 24 out of 25
+✅ Node 3 received enough prepare. Moving to commit.
+🔍 Node 4 checking prepare: 24 out of 25
+✅ Node 4 received enough prepare. Moving to commit.
+🔍 Node 5 checking prepare: 24 out of 25
+✅ Node 5 received enough prepare. Moving to commit.
+📤 Node 0 sent COMMIT for round 6pm.sequenceNumber: 51.4s
+📤 Node 6 sent COMMIT for round 6pm.sequenceNumber: 51.4s
+📤 Node 7 sent COMMIT for round 6pm.sequenceNumber: 51.4s
+📤 Node 8 sent COMMIT for round 6pm.sequenceNumber: 51.4s
+📤 Node 9 sent COMMIT for round 6pm.sequenceNumber: 51.4s
+📤 Node 10 sent COMMIT for round 6pm.sequenceNumber: 51.4s
+📤 Node 11 sent COMMIT for round 6pm.sequenceNumber: 51.4s
+📤 Node 12 sent COMMIT for round 6pm.sequenceNumber: 51.4s
+📤 Node 13 sent COMMIT for round 6pm.sequenceNumber: 51.4s
+📤 Node 14 sent COMMIT for round 6pm.sequenceNumber: 51.4s
+📤 Node 15 sent COMMIT for round 6pm.sequenceNumber: 51.4s
+📤 Node 16 sent COMMIT for round 6pm.sequenceNumber: 51.4s
+📤 Node 17 sent COMMIT for round 6pm.sequenceNumber: 51.4s
+📤 Node 18 sent COMMIT for round 6pm.sequenceNumber: 51.4s
+📤 Node 19 sent COMMIT for round 6pm.sequenceNumber: 51.4s
+📤 Node 20 sent COMMIT for round 6pm.sequenceNumber: 51.4s
+📤 Node 21 sent COMMIT for round 6pm.sequenceNumber: 51.4s
+📤 Node 22 sent COMMIT for round 6pm.sequenceNumber: 51.4s
+📤 Node 23 sent COMMIT for round 6pm.sequenceNumber: 51.4s
+📤 Node 24 sent COMMIT for round 6pm.sequenceNumber: 51.4s
+📤 Node 1 sent COMMIT for round 6pm.sequenceNumber: 51.4s
+📤 Node 2 sent COMMIT for round 6pm.sequenceNumber: 51.4s
+📤 Node 3 sent COMMIT for round 6pm.sequenceNumber: 51.4s
+📤 Node 4 sent COMMIT for round 6pm.sequenceNumber: 51.4s
+📤 Node 5 sent COMMIT for round 6pm.sequenceNumber: 51.4s
+🔍 Node 0 checking commit: 25 out of 25
+✅ Node 0 received enough commit. move to next round.
+🔍 Node 6 checking commit: 25 out of 25
+✅ Node 6 received enough commit. move to next round.
+🔍 Node 7 checking commit: 25 out of 25
+✅ Node 7 received enough commit. move to next round.
+🔍 Node 8 checking commit: 25 out of 25
+✅ Node 8 received enough commit. move to next round.
+🔍 Node 9 checking commit: 25 out of 25
+✅ Node 9 received enough commit. move to next round.
+🔍 Node 10 checking commit: 25 out of 25
+✅ Node 10 received enough commit. move to next round.
+🔍 Node 11 checking commit: 25 out of 25
+✅ Node 11 received enough commit. move to next round.
+🔍 Node 12 checking commit: 25 out of 25
+✅ Node 12 received enough commit. move to next round.
+🔍 Node 13 checking commit: 25 out of 25
+✅ Node 13 received enough commit. move to next round.
+🔍 Node 14 checking commit: 25 out of 25
+✅ Node 14 received enough commit. move to next round.
+🔍 Node 15 checking commit: 25 out of 25
+✅ Node 15 received enough commit. move to next round.
+🔍 Node 16 checking commit: 25 out of 25
+✅ Node 16 received enough commit. move to next round.
+🔍 Node 17 checking commit: 25 out of 25
+✅ Node 17 received enough commit. move to next round.
+🔍 Node 18 checking commit: 25 out of 25
+✅ Node 18 received enough commit. move to next round.
+🔍 Node 19 checking commit: 25 out of 25
+✅ Node 19 received enough commit. move to next round.
+🔍 Node 20 checking commit: 25 out of 25
+✅ Node 20 received enough commit. move to next round.
+🔍 Node 21 checking commit: 25 out of 25
+✅ Node 21 received enough commit. move to next round.
+🔍 Node 22 checking commit: 25 out of 25
+✅ Node 22 received enough commit. move to next round.
+🔍 Node 23 checking commit: 25 out of 25
+✅ Node 23 received enough commit. move to next round.
+🔍 Node 24 checking commit: 25 out of 25
+✅ Node 24 received enough commit. move to next round.
+🔍 Node 1 checking commit: 25 out of 25
+✅ Node 1 received enough commit. move to next round.
+🔍 Node 2 checking commit: 25 out of 25
+✅ Node 2 received enough commit. move to next round.
+🔍 Node 3 checking commit: 25 out of 25
+✅ Node 3 received enough commit. move to next round.
+🔍 Node 4 checking commit: 25 out of 25
+✅ Node 4 received enough commit. move to next round.
+🔍 Node 5 checking commit: 25 out of 25
+✅ Node 5 received enough commit. move to next round.
+💍 Node 0 selected proposer: 6
+💍 Node 6 selected proposer: 6
+💍 Node 7 selected proposer: 6
+💍 Node 8 selected proposer: 6
+💍 Node 9 selected proposer: 6
+💍 Node 10 selected proposer: 6
+💍 Node 11 selected proposer: 6
+💍 Node 12 selected proposer: 6
+💍 Node 13 selected proposer: 6
+💍 Node 14 selected proposer: 6
+💍 Node 15 selected proposer: 6
+💍 Node 16 selected proposer: 6
+💍 Node 17 selected proposer: 6
+💍 Node 18 selected proposer: 6
+💍 Node 19 selected proposer: 6
+💍 Node 20 selected proposer: 6
+💍 Node 21 selected proposer: 6
+💍 Node 22 selected proposer: 6
+💍 Node 23 selected proposer: 6
+💍 Node 24 selected proposer: 6
+💍 Node 1 selected proposer: 6
+💍 Node 2 selected proposer: 6
+💍 Node 3 selected proposer: 6
+💍 Node 4 selected proposer: 6
+💍 Node 5 selected proposer: 6
+🔍 Node 0 checking preprepare: 0 out of 25
+⏳ Node 0 waiting for more preprepare.
+📍 Node 6 in propose, round: 6 pm.sequenceNumber:6 pm.currentview0
+🔍 Node 7 checking preprepare: 0 out of 25
+⏳ Node 7 waiting for more preprepare.
+🔍 Node 8 checking preprepare: 0 out of 25
+⏳ Node 8 waiting for more preprepare.
+🔍 Node 9 checking preprepare: 0 out of 25
+⏳ Node 9 waiting for more preprepare.
+🔍 Node 10 checking preprepare: 0 out of 25
+⏳ Node 10 waiting for more preprepare.
+🔍 Node 11 checking preprepare: 0 out of 25
+⏳ Node 11 waiting for more preprepare.
+🔍 Node 12 checking preprepare: 0 out of 25
+⏳ Node 12 waiting for more preprepare.
+🔍 Node 13 checking preprepare: 0 out of 25
+⏳ Node 13 waiting for more preprepare.
+🔍 Node 14 checking preprepare: 0 out of 25
+⏳ Node 14 waiting for more preprepare.
+🔍 Node 15 checking preprepare: 0 out of 25
+⏳ Node 15 waiting for more preprepare.
+🔍 Node 16 checking preprepare: 0 out of 25
+⏳ Node 16 waiting for more preprepare.
+🔍 Node 17 checking preprepare: 0 out of 25
+⏳ Node 17 waiting for more preprepare.
+🔍 Node 18 checking preprepare: 0 out of 25
+⏳ Node 18 waiting for more preprepare.
+🔍 Node 19 checking preprepare: 0 out of 25
+⏳ Node 19 waiting for more preprepare.
+🔍 Node 20 checking preprepare: 0 out of 25
+⏳ Node 20 waiting for more preprepare.
+🔍 Node 21 checking preprepare: 0 out of 25
+⏳ Node 21 waiting for more preprepare.
+🔍 Node 22 checking preprepare: 0 out of 25
+⏳ Node 22 waiting for more preprepare.
+🔍 Node 23 checking preprepare: 0 out of 25
+⏳ Node 23 waiting for more preprepare.
+🔍 Node 24 checking preprepare: 0 out of 25
+⏳ Node 24 waiting for more preprepare.
+🔍 Node 1 checking preprepare: 0 out of 25
+⏳ Node 1 waiting for more preprepare.
+🔍 Node 2 checking preprepare: 0 out of 25
+⏳ Node 2 waiting for more preprepare.
+🔍 Node 3 checking preprepare: 0 out of 25
+⏳ Node 3 waiting for more preprepare.
+🔍 Node 4 checking preprepare: 0 out of 25
+⏳ Node 4 waiting for more preprepare.
+🔍 Node 5 checking preprepare: 0 out of 25
+⏳ Node 5 waiting for more preprepare.
+🔍 Node 5 received PRE_PREPARE from proposer.
+🔍 Node 7 received PRE_PREPARE from proposer.
+🔍 Node 8 received PRE_PREPARE from proposer.
+🔍 Node 9 received PRE_PREPARE from proposer.
+🔍 Node 0 received PRE_PREPARE from proposer.
+🔍 Node 1 received PRE_PREPARE from proposer.
+🔍 Node 10 received PRE_PREPARE from proposer.
+🔍 Node 2 received PRE_PREPARE from proposer.
+🔍 Node 3 received PRE_PREPARE from proposer.
+🔍 Node 4 received PRE_PREPARE from proposer.
+🔍 Node 15 received PRE_PREPARE from proposer.
+🔍 Node 11 received PRE_PREPARE from proposer.
+🔍 Node 12 received PRE_PREPARE from proposer.
+🔍 Node 20 received PRE_PREPARE from proposer.
+🔍 Node 13 received PRE_PREPARE from proposer.
+🔍 Node 14 received PRE_PREPARE from proposer.
+🔍 Node 16 received PRE_PREPARE from proposer.
+🔍 Node 17 received PRE_PREPARE from proposer.
+🔍 Node 18 received PRE_PREPARE from proposer.
+🔍 Node 19 received PRE_PREPARE from proposer.
+🔍 Node 21 received PRE_PREPARE from proposer.
+🔍 Node 22 received PRE_PREPARE from proposer.
+🔍 Node 23 received PRE_PREPARE from proposer.
+🔍 Node 24 received PRE_PREPARE from proposer.
+🔍 Node 6 checking prepare: 0 out of 25
+⏳ Node 6 waiting for more prepare.
+🔍 Node 6 checking prepare: 0 out of 25
+⏳ Node 6 waiting for more prepare.
+🔍 Node 6 checking prepare: 0 out of 25
+⏳ Node 6 waiting for more prepare.
+🔍 Node 6 checking prepare: 0 out of 25
+⏳ Node 6 waiting for more prepare.
+🔍 Node 6 checking prepare: 0 out of 25
+⏳ Node 6 waiting for more prepare.
+🔍 Node 0 checking preprepare: 1 out of 25
+✅ Node 0 received enough preprepare. Moving to next phase.
+🔍 Node 7 checking preprepare: 1 out of 25
+✅ Node 7 received enough preprepare. Moving to next phase.
+🔍 Node 8 checking preprepare: 1 out of 25
+✅ Node 8 received enough preprepare. Moving to next phase.
+🔍 Node 9 checking preprepare: 1 out of 25
+✅ Node 9 received enough preprepare. Moving to next phase.
+🔍 Node 10 checking preprepare: 1 out of 25
+✅ Node 10 received enough preprepare. Moving to next phase.
+🔍 Node 11 checking preprepare: 1 out of 25
+✅ Node 11 received enough preprepare. Moving to next phase.
+🔍 Node 12 checking preprepare: 1 out of 25
+✅ Node 12 received enough preprepare. Moving to next phase.
+🔍 Node 13 checking preprepare: 1 out of 25
+✅ Node 13 received enough preprepare. Moving to next phase.
+🔍 Node 14 checking preprepare: 1 out of 25
+✅ Node 14 received enough preprepare. Moving to next phase.
+🔍 Node 15 checking preprepare: 1 out of 25
+✅ Node 15 received enough preprepare. Moving to next phase.
+🔍 Node 16 checking preprepare: 1 out of 25
+✅ Node 16 received enough preprepare. Moving to next phase.
+🔍 Node 17 checking preprepare: 1 out of 25
+✅ Node 17 received enough preprepare. Moving to next phase.
+🔍 Node 18 checking preprepare: 1 out of 25
+✅ Node 18 received enough preprepare. Moving to next phase.
+🔍 Node 19 checking preprepare: 1 out of 25
+✅ Node 19 received enough preprepare. Moving to next phase.
+🔍 Node 20 checking preprepare: 1 out of 25
+✅ Node 20 received enough preprepare. Moving to next phase.
+🔍 Node 21 checking preprepare: 1 out of 25
+✅ Node 21 received enough preprepare. Moving to next phase.
+🔍 Node 22 checking preprepare: 1 out of 25
+✅ Node 22 received enough preprepare. Moving to next phase.
+🔍 Node 23 checking preprepare: 1 out of 25
+✅ Node 23 received enough preprepare. Moving to next phase.
+🔍 Node 24 checking preprepare: 1 out of 25
+✅ Node 24 received enough preprepare. Moving to next phase.
+🔍 Node 1 checking preprepare: 1 out of 25
+✅ Node 1 received enough preprepare. Moving to next phase.
+🔍 Node 2 checking preprepare: 1 out of 25
+✅ Node 2 received enough preprepare. Moving to next phase.
+🔍 Node 3 checking preprepare: 1 out of 25
+✅ Node 3 received enough preprepare. Moving to next phase.
+🔍 Node 4 checking preprepare: 1 out of 25
+✅ Node 4 received enough preprepare. Moving to next phase.
+🔍 Node 5 checking preprepare: 1 out of 25
+✅ Node 5 received enough preprepare. Moving to next phase.
+🔍 Node 6 checking prepare: 0 out of 25
+⏳ Node 6 waiting for more prepare.
+⏰ Node 0 in prepare 1.2sround: 7
+⏰ Node 7 in prepare 1.2sround: 7
+⏰ Node 8 in prepare 1.2sround: 7
+⏰ Node 9 in prepare 1.2sround: 7
+⏰ Node 10 in prepare 1.2sround: 7
+⏰ Node 11 in prepare 1.2sround: 7
+⏰ Node 12 in prepare 1.2sround: 7
+⏰ Node 13 in prepare 1.2sround: 7
+⏰ Node 14 in prepare 1.2sround: 7
+⏰ Node 15 in prepare 1.2sround: 7
+⏰ Node 16 in prepare 1.2sround: 7
+⏰ Node 17 in prepare 1.2sround: 7
+⏰ Node 18 in prepare 1.2sround: 7
+⏰ Node 19 in prepare 1.2sround: 7
+⏰ Node 20 in prepare 1.2sround: 7
+⏰ Node 21 in prepare 1.2sround: 7
+⏰ Node 22 in prepare 1.2sround: 7
+⏰ Node 23 in prepare 1.2sround: 7
+⏰ Node 24 in prepare 1.2sround: 7
+⏰ Node 1 in prepare 1.2sround: 7
+⏰ Node 2 in prepare 1.2sround: 7
+⏰ Node 3 in prepare 1.2sround: 7
+⏰ Node 4 in prepare 1.2sround: 7
+⏰ Node 5 in prepare 1.2sround: 7
+🔍 Node 6 checking prepare: 0 out of 25
+⏳ Node 6 waiting for more prepare.
+🔍 Node 0 checking prepare: 24 out of 25
+✅ Node 0 received enough prepare. Moving to commit.
+🔍 Node 7 checking prepare: 24 out of 25
+✅ Node 7 received enough prepare. Moving to commit.
+🔍 Node 8 checking prepare: 24 out of 25
+✅ Node 8 received enough prepare. Moving to commit.
+🔍 Node 9 checking prepare: 24 out of 25
+✅ Node 9 received enough prepare. Moving to commit.
+🔍 Node 10 checking prepare: 24 out of 25
+✅ Node 10 received enough prepare. Moving to commit.
+🔍 Node 11 checking prepare: 24 out of 25
+✅ Node 11 received enough prepare. Moving to commit.
+🔍 Node 12 checking prepare: 24 out of 25
+✅ Node 12 received enough prepare. Moving to commit.
+🔍 Node 13 checking prepare: 24 out of 25
+✅ Node 13 received enough prepare. Moving to commit.
+🔍 Node 14 checking prepare: 24 out of 25
+✅ Node 14 received enough prepare. Moving to commit.
+🔍 Node 15 checking prepare: 24 out of 25
+✅ Node 15 received enough prepare. Moving to commit.
+🔍 Node 16 checking prepare: 24 out of 25
+✅ Node 16 received enough prepare. Moving to commit.
+🔍 Node 17 checking prepare: 24 out of 25
+✅ Node 17 received enough prepare. Moving to commit.
+🔍 Node 18 checking prepare: 24 out of 25
+✅ Node 18 received enough prepare. Moving to commit.
+🔍 Node 19 checking prepare: 24 out of 25
+✅ Node 19 received enough prepare. Moving to commit.
+🔍 Node 20 checking prepare: 24 out of 25
+✅ Node 20 received enough prepare. Moving to commit.
+🔍 Node 21 checking prepare: 24 out of 25
+✅ Node 21 received enough prepare. Moving to commit.
+🔍 Node 22 checking prepare: 24 out of 25
+✅ Node 22 received enough prepare. Moving to commit.
+🔍 Node 23 checking prepare: 24 out of 25
+✅ Node 23 received enough prepare. Moving to commit.
+🔍 Node 24 checking prepare: 24 out of 25
+✅ Node 24 received enough prepare. Moving to commit.
+🔍 Node 1 checking prepare: 24 out of 25
+✅ Node 1 received enough prepare. Moving to commit.
+🔍 Node 2 checking prepare: 24 out of 25
+✅ Node 2 received enough prepare. Moving to commit.
+🔍 Node 3 checking prepare: 24 out of 25
+✅ Node 3 received enough prepare. Moving to commit.
+🔍 Node 4 checking prepare: 24 out of 25
+✅ Node 4 received enough prepare. Moving to commit.
+🔍 Node 5 checking prepare: 24 out of 25
+✅ Node 5 received enough prepare. Moving to commit.
+🔍 Node 6 checking prepare: 24 out of 25
+✅ Node 6 received enough prepare. Moving to commit.
+📤 Node 0 sent COMMIT for round 7pm.sequenceNumber: 61.4s
+📤 Node 7 sent COMMIT for round 7pm.sequenceNumber: 61.4s
+📤 Node 8 sent COMMIT for round 7pm.sequenceNumber: 61.4s
+📤 Node 9 sent COMMIT for round 7pm.sequenceNumber: 61.4s
+📤 Node 10 sent COMMIT for round 7pm.sequenceNumber: 61.4s
+📤 Node 11 sent COMMIT for round 7pm.sequenceNumber: 61.4s
+📤 Node 12 sent COMMIT for round 7pm.sequenceNumber: 61.4s
+📤 Node 13 sent COMMIT for round 7pm.sequenceNumber: 61.4s
+📤 Node 14 sent COMMIT for round 7pm.sequenceNumber: 61.4s
+📤 Node 15 sent COMMIT for round 7pm.sequenceNumber: 61.4s
+📤 Node 16 sent COMMIT for round 7pm.sequenceNumber: 61.4s
+📤 Node 17 sent COMMIT for round 7pm.sequenceNumber: 61.4s
+📤 Node 18 sent COMMIT for round 7pm.sequenceNumber: 61.4s
+📤 Node 19 sent COMMIT for round 7pm.sequenceNumber: 61.4s
+📤 Node 20 sent COMMIT for round 7pm.sequenceNumber: 61.4s
+📤 Node 21 sent COMMIT for round 7pm.sequenceNumber: 61.4s
+📤 Node 22 sent COMMIT for round 7pm.sequenceNumber: 61.4s
+📤 Node 23 sent COMMIT for round 7pm.sequenceNumber: 61.4s
+📤 Node 24 sent COMMIT for round 7pm.sequenceNumber: 61.4s
+📤 Node 1 sent COMMIT for round 7pm.sequenceNumber: 61.4s
+📤 Node 2 sent COMMIT for round 7pm.sequenceNumber: 61.4s
+📤 Node 3 sent COMMIT for round 7pm.sequenceNumber: 61.4s
+📤 Node 4 sent COMMIT for round 7pm.sequenceNumber: 61.4s
+📤 Node 5 sent COMMIT for round 7pm.sequenceNumber: 61.4s
+📤 Node 6 sent COMMIT for round 7pm.sequenceNumber: 61.4s
+🔍 Node 0 checking commit: 25 out of 25
+✅ Node 0 received enough commit. move to next round.
+🔍 Node 7 checking commit: 25 out of 25
+✅ Node 7 received enough commit. move to next round.
+🔍 Node 8 checking commit: 25 out of 25
+✅ Node 8 received enough commit. move to next round.
+🔍 Node 9 checking commit: 25 out of 25
+✅ Node 9 received enough commit. move to next round.
+🔍 Node 10 checking commit: 25 out of 25
+✅ Node 10 received enough commit. move to next round.
+🔍 Node 11 checking commit: 25 out of 25
+✅ Node 11 received enough commit. move to next round.
+🔍 Node 12 checking commit: 25 out of 25
+✅ Node 12 received enough commit. move to next round.
+🔍 Node 13 checking commit: 25 out of 25
+✅ Node 13 received enough commit. move to next round.
+🔍 Node 14 checking commit: 25 out of 25
+✅ Node 14 received enough commit. move to next round.
+🔍 Node 15 checking commit: 25 out of 25
+✅ Node 15 received enough commit. move to next round.
+🔍 Node 16 checking commit: 25 out of 25
+✅ Node 16 received enough commit. move to next round.
+🔍 Node 17 checking commit: 25 out of 25
+✅ Node 17 received enough commit. move to next round.
+🔍 Node 18 checking commit: 25 out of 25
+✅ Node 18 received enough commit. move to next round.
+🔍 Node 19 checking commit: 25 out of 25
+✅ Node 19 received enough commit. move to next round.
+🔍 Node 20 checking commit: 25 out of 25
+✅ Node 20 received enough commit. move to next round.
+🔍 Node 21 checking commit: 25 out of 25
+✅ Node 21 received enough commit. move to next round.
+🔍 Node 22 checking commit: 25 out of 25
+✅ Node 22 received enough commit. move to next round.
+🔍 Node 23 checking commit: 25 out of 25
+✅ Node 23 received enough commit. move to next round.
+🔍 Node 24 checking commit: 25 out of 25
+✅ Node 24 received enough commit. move to next round.
+🔍 Node 1 checking commit: 25 out of 25
+✅ Node 1 received enough commit. move to next round.
+🔍 Node 2 checking commit: 25 out of 25
+✅ Node 2 received enough commit. move to next round.
+🔍 Node 3 checking commit: 25 out of 25
+✅ Node 3 received enough commit. move to next round.
+🔍 Node 4 checking commit: 25 out of 25
+✅ Node 4 received enough commit. move to next round.
+🔍 Node 5 checking commit: 25 out of 25
+✅ Node 5 received enough commit. move to next round.
+🔍 Node 6 checking commit: 25 out of 25
+✅ Node 6 received enough commit. move to next round.
+💍 Node 0 selected proposer: 7
+💍 Node 7 selected proposer: 7
+💍 Node 8 selected proposer: 7
+💍 Node 9 selected proposer: 7
+💍 Node 10 selected proposer: 7
+💍 Node 11 selected proposer: 7
+💍 Node 12 selected proposer: 7
+💍 Node 13 selected proposer: 7
+💍 Node 14 selected proposer: 7
+💍 Node 15 selected proposer: 7
+💍 Node 16 selected proposer: 7
+💍 Node 17 selected proposer: 7
+💍 Node 18 selected proposer: 7
+💍 Node 19 selected proposer: 7
+💍 Node 20 selected proposer: 7
+💍 Node 21 selected proposer: 7
+💍 Node 22 selected proposer: 7
+💍 Node 23 selected proposer: 7
+💍 Node 24 selected proposer: 7
+💍 Node 1 selected proposer: 7
+💍 Node 2 selected proposer: 7
+💍 Node 3 selected proposer: 7
+💍 Node 4 selected proposer: 7
+💍 Node 5 selected proposer: 7
+💍 Node 6 selected proposer: 7
+🔍 Node 0 checking preprepare: 0 out of 25
+⏳ Node 0 waiting for more preprepare.
+📍 Node 7 in propose, round: 7 pm.sequenceNumber:7 pm.currentview0
+🔍 Node 8 checking preprepare: 0 out of 25
+⏳ Node 8 waiting for more preprepare.
+🔍 Node 9 checking preprepare: 0 out of 25
+⏳ Node 9 waiting for more preprepare.
+🔍 Node 10 checking preprepare: 0 out of 25
+⏳ Node 10 waiting for more preprepare.
+🔍 Node 11 checking preprepare: 0 out of 25
+⏳ Node 11 waiting for more preprepare.
+🔍 Node 12 checking preprepare: 0 out of 25
+⏳ Node 12 waiting for more preprepare.
+🔍 Node 13 checking preprepare: 0 out of 25
+⏳ Node 13 waiting for more preprepare.
+🔍 Node 14 checking preprepare: 0 out of 25
+⏳ Node 14 waiting for more preprepare.
+🔍 Node 15 checking preprepare: 0 out of 25
+⏳ Node 15 waiting for more preprepare.
+🔍 Node 16 checking preprepare: 0 out of 25
+⏳ Node 16 waiting for more preprepare.
+🔍 Node 17 checking preprepare: 0 out of 25
+⏳ Node 17 waiting for more preprepare.
+🔍 Node 18 checking preprepare: 0 out of 25
+⏳ Node 18 waiting for more preprepare.
+🔍 Node 19 checking preprepare: 0 out of 25
+⏳ Node 19 waiting for more preprepare.
+🔍 Node 20 checking preprepare: 0 out of 25
+⏳ Node 20 waiting for more preprepare.
+🔍 Node 21 checking preprepare: 0 out of 25
+⏳ Node 21 waiting for more preprepare.
+🔍 Node 22 checking preprepare: 0 out of 25
+⏳ Node 22 waiting for more preprepare.
+🔍 Node 23 checking preprepare: 0 out of 25
+⏳ Node 23 waiting for more preprepare.
+🔍 Node 24 checking preprepare: 0 out of 25
+⏳ Node 24 waiting for more preprepare.
+🔍 Node 1 checking preprepare: 0 out of 25
+⏳ Node 1 waiting for more preprepare.
+🔍 Node 2 checking preprepare: 0 out of 25
+⏳ Node 2 waiting for more preprepare.
+🔍 Node 3 checking preprepare: 0 out of 25
+⏳ Node 3 waiting for more preprepare.
+🔍 Node 4 checking preprepare: 0 out of 25
+⏳ Node 4 waiting for more preprepare.
+🔍 Node 5 checking preprepare: 0 out of 25
+⏳ Node 5 waiting for more preprepare.
+🔍 Node 6 checking preprepare: 0 out of 25
+⏳ Node 6 waiting for more preprepare.
+🔍 Node 5 received PRE_PREPARE from proposer.
+🔍 Node 6 received PRE_PREPARE from proposer.
+🔍 Node 8 received PRE_PREPARE from proposer.
+🔍 Node 9 received PRE_PREPARE from proposer.
+🔍 Node 0 received PRE_PREPARE from proposer.
+🔍 Node 1 received PRE_PREPARE from proposer.
+🔍 Node 10 received PRE_PREPARE from proposer.
+🔍 Node 2 received PRE_PREPARE from proposer.
+🔍 Node 3 received PRE_PREPARE from proposer.
+🔍 Node 4 received PRE_PREPARE from proposer.
+🔍 Node 15 received PRE_PREPARE from proposer.
+🔍 Node 11 received PRE_PREPARE from proposer.
+🔍 Node 12 received PRE_PREPARE from proposer.
+🔍 Node 20 received PRE_PREPARE from proposer.
+🔍 Node 13 received PRE_PREPARE from proposer.
+🔍 Node 14 received PRE_PREPARE from proposer.
+🔍 Node 16 received PRE_PREPARE from proposer.
+🔍 Node 17 received PRE_PREPARE from proposer.
+🔍 Node 18 received PRE_PREPARE from proposer.
+🔍 Node 19 received PRE_PREPARE from proposer.
+🔍 Node 21 received PRE_PREPARE from proposer.
+🔍 Node 22 received PRE_PREPARE from proposer.
+🔍 Node 23 received PRE_PREPARE from proposer.
+🔍 Node 24 received PRE_PREPARE from proposer.
+🔍 Node 7 checking prepare: 0 out of 25
+⏳ Node 7 waiting for more prepare.
+🔍 Node 7 checking prepare: 0 out of 25
+⏳ Node 7 waiting for more prepare.
+🔍 Node 7 checking prepare: 0 out of 25
+⏳ Node 7 waiting for more prepare.
+🔍 Node 7 checking prepare: 0 out of 25
+⏳ Node 7 waiting for more prepare.
+🔍 Node 7 checking prepare: 0 out of 25
+⏳ Node 7 waiting for more prepare.
+🔍 Node 0 checking preprepare: 1 out of 25
+✅ Node 0 received enough preprepare. Moving to next phase.
+🔍 Node 8 checking preprepare: 1 out of 25
+✅ Node 8 received enough preprepare. Moving to next phase.
+🔍 Node 9 checking preprepare: 1 out of 25
+✅ Node 9 received enough preprepare. Moving to next phase.
+🔍 Node 10 checking preprepare: 1 out of 25
+✅ Node 10 received enough preprepare. Moving to next phase.
+🔍 Node 11 checking preprepare: 1 out of 25
+✅ Node 11 received enough preprepare. Moving to next phase.
+🔍 Node 12 checking preprepare: 1 out of 25
+✅ Node 12 received enough preprepare. Moving to next phase.
+🔍 Node 13 checking preprepare: 1 out of 25
+✅ Node 13 received enough preprepare. Moving to next phase.
+🔍 Node 14 checking preprepare: 1 out of 25
+✅ Node 14 received enough preprepare. Moving to next phase.
+🔍 Node 15 checking preprepare: 1 out of 25
+✅ Node 15 received enough preprepare. Moving to next phase.
+🔍 Node 16 checking preprepare: 1 out of 25
+✅ Node 16 received enough preprepare. Moving to next phase.
+🔍 Node 17 checking preprepare: 1 out of 25
+✅ Node 17 received enough preprepare. Moving to next phase.
+🔍 Node 18 checking preprepare: 1 out of 25
+✅ Node 18 received enough preprepare. Moving to next phase.
+🔍 Node 19 checking preprepare: 1 out of 25
+✅ Node 19 received enough preprepare. Moving to next phase.
+🔍 Node 20 checking preprepare: 1 out of 25
+✅ Node 20 received enough preprepare. Moving to next phase.
+🔍 Node 21 checking preprepare: 1 out of 25
+✅ Node 21 received enough preprepare. Moving to next phase.
+🔍 Node 22 checking preprepare: 1 out of 25
+✅ Node 22 received enough preprepare. Moving to next phase.
+🔍 Node 23 checking preprepare: 1 out of 25
+✅ Node 23 received enough preprepare. Moving to next phase.
+🔍 Node 24 checking preprepare: 1 out of 25
+✅ Node 24 received enough preprepare. Moving to next phase.
+🔍 Node 1 checking preprepare: 1 out of 25
+✅ Node 1 received enough preprepare. Moving to next phase.
+🔍 Node 2 checking preprepare: 1 out of 25
+✅ Node 2 received enough preprepare. Moving to next phase.
+🔍 Node 3 checking preprepare: 1 out of 25
+✅ Node 3 received enough preprepare. Moving to next phase.
+🔍 Node 4 checking preprepare: 1 out of 25
+✅ Node 4 received enough preprepare. Moving to next phase.
+🔍 Node 5 checking preprepare: 1 out of 25
+✅ Node 5 received enough preprepare. Moving to next phase.
+🔍 Node 6 checking preprepare: 1 out of 25
+✅ Node 6 received enough preprepare. Moving to next phase.
+🔍 Node 7 checking prepare: 0 out of 25
+⏳ Node 7 waiting for more prepare.
+⏰ Node 0 in prepare 1.2sround: 8
+⏰ Node 8 in prepare 1.2sround: 8
+⏰ Node 9 in prepare 1.2sround: 8
+⏰ Node 10 in prepare 1.2sround: 8
+⏰ Node 11 in prepare 1.2sround: 8
+⏰ Node 12 in prepare 1.2sround: 8
+⏰ Node 13 in prepare 1.2sround: 8
+⏰ Node 14 in prepare 1.2sround: 8
+⏰ Node 15 in prepare 1.2sround: 8
+⏰ Node 16 in prepare 1.2sround: 8
+⏰ Node 17 in prepare 1.2sround: 8
+⏰ Node 18 in prepare 1.2sround: 8
+⏰ Node 19 in prepare 1.2sround: 8
+⏰ Node 20 in prepare 1.2sround: 8
+⏰ Node 21 in prepare 1.2sround: 8
+⏰ Node 22 in prepare 1.2sround: 8
+⏰ Node 23 in prepare 1.2sround: 8
+⏰ Node 24 in prepare 1.2sround: 8
+⏰ Node 1 in prepare 1.2sround: 8
+⏰ Node 2 in prepare 1.2sround: 8
+⏰ Node 3 in prepare 1.2sround: 8
+⏰ Node 4 in prepare 1.2sround: 8
+⏰ Node 5 in prepare 1.2sround: 8
+⏰ Node 6 in prepare 1.2sround: 8
+🔍 Node 7 checking prepare: 0 out of 25
+⏳ Node 7 waiting for more prepare.
+🔍 Node 0 checking prepare: 24 out of 25
+✅ Node 0 received enough prepare. Moving to commit.
+🔍 Node 8 checking prepare: 24 out of 25
+✅ Node 8 received enough prepare. Moving to commit.
+🔍 Node 9 checking prepare: 24 out of 25
+✅ Node 9 received enough prepare. Moving to commit.
+🔍 Node 10 checking prepare: 24 out of 25
+✅ Node 10 received enough prepare. Moving to commit.
+🔍 Node 11 checking prepare: 24 out of 25
+✅ Node 11 received enough prepare. Moving to commit.
+🔍 Node 12 checking prepare: 24 out of 25
+✅ Node 12 received enough prepare. Moving to commit.
+🔍 Node 13 checking prepare: 24 out of 25
+✅ Node 13 received enough prepare. Moving to commit.
+🔍 Node 14 checking prepare: 24 out of 25
+✅ Node 14 received enough prepare. Moving to commit.
+🔍 Node 15 checking prepare: 24 out of 25
+✅ Node 15 received enough prepare. Moving to commit.
+🔍 Node 16 checking prepare: 24 out of 25
+✅ Node 16 received enough prepare. Moving to commit.
+🔍 Node 17 checking prepare: 24 out of 25
+✅ Node 17 received enough prepare. Moving to commit.
+🔍 Node 18 checking prepare: 24 out of 25
+✅ Node 18 received enough prepare. Moving to commit.
+🔍 Node 19 checking prepare: 24 out of 25
+✅ Node 19 received enough prepare. Moving to commit.
+🔍 Node 20 checking prepare: 24 out of 25
+✅ Node 20 received enough prepare. Moving to commit.
+🔍 Node 21 checking prepare: 24 out of 25
+✅ Node 21 received enough prepare. Moving to commit.
+🔍 Node 22 checking prepare: 24 out of 25
+✅ Node 22 received enough prepare. Moving to commit.
+🔍 Node 23 checking prepare: 24 out of 25
+✅ Node 23 received enough prepare. Moving to commit.
+🔍 Node 24 checking prepare: 24 out of 25
+✅ Node 24 received enough prepare. Moving to commit.
+🔍 Node 1 checking prepare: 24 out of 25
+✅ Node 1 received enough prepare. Moving to commit.
+🔍 Node 2 checking prepare: 24 out of 25
+✅ Node 2 received enough prepare. Moving to commit.
+🔍 Node 3 checking prepare: 24 out of 25
+✅ Node 3 received enough prepare. Moving to commit.
+🔍 Node 4 checking prepare: 24 out of 25
+✅ Node 4 received enough prepare. Moving to commit.
+🔍 Node 5 checking prepare: 24 out of 25
+✅ Node 5 received enough prepare. Moving to commit.
+🔍 Node 6 checking prepare: 24 out of 25
+✅ Node 6 received enough prepare. Moving to commit.
+🔍 Node 7 checking prepare: 24 out of 25
+✅ Node 7 received enough prepare. Moving to commit.
+📤 Node 0 sent COMMIT for round 8pm.sequenceNumber: 71.4s
+📤 Node 8 sent COMMIT for round 8pm.sequenceNumber: 71.4s
+📤 Node 9 sent COMMIT for round 8pm.sequenceNumber: 71.4s
+📤 Node 10 sent COMMIT for round 8pm.sequenceNumber: 71.4s
+📤 Node 11 sent COMMIT for round 8pm.sequenceNumber: 71.4s
+📤 Node 12 sent COMMIT for round 8pm.sequenceNumber: 71.4s
+📤 Node 13 sent COMMIT for round 8pm.sequenceNumber: 71.4s
+📤 Node 14 sent COMMIT for round 8pm.sequenceNumber: 71.4s
+📤 Node 15 sent COMMIT for round 8pm.sequenceNumber: 71.4s
+📤 Node 16 sent COMMIT for round 8pm.sequenceNumber: 71.4s
+📤 Node 17 sent COMMIT for round 8pm.sequenceNumber: 71.4s
+📤 Node 18 sent COMMIT for round 8pm.sequenceNumber: 71.4s
+📤 Node 19 sent COMMIT for round 8pm.sequenceNumber: 71.4s
+📤 Node 20 sent COMMIT for round 8pm.sequenceNumber: 71.4s
+📤 Node 21 sent COMMIT for round 8pm.sequenceNumber: 71.4s
+📤 Node 22 sent COMMIT for round 8pm.sequenceNumber: 71.4s
+📤 Node 23 sent COMMIT for round 8pm.sequenceNumber: 71.4s
+📤 Node 24 sent COMMIT for round 8pm.sequenceNumber: 71.4s
+📤 Node 1 sent COMMIT for round 8pm.sequenceNumber: 71.4s
+📤 Node 2 sent COMMIT for round 8pm.sequenceNumber: 71.4s
+📤 Node 3 sent COMMIT for round 8pm.sequenceNumber: 71.4s
+📤 Node 4 sent COMMIT for round 8pm.sequenceNumber: 71.4s
+📤 Node 5 sent COMMIT for round 8pm.sequenceNumber: 71.4s
+📤 Node 6 sent COMMIT for round 8pm.sequenceNumber: 71.4s
+📤 Node 7 sent COMMIT for round 8pm.sequenceNumber: 71.4s
+🔍 Node 0 checking commit: 25 out of 25
+✅ Node 0 received enough commit. move to next round.
+⛔ Node 0 consensus process ended.
+🔗 final chain with size 8
+🔍 Node 8 checking commit: 25 out of 25
+✅ Node 8 received enough commit. move to next round.
+⛔ Node 8 consensus process ended.
+🔗 final chain with size 8
+🔍 Node 9 checking commit: 25 out of 25
+✅ Node 9 received enough commit. move to next round.
+⛔ Node 9 consensus process ended.
+🔗 final chain with size 8
+🔍 Node 10 checking commit: 25 out of 25
+✅ Node 10 received enough commit. move to next round.
+⛔ Node 10 consensus process ended.
+🔗 final chain with size 8
+🔍 Node 11 checking commit: 25 out of 25
+✅ Node 11 received enough commit. move to next round.
+⛔ Node 11 consensus process ended.
+🔗 final chain with size 8
+🔍 Node 12 checking commit: 25 out of 25
+✅ Node 12 received enough commit. move to next round.
+⛔ Node 12 consensus process ended.
+🔗 final chain with size 8
+🔍 Node 13 checking commit: 25 out of 25
+✅ Node 13 received enough commit. move to next round.
+⛔ Node 13 consensus process ended.
+🔗 final chain with size 8
+🔍 Node 14 checking commit: 25 out of 25
+✅ Node 14 received enough commit. move to next round.
+⛔ Node 14 consensus process ended.
+🔗 final chain with size 8
+🔍 Node 15 checking commit: 25 out of 25
+✅ Node 15 received enough commit. move to next round.
+⛔ Node 15 consensus process ended.
+🔗 final chain with size 8
+🔍 Node 16 checking commit: 25 out of 25
+✅ Node 16 received enough commit. move to next round.
+⛔ Node 16 consensus process ended.
+🔗 final chain with size 8
+🔍 Node 17 checking commit: 25 out of 25
+✅ Node 17 received enough commit. move to next round.
+⛔ Node 17 consensus process ended.
+🔗 final chain with size 8
+🔍 Node 18 checking commit: 25 out of 25
+✅ Node 18 received enough commit. move to next round.
+⛔ Node 18 consensus process ended.
+🔗 final chain with size 8
+🔍 Node 19 checking commit: 25 out of 25
+✅ Node 19 received enough commit. move to next round.
+⛔ Node 19 consensus process ended.
+🔗 final chain with size 8
+🔍 Node 20 checking commit: 25 out of 25
+✅ Node 20 received enough commit. move to next round.
+⛔ Node 20 consensus process ended.
+🔗 final chain with size 8
+🔍 Node 21 checking commit: 25 out of 25
+✅ Node 21 received enough commit. move to next round.
+⛔ Node 21 consensus process ended.
+🔗 final chain with size 8
+🔍 Node 22 checking commit: 25 out of 25
+✅ Node 22 received enough commit. move to next round.
+⛔ Node 22 consensus process ended.
+🔗 final chain with size 8
+🔍 Node 23 checking commit: 25 out of 25
+✅ Node 23 received enough commit. move to next round.
+⛔ Node 23 consensus process ended.
+🔗 final chain with size 8
+🔍 Node 24 checking commit: 25 out of 25
+✅ Node 24 received enough commit. move to next round.
+⛔ Node 24 consensus process ended.
+🔗 final chain with size 8
+🔍 Node 1 checking commit: 25 out of 25
+✅ Node 1 received enough commit. move to next round.
+⛔ Node 1 consensus process ended.
+🔗 final chain with size 8
+🔍 Node 2 checking commit: 25 out of 25
+✅ Node 2 received enough commit. move to next round.
+⛔ Node 2 consensus process ended.
+🔗 final chain with size 8
+🔍 Node 3 checking commit: 25 out of 25
+✅ Node 3 received enough commit. move to next round.
+⛔ Node 3 consensus process ended.
+🔗 final chain with size 8
+🔍 Node 4 checking commit: 25 out of 25
+✅ Node 4 received enough commit. move to next round.
+⛔ Node 4 consensus process ended.
+🔗 final chain with size 8
+🔍 Node 5 checking commit: 25 out of 25
+✅ Node 5 received enough commit. move to next round.
+⛔ Node 5 consensus process ended.
+🔗 final chain with size 8
+🔍 Node 6 checking commit: 25 out of 25
+✅ Node 6 received enough commit. move to next round.
+⛔ Node 6 consensus process ended.
+🔗 final chain with size 8
+🔍 Node 7 checking commit: 25 out of 25
+✅ Node 7 received enough commit. move to next round.
+⛔ Node 7 consensus process ended.
+🔗 final chain with size 8
+✅ All nodes ended consensus. Stopping simulation.duration:10.2
+======================== THROUGHPUT ============================
+Total Transactions: 160
+Simulation Time: 11.9 sec
+Throughput: 13.4454 transactions per second
+transactionTimings0,00.7
+timing.confirmTime0.7timing.appendTime0
+transactionTimings1,00.7
+timing.confirmTime0.7timing.appendTime0
+transactionTimings2,00.7
+timing.confirmTime0.7timing.appendTime0
+transactionTimings3,00.7
+timing.confirmTime0.7timing.appendTime0
+transactionTimings4,00.7
+timing.confirmTime0.7timing.appendTime0
+transactionTimings5,00.7
+timing.confirmTime0.7timing.appendTime0
+transactionTimings6,00.7
+timing.confirmTime0.7timing.appendTime0
+transactionTimings7,00.7
+timing.confirmTime0.7timing.appendTime0
+transactionTimings8,00.7
+timing.confirmTime0.7timing.appendTime0
+transactionTimings9,00.7
+timing.confirmTime0.7timing.appendTime0
+transactionTimings10,00.7
+timing.confirmTime0.7timing.appendTime0
+transactionTimings11,00.7
+timing.confirmTime0.7timing.appendTime0
+transactionTimings12,00.7
+timing.confirmTime0.7timing.appendTime0
+transactionTimings13,00.7
+timing.confirmTime0.7timing.appendTime0
+transactionTimings14,00.7
+timing.confirmTime0.7timing.appendTime0
+transactionTimings15,00.7
+timing.confirmTime0.7timing.appendTime0
+transactionTimings16,00.7
+timing.confirmTime0.7timing.appendTime0
+transactionTimings17,00.7
+timing.confirmTime0.7timing.appendTime0
+transactionTimings18,00.7
+timing.confirmTime0.7timing.appendTime0
+transactionTimings19,00.7
+timing.confirmTime0.7timing.appendTime0
+transactionTimings20,0.9023022.3
+timing.confirmTime2.3timing.appendTime0.902302
+transactionTimings21,0.9023022.3
+timing.confirmTime2.3timing.appendTime0.902302
+transactionTimings22,0.9023022.3
+timing.confirmTime2.3timing.appendTime0.902302
+transactionTimings23,0.9023022.3
+timing.confirmTime2.3timing.appendTime0.902302
+transactionTimings24,0.9023022.3
+timing.confirmTime2.3timing.appendTime0.902302
+transactionTimings25,0.9023022.3
+timing.confirmTime2.3timing.appendTime0.902302
+transactionTimings26,0.9023022.3
+timing.confirmTime2.3timing.appendTime0.902302
+transactionTimings27,0.9023022.3
+timing.confirmTime2.3timing.appendTime0.902302
+transactionTimings28,0.9023022.3
+timing.confirmTime2.3timing.appendTime0.902302
+transactionTimings29,0.9023022.3
+timing.confirmTime2.3timing.appendTime0.902302
+transactionTimings30,0.9023022.3
+timing.confirmTime2.3timing.appendTime0.902302
+transactionTimings31,0.9023022.3
+timing.confirmTime2.3timing.appendTime0.902302
+transactionTimings32,0.9023022.3
+timing.confirmTime2.3timing.appendTime0.902302
+transactionTimings33,0.9023022.3
+timing.confirmTime2.3timing.appendTime0.902302
+transactionTimings34,0.9023022.3
+timing.confirmTime2.3timing.appendTime0.902302
+transactionTimings35,0.9023022.3
+timing.confirmTime2.3timing.appendTime0.902302
+transactionTimings36,0.9023022.3
+timing.confirmTime2.3timing.appendTime0.902302
+transactionTimings37,0.9023022.3
+timing.confirmTime2.3timing.appendTime0.902302
+transactionTimings38,0.9023022.3
+timing.confirmTime2.3timing.appendTime0.902302
+transactionTimings39,0.9023022.3
+timing.confirmTime2.3timing.appendTime0.902302
+transactionTimings40,2.50233.9
+timing.confirmTime3.9timing.appendTime2.5023
+transactionTimings41,2.50233.9
+timing.confirmTime3.9timing.appendTime2.5023
+transactionTimings42,2.50233.9
+timing.confirmTime3.9timing.appendTime2.5023
+transactionTimings43,2.50233.9
+timing.confirmTime3.9timing.appendTime2.5023
+transactionTimings44,2.50233.9
+timing.confirmTime3.9timing.appendTime2.5023
+transactionTimings45,2.50233.9
+timing.confirmTime3.9timing.appendTime2.5023
+transactionTimings46,2.50233.9
+timing.confirmTime3.9timing.appendTime2.5023
+transactionTimings47,2.50233.9
+timing.confirmTime3.9timing.appendTime2.5023
+transactionTimings48,2.50233.9
+timing.confirmTime3.9timing.appendTime2.5023
+transactionTimings49,2.50233.9
+timing.confirmTime3.9timing.appendTime2.5023
+transactionTimings50,2.50233.9
+timing.confirmTime3.9timing.appendTime2.5023
+transactionTimings51,2.50233.9
+timing.confirmTime3.9timing.appendTime2.5023
+transactionTimings52,2.50233.9
+timing.confirmTime3.9timing.appendTime2.5023
+transactionTimings53,2.50233.9
+timing.confirmTime3.9timing.appendTime2.5023
+transactionTimings54,2.50233.9
+timing.confirmTime3.9timing.appendTime2.5023
+transactionTimings55,2.50233.9
+timing.confirmTime3.9timing.appendTime2.5023
+transactionTimings56,2.50233.9
+timing.confirmTime3.9timing.appendTime2.5023
+transactionTimings57,2.50233.9
+timing.confirmTime3.9timing.appendTime2.5023
+transactionTimings58,2.50233.9
+timing.confirmTime3.9timing.appendTime2.5023
+transactionTimings59,2.50233.9
+timing.confirmTime3.9timing.appendTime2.5023
+transactionTimings60,4.10235.5
+timing.confirmTime5.5timing.appendTime4.1023
+transactionTimings61,4.10235.5
+timing.confirmTime5.5timing.appendTime4.1023
+transactionTimings62,4.10235.5
+timing.confirmTime5.5timing.appendTime4.1023
+transactionTimings63,4.10235.5
+timing.confirmTime5.5timing.appendTime4.1023
+transactionTimings64,4.10235.5
+timing.confirmTime5.5timing.appendTime4.1023
+transactionTimings65,4.10235.5
+timing.confirmTime5.5timing.appendTime4.1023
+transactionTimings66,4.10235.5
+timing.confirmTime5.5timing.appendTime4.1023
+transactionTimings67,4.10235.5
+timing.confirmTime5.5timing.appendTime4.1023
+transactionTimings68,4.10235.5
+timing.confirmTime5.5timing.appendTime4.1023
+transactionTimings69,4.10235.5
+timing.confirmTime5.5timing.appendTime4.1023
+transactionTimings70,4.10235.5
+timing.confirmTime5.5timing.appendTime4.1023
+transactionTimings71,4.10235.5
+timing.confirmTime5.5timing.appendTime4.1023
+transactionTimings72,4.10235.5
+timing.confirmTime5.5timing.appendTime4.1023
+transactionTimings73,4.10235.5
+timing.confirmTime5.5timing.appendTime4.1023
+transactionTimings74,4.10235.5
+timing.confirmTime5.5timing.appendTime4.1023
+transactionTimings75,4.10235.5
+timing.confirmTime5.5timing.appendTime4.1023
+transactionTimings76,4.10235.5
+timing.confirmTime5.5timing.appendTime4.1023
+transactionTimings77,4.10235.5
+timing.confirmTime5.5timing.appendTime4.1023
+transactionTimings78,4.10235.5
+timing.confirmTime5.5timing.appendTime4.1023
+transactionTimings79,4.10235.5
+timing.confirmTime5.5timing.appendTime4.1023
+transactionTimings80,5.70237.1
+timing.confirmTime7.1timing.appendTime5.7023
+transactionTimings81,5.70237.1
+timing.confirmTime7.1timing.appendTime5.7023
+transactionTimings82,5.70237.1
+timing.confirmTime7.1timing.appendTime5.7023
+transactionTimings83,5.70237.1
+timing.confirmTime7.1timing.appendTime5.7023
+transactionTimings84,5.70237.1
+timing.confirmTime7.1timing.appendTime5.7023
+transactionTimings85,5.70237.1
+timing.confirmTime7.1timing.appendTime5.7023
+transactionTimings86,5.70237.1
+timing.confirmTime7.1timing.appendTime5.7023
+transactionTimings87,5.70237.1
+timing.confirmTime7.1timing.appendTime5.7023
+transactionTimings88,5.70237.1
+timing.confirmTime7.1timing.appendTime5.7023
+transactionTimings89,5.70237.1
+timing.confirmTime7.1timing.appendTime5.7023
+transactionTimings90,5.70237.1
+timing.confirmTime7.1timing.appendTime5.7023
+transactionTimings91,5.70237.1
+timing.confirmTime7.1timing.appendTime5.7023
+transactionTimings92,5.70237.1
+timing.confirmTime7.1timing.appendTime5.7023
+transactionTimings93,5.70237.1
+timing.confirmTime7.1timing.appendTime5.7023
+transactionTimings94,5.70237.1
+timing.confirmTime7.1timing.appendTime5.7023
+transactionTimings95,5.70237.1
+timing.confirmTime7.1timing.appendTime5.7023
+transactionTimings96,5.70237.1
+timing.confirmTime7.1timing.appendTime5.7023
+transactionTimings97,5.70237.1
+timing.confirmTime7.1timing.appendTime5.7023
+transactionTimings98,5.70237.1
+timing.confirmTime7.1timing.appendTime5.7023
+transactionTimings99,5.70237.1
+timing.confirmTime7.1timing.appendTime5.7023
+transactionTimings100,7.305038.7
+timing.confirmTime8.7timing.appendTime7.30503
+transactionTimings101,7.305038.7
+timing.confirmTime8.7timing.appendTime7.30503
+transactionTimings102,7.305038.7
+timing.confirmTime8.7timing.appendTime7.30503
+transactionTimings103,7.305038.7
+timing.confirmTime8.7timing.appendTime7.30503
+transactionTimings104,7.305038.7
+timing.confirmTime8.7timing.appendTime7.30503
+transactionTimings105,7.305038.7
+timing.confirmTime8.7timing.appendTime7.30503
+transactionTimings106,7.305038.7
+timing.confirmTime8.7timing.appendTime7.30503
+transactionTimings107,7.305038.7
+timing.confirmTime8.7timing.appendTime7.30503
+transactionTimings108,7.305038.7
+timing.confirmTime8.7timing.appendTime7.30503
+transactionTimings109,7.305038.7
+timing.confirmTime8.7timing.appendTime7.30503
+transactionTimings110,7.305038.7
+timing.confirmTime8.7timing.appendTime7.30503
+transactionTimings111,7.305038.7
+timing.confirmTime8.7timing.appendTime7.30503
+transactionTimings112,7.305038.7
+timing.confirmTime8.7timing.appendTime7.30503
+transactionTimings113,7.305038.7
+timing.confirmTime8.7timing.appendTime7.30503
+transactionTimings114,7.305038.7
+timing.confirmTime8.7timing.appendTime7.30503
+transactionTimings115,7.305038.7
+timing.confirmTime8.7timing.appendTime7.30503
+transactionTimings116,7.305038.7
+timing.confirmTime8.7timing.appendTime7.30503
+transactionTimings117,7.305038.7
+timing.confirmTime8.7timing.appendTime7.30503
+transactionTimings118,7.305038.7
+timing.confirmTime8.7timing.appendTime7.30503
+transactionTimings119,7.305038.7
+timing.confirmTime8.7timing.appendTime7.30503
+transactionTimings120,8.9073510.3
+timing.confirmTime10.3timing.appendTime8.90735
+transactionTimings121,8.9073510.3
+timing.confirmTime10.3timing.appendTime8.90735
+transactionTimings122,8.9073510.3
+timing.confirmTime10.3timing.appendTime8.90735
+transactionTimings123,8.9073510.3
+timing.confirmTime10.3timing.appendTime8.90735
+transactionTimings124,8.9073510.3
+timing.confirmTime10.3timing.appendTime8.90735
+transactionTimings125,8.9073510.3
+timing.confirmTime10.3timing.appendTime8.90735
+transactionTimings126,8.9073510.3
+timing.confirmTime10.3timing.appendTime8.90735
+transactionTimings127,8.9073510.3
+timing.confirmTime10.3timing.appendTime8.90735
+transactionTimings128,8.9073510.3
+timing.confirmTime10.3timing.appendTime8.90735
+transactionTimings129,8.9073510.3
+timing.confirmTime10.3timing.appendTime8.90735
+transactionTimings130,8.9073510.3
+timing.confirmTime10.3timing.appendTime8.90735
+transactionTimings131,8.9073510.3
+timing.confirmTime10.3timing.appendTime8.90735
+transactionTimings132,8.9073510.3
+timing.confirmTime10.3timing.appendTime8.90735
+transactionTimings133,8.9073510.3
+timing.confirmTime10.3timing.appendTime8.90735
+transactionTimings134,8.9073510.3
+timing.confirmTime10.3timing.appendTime8.90735
+transactionTimings135,8.9073510.3
+timing.confirmTime10.3timing.appendTime8.90735
+transactionTimings136,8.9073510.3
+timing.confirmTime10.3timing.appendTime8.90735
+transactionTimings137,8.9073510.3
+timing.confirmTime10.3timing.appendTime8.90735
+transactionTimings138,8.9073510.3
+timing.confirmTime10.3timing.appendTime8.90735
+transactionTimings139,8.9073510.3
+timing.confirmTime10.3timing.appendTime8.90735
+transactionTimings140,10.507311.9
+timing.confirmTime11.9timing.appendTime10.5073
+transactionTimings141,10.507311.9
+timing.confirmTime11.9timing.appendTime10.5073
+transactionTimings142,10.507311.9
+timing.confirmTime11.9timing.appendTime10.5073
+transactionTimings143,10.507311.9
+timing.confirmTime11.9timing.appendTime10.5073
+transactionTimings144,10.507311.9
+timing.confirmTime11.9timing.appendTime10.5073
+transactionTimings145,10.507311.9
+timing.confirmTime11.9timing.appendTime10.5073
+transactionTimings146,10.507311.9
+timing.confirmTime11.9timing.appendTime10.5073
+transactionTimings147,10.507311.9
+timing.confirmTime11.9timing.appendTime10.5073
+transactionTimings148,10.507311.9
+timing.confirmTime11.9timing.appendTime10.5073
+transactionTimings149,10.507311.9
+timing.confirmTime11.9timing.appendTime10.5073
+transactionTimings150,10.507311.9
+timing.confirmTime11.9timing.appendTime10.5073
+transactionTimings151,10.507311.9
+timing.confirmTime11.9timing.appendTime10.5073
+transactionTimings152,10.507311.9
+timing.confirmTime11.9timing.appendTime10.5073
+transactionTimings153,10.507311.9
+timing.confirmTime11.9timing.appendTime10.5073
+transactionTimings154,10.507311.9
+timing.confirmTime11.9timing.appendTime10.5073
+transactionTimings155,10.507311.9
+timing.confirmTime11.9timing.appendTime10.5073
+transactionTimings156,10.507311.9
+timing.confirmTime11.9timing.appendTime10.5073
+transactionTimings157,10.507311.9
+timing.confirmTime11.9timing.appendTime10.5073
+transactionTimings158,10.507311.9
+timing.confirmTime11.9timing.appendTime10.5073
+transactionTimings159,10.507311.9
+timing.confirmTime11.9timing.appendTime10.5073
+======================== TRANSACTION CONFIRMATION LATENCY ============================
+Confirmed Transactions: 160
+Average Latency: 1.30888 sec
