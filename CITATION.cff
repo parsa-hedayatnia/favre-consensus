@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite it as below."
-title: "FAVRE: Proof-of-Stake Byzantine Agreement with a Private Leader Lottery and an Optimistic Fast Path"
+title: "FAVRE — Fast Agreement with Verifiable Randomized Election"
 type: software
 authors:
   - family-names: Hedayatnia

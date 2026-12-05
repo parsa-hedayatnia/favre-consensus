@@ -2,7 +2,7 @@
 
 Code and data of the paper
 
-> **FAVRE: Proof-of-Stake Byzantine Agreement with a Private Leader Lottery and an Optimistic Fast Path**
+> **FAVRE — Fast Agreement with Verifiable Randomized Election**
 > Parsa Hedayatnia, Tina Tavakkoli, Hadi Amini, Mohammad Allahbakhsh, Haleh Amintoosi
 > Ferdowsi University of Mashhad
 
